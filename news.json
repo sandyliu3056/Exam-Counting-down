@@ -1,61 +1,197 @@
 {
- "updated": "2026-12-01T10:10:02Z",
+ "updated": "2026-12-02T16:59:47Z",
  "items": [
   {
-   "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+   "title": "US urges China to end Taiwan coercion",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868787",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-03T00:00:00Z"
+  },
+  {
+   "title": "US lawmakers accuse Huang of willful blindness",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868788",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-03T00:00:00Z"
+  },
+  {
+   "title": "Taiwan records 43% rise in mpox cases this year",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868790",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-03T00:00:00Z"
+  },
+  {
+   "title": "Pupils to have lessons in alternative school after building safety issues",
+   "link": "https://www.bbc.co.uk/news/articles/c5n4edp0xmmko?at_medium=RSS&at_campaign=rss",
+   "summary": "Sunnylands Primary School has been closed since Monday after structural issues were identified in its building.",
+   "source": "BBC",
+   "topic": "Education",
+   "date": "2026-12-02T16:41:01Z"
+  },
+  {
+   "title": "Swimming spots 'not meeting minimum standards'",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r29l337o?at_medium=RSS&at_campaign=rss",
+   "summary": "Swimming spots 'not meeting minimum standards', figures show",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-02T16:38:35Z"
+  },
+  {
+   "title": "Historic pond to be restored after protest",
+   "link": "https://www.bbc.co.uk/news/articles/cm9d79484y4go?at_medium=RSS&at_campaign=rss",
+   "summary": "The pond has relied on rainwater in recent years, causing it to dry out during hot summers.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-02T16:19:14Z"
+  },
+  {
+   "title": "Four in five of England’s designated river swimming spots fail water quality tests",
+   "link": "https://www.theguardian.com/environment/2026/dec/02/england-designated-river-swimming-spots-fail-water-quality-tests-environment-agency",
+   "summary": "Environment Agency rates water quality at 16 of the 20 river sites ‘poor’, meaning swimming is not recommended Four-fifths of England’s designated river swimming spots are not recommended for swimming after they failed…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-02T16:15:55Z"
+  },
+  {
+   "title": "Rosebank oilfield decision looks likely to be postponed until 2027",
+   "link": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+   "summary": "Energy secretary has not told regulators whether she wants to approve project which has split Labour party UK politics live – latest updates The energy secretary has not yet told regulators whether she wants to approve…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-02T16:11:53Z"
+  },
+  {
+   "title": "Badenoch brands school plans 'evil' in angry clash with PM",
+   "link": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+   "summary": "The prime minister hit back at PMQs, accusing the Tories of turning schools into \"exam factories\".",
+   "source": "BBC",
+   "topic": "Education",
+   "date": "2026-12-02T14:56:54Z"
+  },
+  {
+   "title": "November first month ever where average world temperature was 2C above preindustrial era",
+   "link": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era",
+   "summary": "Scientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out The world has experienced its first month with an average temperature of more than 2C (3.6F) above the…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-02T14:56:32Z"
+  },
+  {
+   "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened",
+   "link": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
+   "summary": "Roleplaying exercises show Europe and US ill-prepared to deal with catastrophic consequences of Amoc collapsing European officials, defence experts and aid workers have wargamed a near-term weakening or collapse of a…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-02T12:42:25Z"
+  },
+  {
+   "title": "The planet just exceeded an alarming milestone for the first time, new data shows",
+   "link": "https://lite.cnn.com/2026/12/02/climate/record-november-temperature-2-degrees",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Environment",
+   "date": "2026-12-02T12:00:00Z"
+  },
+  {
+   "title": "A new Covid-19 variant is driving up cases in the US. Here’s what to know",
+   "link": "https://lite.cnn.com/2026/12/02/health/covid-19-variant-perijove",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Health",
+   "date": "2026-12-02T12:00:00Z"
+  },
+  {
+   "title": "The world’s oldest food trail lets you taste 10,000 years of history in a weekend",
+   "link": "https://lite.cnn.com/2026/12/02/travel/the-worlds-oldest-food-trail-lets-you-taste-10-000-years-of-history-in-a-weekend",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Travel",
+   "date": "2026-12-02T12:00:00Z"
+  },
+  {
+   "title": "Bowie, Blondie and the photos they never expected you to see",
+   "link": "https://lite.cnn.com/2026/12/02/style/rankin-photos-celebrity-portraits-contact-sheets",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Culture",
+   "date": "2026-12-02T12:00:00Z"
+  },
+  {
+   "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+   "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
+   "source": "NPR",
+   "topic": "Education",
+   "date": "2026-12-02T10:00:00Z"
+  },
+  {
+   "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+   "link": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+   "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come Astronomers have discovered dozens of dormant black holes and thousands of potential planets in more…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-02T09:00:26Z"
+  },
+  {
+   "title": "National Trust launches 'radical' river restoration",
+   "link": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
+   "summary": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-02T08:29:02Z"
+  },
+  {
+   "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-02T07:15:18Z"
+  },
+  {
+   "title": "Navigating the first Christmas without a loved one - from those who have done it",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
+   "summary": "Three women tell us how they cope over the festive period having lost parents and children.",
+   "source": "BBC",
+   "topic": "Education",
+   "date": "2026-12-02T00:48:12Z"
+  },
+  {
+   "title": "MLB owners lock out players after collective bargaining agreement expires. Here’s what you need to know",
+   "link": "https://lite.cnn.com/2026/12/01/sport/mlb-lockout-explainer",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-01T12:00:00Z"
+  },
+  {
+   "title": "Warren Buffett was the anti-Jensen Huang",
+   "link": "https://lite.cnn.com/2026/12/01/business/warren-buffett-was-the-anti-jensen-huang",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Business",
+   "date": "2026-12-01T12:00:00Z"
+  },
+  {
+   "title": "‘Going quiet’: Read one of Warren Buffett’s final letters to shareholders",
+   "link": "https://lite.cnn.com/2026/12/01/business/warren-buffett-final-letters-to-shareholders",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Business",
+   "date": "2026-12-01T12:00:00Z"
+  },
+  {
+   "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+   "summary": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
    "source": "NPR",
    "topic": "Tech",
    "date": "2026-12-01T10:00:00Z"
-  },
-  {
-   "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-01T09:19:50Z"
-  },
-  {
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-01T08:40:34Z"
-  },
-  {
-   "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
-   "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-   "summary": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-01T08:15:53Z"
-  },
-  {
-   "title": "Cop31 was a failure, and a disaster for us in the global south. Britain can put things right | Mohamed Adow",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
-   "summary": "Once again, developing countries were being asked to take climate action without the means to do so. The UK, uniquely, could break that deadlock The failure of the UN climate summit should prompt soul-searching in the…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-01T08:00:17Z"
-  },
-  {
-   "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
-   "link": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
-   "summary": "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects. But this is an emergency that authorities have repeatedly failed to address • Don’t get This is India delivered…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-01T07:30:16Z"
-  },
-  {
-   "title": "Chalk streams set to be restored as part of project",
-   "link": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&at_campaign=rss",
-   "summary": "More than £150,000 is being spent by a city council.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-01T06:22:38Z"
   },
   {
    "title": "Canadian government detects suspected AI-assisted cyberattack",
@@ -66,22 +202,6 @@
    "date": "2026-12-01T06:21:51Z"
   },
   {
-   "title": "London council raises fly-tipping fines to £5k",
-   "link": "https://www.bbc.co.uk/news/articles/cmqlq9zpv64zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Brent is the latest London council to increase fines for littering and fly-tipping.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-01T06:12:52Z"
-  },
-  {
-   "title": "Lack of money affecting how children are taught, principals warn",
-   "link": "https://www.bbc.co.uk/news/articles/ckregxxzq9y1o?at_medium=RSS&at_campaign=rss",
-   "summary": "16 primary school heads have written to parents saying a lack of money is impacting how children are being taught.",
-   "source": "BBC",
-   "topic": "Education",
-   "date": "2026-12-01T06:02:26Z"
-  },
-  {
    "title": "Why are we shy, and can we change? – podcast",
    "link": "https://www.theguardian.com/science/audio/2026/dec/01/why-are-we-shy-and-can-we-change-podcast",
    "summary": "As Christmas party season approaches, the shy among us may be dreading the intense pressure to socialise at drinks, dinners and secret Santa swaps. It got the Science Weekly team thinking, what is shyness? And is it…",
@@ -90,76 +210,12 @@
    "date": "2026-12-01T05:00:15Z"
   },
   {
-   "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
-   "link": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
-   "summary": "‘Stop the Chop’ protesters march through city, with Cate Blanchett, Sia and Paul Kelly among those opposing loss of 288 trees Get our breaking news email , free app or daily news podcast Protesters have mobilised in…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-01T04:22:29Z"
-  },
-  {
-   "title": "No word from Lai on Cabinet reshuffle yet: DPP caucus",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/01/2003868665",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-01T00:00:00Z"
-  },
-  {
-   "title": "Gigabyte unaware how server ended up in China",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/01/2003868666",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-01T00:00:00Z"
-  },
-  {
-   "title": "Spanish PM quits as party leader after election loss",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/01/2003868667",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-01T00:00:00Z"
-  },
-  {
    "title": "School districts look to close public schools amid declining enrollment",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment",
    "summary": "Tucson is a microcosm of the national wave of public school closures across the country due to falling birthrates, vouchers and aggressive immigration enforcement.",
    "source": "NPR",
    "topic": "Education",
    "date": "2026-11-30T23:41:03Z"
-  },
-  {
-   "title": "School's closure over safety issues a 'major incident', says education minister",
-   "link": "https://www.bbc.co.uk/news/articles/ckedq610gwv0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Paul Givan was speaking at Stormont after it emerged Sunnylands Primary School in Carrickfergus shut due to worries about the building's structure.",
-   "source": "BBC",
-   "topic": "Education",
-   "date": "2026-11-30T19:02:14Z"
-  },
-  {
-   "title": "Motorcycling legend Marc Márquez ends illustrious 19-year career with a smile",
-   "link": "https://lite.cnn.com/2026/11/30/sport/marc-marquez-retirement-motogp",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-11-30T12:00:00Z"
-  },
-  {
-   "title": "Joy is all around us. A New Yorker illustrator reveals where to look",
-   "link": "https://lite.cnn.com/2026/11/30/style/maira-kalman-joy-book-art-new-yorker",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Culture",
-   "date": "2026-11-30T12:00:00Z"
-  },
-  {
-   "title": "AI stocks are volatile. These investors see bright spots.",
-   "link": "https://lite.cnn.com/2026/11/30/business/us-stocks-ai-trade",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Business",
-   "date": "2026-11-30T12:00:00Z"
   },
   {
    "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
@@ -184,65 +240,1732 @@
    "source": "NPR",
    "topic": "Tech",
    "date": "2026-11-30T10:00:00Z"
-  },
-  {
-   "title": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
-   "link": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
-   "summary": "Ross, home to just 400 people, is hoping to trade on its biggest asset – the night sky – to attract astrotourists Get our breaking news email , free app or daily news podcast A tiny town in the middle of Tasmania is…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-11-30T08:27:31Z"
-  },
-  {
-   "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
-   "link": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
-   "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-11-30T07:00:32Z"
-  },
-  {
-   "title": "College Board says hackers likely used AI to access student accounts",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-   "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
-   "source": "NPR",
-   "topic": "Education",
-   "date": "2026-11-29T16:32:50Z"
-  },
-  {
-   "title": "Unusually strong storm supercharged by El Niño threatens to flood Southern California",
-   "link": "https://lite.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Weather",
-   "date": "2026-11-29T12:00:00Z"
-  },
-  {
-   "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
-   "link": "https://lite.cnn.com/2026/11/29/business/black-friday-shopping-increase",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Business",
-   "date": "2026-11-29T12:00:00Z"
-  },
-  {
-   "title": "US money has disrupted European soccer. But will the investment party last or fizzle out?",
-   "link": "https://lite.cnn.com/2026/11/29/sport/american-investment-european-soccer-premier-league",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-11-29T12:00:00Z"
-  },
-  {
-   "title": "Auburn beats No. 6 Alabama and potentially knocks the Crimson Tide out of the CFP",
-   "link": "https://lite.cnn.com/2026/11/28/sport/auburn-alabama-iron-bowl-2026",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-11-28T12:00:00Z"
   }
  ],
  "lessons": [
+  {
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868787",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "title": "US urges China to end Taiwan coercion",
+   "title_zh": "美國敦促中國停止對台灣的脅迫",
+   "paragraphs": [
+    {
+     "en": "The United States Department of State congratulated Taiwan on its recent elections while urging Beijing to end its military, diplomatic, and economic pressure. American officials emphasized that local voters must be able to exercise their democratic rights free from any intimidation or coercion.",
+     "zh": "美國國務院向台灣近期的選舉表達祝賀，同時敦促北京停止其軍事、外交與經濟壓力。美國官員強調，當地選民必須能夠在不受任何恐嚇或脅迫的情況下行使其民主權利。"
+    },
+    {
+     "en": "During the election campaign, Chinese state media accused Washington of interfering and alleged that a local politician received US funding, which the State Department firmly denied. Meanwhile, the China Coast Guard conducted patrols near Taiwan, drawing strong condemnation from Taipei officials.",
+     "zh": "在競選期間，中國官媒指責華盛頓進行干預，並聲稱一名當地政治人物接受了美國資金，國務院對此予以堅決否認。同時，中國海警在台灣附近進行了巡邏，引起台北官員的強烈譴責。"
+    },
+    {
+     "en": "A US spokesperson stated that peace and stability across the Taiwan Strait are vital to American security and economic interests. Washington opposes any unilateral changes to the status quo and insists that all cross-strait differences must be resolved peacefully.",
+     "zh": "美國發言人表示，台海和平穩定對美國的安全與經濟利益至關重要。華盛頓反對任何一方對現狀採取單方面改變，並堅持所有兩岸分歧必須和平解決。"
+    },
+    {
+     "en": "In Beijing, a Taiwan Affairs Office spokeswoman stated that differing social systems do not justify separatism and warned that authorities would never allow anyone to use democracy as a pretext to split the country. In response, President Lai Ching-te emphasized that Taiwan and the US will continue strengthening defense resilience.",
+     "zh": "在北京，國台辦發言人表示，不同的社會制度並不能成為分離主義的藉口，並警告當局絕不允許任何人以民主為藉口分裂國家。對此，總統賴清德強調，台灣與美國將繼續強化防衛韌性。"
+    },
+    {
+     "en": "In other domestic developments, recent data revealed shifting population trends across various districts, and sports authorities announced they respect a decision regarding a local athlete. Additionally, voters recently participated in a nuclear energy referendum that achieved a high turnout rate, while local government elections concluded with significant voter participation.",
+     "zh": "在其他國內發展方面，最新數據顯示了各區人口流動的趨勢，體育主管機關宣佈尊重一項關於當地運動員的決定。此外，選民近期參與了一項投票率極高的核能公投，而地方政府選舉也在大量選民參與下結束。"
+    }
+   ],
+   "words": 222,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "coercion",
+     "pos": "n.",
+     "zh": "脅迫"
+    },
+    {
+     "word": "intimidation",
+     "pos": "n.",
+     "zh": "恐嚇"
+    },
+    {
+     "word": "interfere",
+     "pos": "v.",
+     "zh": "干涉"
+    },
+    {
+     "word": "unilateral",
+     "pos": "adj.",
+     "zh": "單方面的"
+    },
+    {
+     "word": "pretext",
+     "pos": "n.",
+     "zh": "藉口"
+    },
+    {
+     "word": "resilience",
+     "pos": "n.",
+     "zh": "韌性"
+    },
+    {
+     "word": "referendum",
+     "pos": "n.",
+     "zh": "公投"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "free from",
+     "zh": "不受…的"
+    },
+    {
+     "phrase": "accuse of",
+     "zh": "指控…"
+    },
+    {
+     "phrase": "oppose to",
+     "zh": "反對…"
+    },
+    {
+     "phrase": "turnout rate",
+     "zh": "投票率"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Pronoun)",
+     "explain": "使用關代子句來修飾先行詞，補充說明其內容。",
+     "example": "During the election campaign, Chinese state media accused Washington of interfering and alleged that a local politician received US funding, which the State Department firmly denied.",
+     "focus": "which the State Department firmly denied"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "強調動作的承受者，結構為 be 動詞加上過去分詞。",
+     "example": "American officials emphasized that local voters must be able to exercise their democratic rights free from any intimidation or coercion.",
+     "focus": "must be able to exercise"
+    },
+    {
+     "point": "不定詞表目的 (Infinitive of Purpose)",
+     "explain": "使用「to + 原形動詞」來表達某個動作的目的。",
+     "example": "In response, President Lai Ching-te emphasized that Taiwan and the US will continue strengthening defense resilience.",
+     "focus": "strengthening defense resilience"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868788",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "title": "US lawmakers accuse Huang of willful blindness",
+   "title_zh": "美國議員指責黃仁勳蓄意視而不見",
+   "paragraphs": [
+    {
+     "en": "US lawmakers stated on Tuesday that Nvidia Corporation CEO Jensen Huang showed a willful blindness toward national security concerns. During a lengthy congressional hearing in Washington, the executive revealed that he left his digital devices unattended around Alice Huang, a former Megaspeed International executive who is suspected of spying for China.",
+     "zh": "美國議員於週二表示，輝達公司執行長黃仁勳對國家安全疑慮表現出蓄意視而不見的態度。在華盛頓舉行的一場漫長的國會聽證會上，這位高層透露他曾將自己的數位設備無人看管地放在艾莉絲·黃（前飛速國際高層，被懷疑為中國間諜）身邊。"
+    },
+    {
+     "en": "According to lawmakers, these devices contained sensitive business information. Alice Huang is suspected of working with China's top intelligence agency, while Megaspeed International is under investigation for allegedly helping China obtain valuable artificial intelligence chips. Furthermore, Jensen Huang admitted that some company chips were indeed diverted to China, which reversed his previous denials regarding trade restriction violations.",
+     "zh": "議員指出，這些設備包含敏感的商業資訊。艾莉絲·黃涉嫌與中國頂尖情報機構合作，而飛速國際則因涉嫌協助中國取得珍貴的人工智慧晶片而正接受調查。此外，黃仁勳承認該公司的部分晶片確實被轉運至中國，這推翻了他先前對違反貿易限制指控的否認。"
+    },
+    {
+     "en": "During the session, panel members expressed deep skepticism regarding the CEO's responses. Representative Brian Mast criticized the tech leader for frequently claiming he did not recall details or know answers, despite having nearly a month to prepare for the meeting. Committee members argued that such behavior demonstrates a dangerous naivety toward security threats.",
+     "zh": "在會議期間，委員會成員對這位執行長的回答表達了深深的懷疑。眾議員布萊恩·馬斯特批評這位科技領袖頻繁聲稱不記得細節或不知道答案，儘管他有將近一個月的時間準備會議。委員會成員主張，這種行為展現出對安全威脅的危險天真。"
+    },
+    {
+     "en": "In other domestic news, recent data from the Ministry of the Interior showed population shifts across Taiwan, with Tamsui District leading in growth and Shilin District experiencing the steepest decline. Meanwhile, the Ministry of Sports addressed the disqualification of table tennis player Tian Shiau-wen at the Asian Para Games. Additionally, voters participated in a nuclear energy referendum and local elections.",
+     "zh": "在其他國內新聞方面，內政部最新資料顯示了臺灣各地的人口轉移，其中淡水區在成長方面領先，而士林區則經歷了最陡峭的人口下降。同時，體育署處理了桌球選手田曉雯在亞洲帕拉運動會遭到取消資格的事宜。此外，選民參與了核能公投與地方選舉。"
+    }
+   ],
+   "words": 221,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "blindness",
+     "pos": "n.",
+     "zh": "盲目；視而不見"
+    },
+    {
+     "word": "unattended",
+     "pos": "adj.",
+     "zh": "無人看管的"
+    },
+    {
+     "word": "intelligence",
+     "pos": "n.",
+     "zh": "情報；情報機構"
+    },
+    {
+     "word": "allegedly",
+     "pos": "adv.",
+     "zh": "據稱；涉嫌"
+    },
+    {
+     "word": "violation",
+     "pos": "n.",
+     "zh": "違反"
+    },
+    {
+     "word": "skepticism",
+     "pos": "n.",
+     "zh": "懷疑態度"
+    },
+    {
+     "word": "disqualification",
+     "pos": "n.",
+     "zh": "取消資格"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "be under investigation",
+     "zh": "接受調查"
+    },
+    {
+     "phrase": "divert to",
+     "zh": "轉移至；轉運到"
+    },
+    {
+     "phrase": "participate in",
+     "zh": "參與"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Pronoun)",
+     "explain": "用關代 who 引導子句來修飾先行詞 Alice Huang。",
+     "example": "Alice Huang, a former Megaspeed International executive who is suspected of spying for China.",
+     "focus": "who is suspected of spying for China"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "使用 be 動詞加上過去分詞表達被動語態，說明晶片遭到轉運。",
+     "example": "Jensen Huang admitted that some company chips were indeed diverted to China",
+     "focus": "were indeed diverted"
+    },
+    {
+     "point": "分詞構句 (Participial Clause)",
+     "explain": "使用現在分詞引導的附加子句，補充說明其擁有的身分或正在進行的狀態。",
+     "example": "while Megaspeed International is under investigation for allegedly helping China obtain valuable artificial intelligence chips.",
+     "focus": "allegedly helping China obtain valuable artificial intelligence chips"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868790",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "title": "Taiwan records 43% rise in mpox cases this year",
+   "title_zh": "臺灣今年猴痘病例記錄增加四十三成",
+   "paragraphs": [
+    {
+     "en": "Taiwan has documented seventy-seven mpox infections this year through yesterday, marking a forty-three percent increase compared to the same timeframe last year. The Centers for Disease Control reported that this rise is mainly driven by the clade Ib strain, which has become the dominant variant circulating across the nation.",
+     "zh": "疾病管制署表示，截至昨天為止，臺灣今年已記錄了七十七起猴痘感染病例，與去年同期相比增加了百分之四十三。疾管署指出，這波疫情的上升主要由clade Ib病毒株所驅動，該病毒株已成為在國內流行的主要變異株。"
+    },
+    {
+     "en": "Since the first imported case of this specific strain was found in May, health officials have confirmed fifty-six infections involving it. This number accounts for about eighty-nine percent of all cases detected since that time, making it the primary domestic variant. Global transmission, imported cases, and local contact networks have all contributed to the spread.",
+     "zh": "自從五月發現這種特定病毒株的首起境外移入病例以來，衛生官員已確診五十六起相關感染。這個數字約占自當時以來所有病例的百分之八十九，使其成為主要的國內變異株。全球傳播、境外移入病例以及本土接觸網路皆促成了這波擴散。"
+    },
+    {
+     "en": "The agency noted that nearly eighty percent of individuals who tested positive had not finished their two-dose vaccination regimen. Deputy Director-General Tseng Shu-hui explained that most infections occurred among men aged twenty to fifty who engaged in unsafe sexual contact. Symptoms often include painful skin issues and swollen lymph nodes.",
+     "zh": "該機構指出，近八成檢驗呈陽性的個人尚未完成兩劑疫苗接種療程。副署長曾淑慧解釋，多數感染發生在從事不安全親密接觸、年齡介於二十至五歲之間的男性身上。症狀通常包含疼痛的皮膚問題以及淋巴結腫大。"
+    },
+    {
+     "en": "Officials reminded the public that current vaccines offer solid protection against these strains after two doses. With social activities increasing toward the end of the year, health authorities urged people experiencing symptoms to wear a mask, seek prompt medical attention, and share their contact history.",
+     "zh": "官員提醒大眾，現行疫苗在施打兩劑後可提供對這些病毒株的扎實保護。隨著年底社交活動增加，衛生當局敦促出現症狀的民眾佩戴口罩、及時就醫並告知接觸史。"
+    }
+   ],
+   "words": 199,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "document",
+     "pos": "v.",
+     "zh": "記錄"
+    },
+    {
+     "word": "timeframe",
+     "pos": "n.",
+     "zh": "時間範圍"
+    },
+    {
+     "word": "variant",
+     "pos": "n.",
+     "zh": "變異株"
+    },
+    {
+     "word": "regimen",
+     "pos": "n.",
+     "zh": "療程"
+    },
+    {
+     "word": "prompt",
+     "pos": "adj.",
+     "zh": "即時的"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "account for",
+     "zh": "占（比例）"
+    },
+    {
+     "phrase": "test positive",
+     "zh": "檢驗呈陽性"
+    },
+    {
+     "phrase": "seek medical attention",
+     "zh": "就醫"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞子句 (Relative Clause)",
+     "explain": "使用關代 which引導形容詞子句，用來修飾先行詞 the clade Ib strain。",
+     "example": "The Centers for Disease Control reported that this rise is mainly driven by the clade Ib strain, which has become the dominant variant circulating across the nation.",
+     "focus": "which has become the dominant variant circulating across the nation"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "使用「be動詞 + 過去分詞」結構來表達主詞受到的動作。",
+     "example": "The agency noted that nearly eighty percent of individuals who tested positive had not finished their two-dose vaccination regimen.",
+     "focus": "tested positive"
+    },
+    {
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "使用現在分詞 V-ing 開頭的附屬子句來補充說明主要子句發生的背景或伴隨狀況。",
+     "example": "With social activities increasing toward the end of the year, health authorities urged people experiencing symptoms to wear a mask, seek prompt medical attention, and share their contact history.",
+     "focus": "With social activities increasing toward the end of the year"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/c5n4edp0xmmko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Education",
+   "title": "Pupils to have lessons in alternative school after building safety issues",
+   "title_zh": "因建築安全問題，學生將至替代學校上課",
+   "paragraphs": [
+    {
+     "en": "Students at a primary school in Carrickfergus will soon return to classrooms at other locations following sudden building safety issues. Sunnylands Primary School had to close starting from Monday after structural problems were discovered in the building.",
+     "zh": "由於突發的建築安全問題，卡里克弗格斯（Carrickfergus）一所小學的學生很快將在其他地點的教室恢復上課。桑尼蘭茲國民小學（Sunnylands Primary School）在該建築被發現結構問題後，自星期一起被迫關閉。"
+    },
+    {
+     "en": "Paul Givan, the education minister, announced that Carrickfergus Grammar and Carrickfergus Academy have offered space for the displaced pupils. He stated that modular units have been ordered as a longer-term solution while permanent repairs are carried out.",
+     "zh": "教育部長保羅・吉凡（Paul Givan）宣布，卡里克弗格斯文法學校（Carrickfergus Grammar）與卡里克弗格斯學院（Carrickfergus Academy）已為這些流離失所的學生提供空間。他表示，已訂購組合式房屋作為長期解決方案，同時將進行永久性的修繕工作。"
+    },
+    {
+     "en": "This situation marks the second time in recent months that a school building in the area has had to shut down temporarily due to safety concerns. An official previously told the Assembly that hundreds of children at another shared school facility had also been impacted by similar closures.",
+     "zh": "這種情況標誌著近幾個月來，該地區有學校建築第二次因安全疑慮而被迫暫時關閉。一位官員先前告訴議會，另一處共用校舍設施中的數百名兒童也受到了類似關閉事件的影響。"
+    },
+    {
+     "en": "Richard Pengelly, the Chief Executive of the Education Authority, noted that a lack of funding prevents proper preventative maintenance. Despite this, officials are quickly working to stabilize the situation so that children can resume their education on site rather than relying on remote learning.",
+     "zh": "教育局（Education Authority，簡稱EA）執行長理查・彭傑利（Richard Pengelly）指出，缺乏資金阻礙了適當的預防性維護。儘管如此，官員們正迅速致力於穩定局勢，以便孩子們能夠在現場恢復教育，而不是依賴遠距學習。"
+    }
+   ],
+   "words": 166,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "structural",
+     "pos": "adj.",
+     "zh": "結構上的"
+    },
+    {
+     "word": "displaced",
+     "pos": "adj.",
+     "zh": "流離失所的；無處可歸的"
+    },
+    {
+     "word": "modular",
+     "pos": "adj.",
+     "zh": "模組化的；組合式的"
+    },
+    {
+     "word": "preventative",
+     "pos": "adj.",
+     "zh": "預防性的"
+    },
+    {
+     "word": "stabilize",
+     "pos": "v.",
+     "zh": "使穩定"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "shut down",
+     "zh": "關閉；停業"
+    },
+    {
+     "phrase": "carry out",
+     "zh": "執行；進行"
+    },
+    {
+     "phrase": "rely on",
+     "zh": "依賴；依靠"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "本句使用被動語態來強調動作的承受者（結構問題），動詞採用「be動詞 + 過去分詞」的型態。",
+     "example": "Sunnylands Primary School had to close starting from Monday after structural problems were discovered in the building.",
+     "focus": "were discovered"
+    },
+    {
+     "point": "現在分詞作修飾語 (Present Participle as Modifier)",
+     "explain": "本句使用現在分詞「permanent」修飾名詞，或是用 V-ing 表主動與進行的概念，此處主要指長期的修繕工作正在進行。",
+     "example": "He stated that modular units have been ordered as a longer-term solution while permanent repairs are carried out.",
+     "focus": "are carried out"
+    },
+    {
+     "point": "副詞子句表時間 (Adverbial Clause of Time)",
+     "explain": "本句使用連接詞「while」引導時間副詞子句，表示某個動作持續進行的同時，另一個動作也在發生。",
+     "example": "He stated that modular units have been ordered as a longer-term solution while permanent repairs are carried out.",
+     "focus": "while permanent repairs are carried out"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r29l337o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "title": "Swimming spots 'not meeting minimum standards'",
+   "title_zh": "游泳地點「未達最低標準」",
+   "paragraphs": [
+    {
+     "en": "Official figures show that over two-thirds of swimming spots across England have achieved an excellent water quality rating. However, dozens of locations fail to meet minimum standards for safe and clean water.",
+     "zh": "官方數據顯示，英格蘭各地超過三分之二的游泳地點水質評級達到優秀。然而，有數十個地點未能達到安全與乾淨水質的最低標準。"
+    },
+    {
+     "en": "The Environment Department (Defra) checked 463 locations and reported that 93% met minimum water safety requirements. Furthermore, 89% received either an excellent or good rating, showing a slight increase from last year's 87%.",
+     "zh": "環境部（Defra）檢查了463個地點，並報告指出93%符合最低水質安全要求。此外，89%獲得優秀或良好的評級，比去年的87%微幅上升。"
+    },
+    {
+     "en": "Despite these positive results, 33 monitored bathing sites received a poor rating because they failed minimum standards. These problematic areas include Queen Elizabeth Gardens located in Salisbury, Wiltshire.",
+     "zh": "儘管有這些正面的結果，仍有33個受監測的戲水地點因未達最低標準而被評為差。這些有問題的區域包含位於威爾特郡索爾茲伯里的伊麗莎白女王花園。"
+    },
+    {
+     "en": "The Environment Agency monitored harmful bacteria such as Escherichia coli and intestinal enterococci in the water during the official bathing season. This monitoring period ran from May 15 until September 30.",
+     "zh": "環境署在官方戲水季節期間，監測了水中的有害細菌，例如大腸桿菌與腸道球菌。這個監測期間從5月15日一直持續到9月30日。"
+    },
+    {
+     "en": "Environmental officials explained that the high number of poor sites this year was partly caused by dry weather during the summer. In addition, the agency added 13 new swimming spots at the start of the season, which were more likely to fail since they lacked previous management.",
+     "zh": "環境官員解釋說，今年差勁地點數量偏高，部分原因是夏天的乾旱天氣。此外，該署在季初增加了13個新的游泳地點，這些新地點因為先前缺乏管理，更有可能不合格。"
+    },
+    {
+     "en": "Water minister Emma Hardy stated that progress is being made toward cleaner waters, but authorities must move further and faster. Meanwhile, industry groups and environmental campaigners continue to demand serious action against sewage spills and pollution sources.",
+     "zh": "水利大臣艾瑪·哈迪表示，朝著更乾淨水質的目標正在取得進展，但當局必須走得更遠、更快。同時，產業團體與環保人士持續要求針對汙水排放與汙染源採取嚴厲行動。"
+    }
+   ],
+   "words": 208,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "rating",
+     "pos": "n.",
+     "zh": "評級"
+    },
+    {
+     "word": "monitor",
+     "pos": "v.",
+     "zh": "監測"
+    },
+    {
+     "word": "bacteria",
+     "pos": "n.",
+     "zh": "細菌"
+    },
+    {
+     "word": "spill",
+     "pos": "n.",
+     "zh": "溢流"
+    },
+    {
+     "word": "authority",
+     "pos": "n.",
+     "zh": "當局"
+    },
+    {
+     "word": "campaigner",
+     "pos": "n.",
+     "zh": "活動人士"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "meet standards",
+     "zh": "符合標準"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞子句 (Relative clause)",
+     "explain": "用關代which引導形容詞子句，修飾前面的先行詞new swimming spots。",
+     "example": "In addition, the agency added 13 new swimming spots at the start of the season, which were more likely to fail since they lacked previous management.",
+     "focus": "which were more likely to fail since they lacked previous management"
+    },
+    {
+     "point": "被動語態 (Passive voice)",
+     "explain": "表示主詞受到動作影響，結構為be動詞加上過去分詞。",
+     "example": "These problematic areas include Queen Elizabeth Gardens located in Salisbury, Wiltshire.",
+     "focus": "located"
+    },
+    {
+     "point": "現在分詞當形容詞 (Present participle as adjective)",
+     "explain": "用V-ing形式修飾名詞，表達主動或進行的概念。",
+     "example": "The Environment Agency monitored harmful bacteria such as Escherichia coli and intestinal enterococci in the water during the official bathing season.",
+     "focus": "harmful"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/environment/2026/dec/02/england-designated-river-swimming-spots-fail-water-quality-tests-environment-agency",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "title": "Four in five of England’s designated river swimming spots fail water quality tests",
+   "title_zh": "英國近五分之四的指定河川游泳點水質檢測未過關",
+   "paragraphs": [
+    {
+     "en": "Official data reveals that four-fifths of designated river swimming spots across England failed to reach the minimum water quality standard, meaning swimming is not advised. The Environment Agency tested twenty river sites and rated sixteen of them as poor, which is the lowest possible grade. These results were determined by checking for specific bacteria originating from human and animal waste.",
+     "zh": "官方資料顯示，英格蘭各地指定河川游泳點中有五分之四未能達到最低水質標準，這意味著不建議游泳。環境署檢測了二十個河川地點，將其中十六個評為最差的「貧乏」等級。這些結果是透過檢測源自人類與動物排泄物的特定細菌來決定的。"
+    },
+    {
+     "en": "Several well-known rivers failed the standard, including the River Wharfe in West Yorkshire, the River Cam in Cambridge, and the Thames in London, which only recently became a designated bathing site. The testing period takes place from the middle of May through the end of September each year. The Department for Environment, Food and Rural Affairs stated that the low scores happened because thirteen new bathing waters were added this year, and these locations had not been managed under past standards before.",
+     "zh": "幾條知名的河流皆未達標準，包含西約克郡的惠夫河、劍橋的卡姆河，以及倫敦不久前才成為指定戲水點的泰晤士河。檢測期間為每年五月中旬到九月底。環境食品暨鄉村事務部表示，低分出現的原因在於今年新增了十三處戲水水域，而這些地點先前並未按照戲水水質標準進行管理。"
+    },
+    {
+     "en": "James Wallace, the chief executive officer of River Action, pointed out that simply monitoring pollution does not stop it. Communities want water companies to halt sewage discharges so the public can swim safely and nature can survive. He added that upcoming legislation must provide properly funded regulators, serious penalties for polluters, and special administration for failing water companies.",
+     "zh": "「河流行動」執行長詹姆斯·華萊士指出，單純監控汙染並無法阻止汙染。社區希望水務公司停止排放汙水，以便大眾能安全游泳且自然生態得以存續。他補充說，即將推出的法規必須提供資金充足的監管機構、對汙染者的嚴厲處罰，以及針對不合格水務公司的特別管理。"
+    },
+    {
+     "en": "Pollution at English bathing sites mainly comes from sewage releases by water companies, agricultural runoff, and water running off city streets and roads. Studies show that these sites are five times more likely to face pollution compared to European Union locations. Nevertheless, looking at all four hundred sixty-three sites combined, ninety-three percent met the minimum requirement and over half earned an excellent rating, showing a slight increase compared to the previous year.",
+     "zh": "英格蘭戲水點的汙染主要來自水務公司的汙水排放、農業逕流，以及城市街道與道路的地面逕流。研究顯示，與歐盟地點相比，這些戲水點面臨汙染的可能性高出五倍。不過，綜觀全部四百六十三個地點，百分之九十三達到了最低要求，且超過半數獲得優良評等，與去年相比顯示出微幅成長。"
+    },
+    {
+     "en": "Alan Lovell, the chair of the Environment Agency, mentioned that bathing waters are cleaning up thanks to agency actions. Although problems still exist in certain areas, officials plan to use regulatory powers and inspections to tackle pollution sources and hold companies accountable.",
+     "zh": "環境署主席艾倫·洛夫韋爾提到，由於該署的行動，戲水水域正在變得乾淨。雖然某些地區仍存在問題，但官員計畫利用監管權力與稽查來處理汙染源，並讓企業負起責任。"
+    }
+   ],
+   "words": 314,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "designate",
+     "pos": "v.",
+     "zh": "指定，指派"
+    },
+    {
+     "word": "minimum",
+     "pos": "adj.",
+     "zh": "最低的，最小的"
+    },
+    {
+     "word": "bacteria",
+     "pos": "n.",
+     "zh": "細菌"
+    },
+    {
+     "word": "legislation",
+     "pos": "n.",
+     "zh": "法律，立法"
+    },
+    {
+     "word": "regulator",
+     "pos": "n.",
+     "zh": "監管機構，管理者"
+    },
+    {
+     "word": "penalty",
+     "pos": "n.",
+     "zh": "處罰，懲罰"
+    },
+    {
+     "word": "agricultural",
+     "pos": "adj.",
+     "zh": "農業的"
+    },
+    {
+     "word": "inspection",
+     "pos": "n.",
+     "zh": "檢查，視察"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "fail to",
+     "zh": "未能..."
+    },
+    {
+     "phrase": "point out",
+     "zh": "指出"
+    },
+    {
+     "phrase": "hold someone accountable",
+     "zh": "追究某人的責任"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Pronoun)",
+     "explain": "使用關代 which 引導子句，用來補充說明前面的先行詞 River Thames。",
+     "example": "the Thames in London, which only recently became a designated bathing site.",
+     "focus": "which only recently became a designated bathing site"
+    },
+    {
+     "point": "名詞子句 (Noun Clause)",
+     "explain": "使用連接詞 that 引導名詞子句，在句中擔任受詞，說明 stated 的內容。",
+     "example": "The Department for Environment, Food and Rural Affairs stated that the low scores happened because thirteen new bathing waters were added this year",
+     "focus": "that the low scores happened because thirteen new bathing waters were added this year"
+    },
+    {
+     "point": "不定詞表示目的 (Infinitive of Purpose)",
+     "explain": "使用 to 不定詞片語來表達前面動作的目的（為什麼要讓公眾安全游泳）。",
+     "example": "Communities want water companies to halt sewage discharges so the public can swim safely and nature can survive.",
+     "focus": "to halt sewage discharges"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "title": "Rosebank oilfield decision looks likely to be postponed until 2027",
+   "title_zh": "羅斯班克油田決定可能延至二○二七年",
+   "paragraphs": [
+    {
+     "en": "The final decision on the Rosebank oilfield will likely be postponed until 2027 because the energy secretary has not yet advised regulators on whether to approve the project. Government sources previously expected Miatta Fahnbulleh to announce the choice before Christmas after internal debates inside the Labour party.",
+     "zh": "羅斯班克油田的最終決定可能會延至二○二七年，因為能源大臣尚未就是否批准該計畫向監管機構提出建議。政府消息人士先前預期，在工黨內部辯論之後，米亞塔·法恩布利將在耶誕節前宣布這項選擇。"
+    },
+    {
+     "en": "Sources close to the matter state that Fahnbulleh has not yet given her recommendation to the North Sea Transition Authority (NSTA). Since the regulator requires several weeks to finalize the announcement after receiving a recommendation, officials note it will not be ready before the end of the year.",
+     "zh": "接近此事的消息人士表示，法恩布利尚未向北海過渡管理局（NSTA）提供她的建議。由於監管機構在收到建議後需要數週時間來定案公告，官員指出這在年底前不會準備好。"
+    },
+    {
+     "en": "This delay worries Labour insiders who fear it will worsen deep divisions within the parliamentary party. One source mentioned that the delay increases the stakes when the decision is finally made, making the splits worse rather than better.",
+     "zh": "這種延遲讓工黨內部人士感到擔憂，他們擔心這會惡化議會黨團內部的深層分歧。一位消息人士提到，延遲提高了最終做出決定時的風險，使分裂變得更糟而不是更好。"
+    },
+    {
+     "en": "An energy department spokesperson explained that any decision on Rosebank will follow a process considering all relevant evidence, including public feedback and environmental assessments. Meanwhile, rival groups of Labour members of parliament have stepped up their lobbying efforts regarding the scheme.",
+     "zh": "能源部門發言人解釋說，關於羅斯班克油田的任何決定都將遵循考量所有相關證據的程序，包括公眾回饋和環境評估。同時，工黨國會議員的對立團體也加大了他們對該計畫的遊說力度。"
+    },
+    {
+     "en": "Nearly one hundred Labour MPs wrote to the prime minister to state their opposition, with several government figures warning they could resign if it moves forward. Conversely, dozens of MPs are calling for approval to show commitment to Scotland.",
+     "zh": "近百名工黨國會議員致函總理表明反對立場，多位政府人物警告如果計畫推進他們可能會辭職。相反地，數十名國會議員呼籲予以批准，以展現對蘇格蘭的承諾。"
+    }
+   ],
+   "words": 213,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "postpone",
+     "pos": "v.",
+     "zh": "延期"
+    },
+    {
+     "word": "regulator",
+     "pos": "n.",
+     "zh": "監管機構"
+    },
+    {
+     "word": "internal",
+     "pos": "adj.",
+     "zh": "內部的"
+    },
+    {
+     "word": "recommendation",
+     "pos": "n.",
+     "zh": "建議"
+    },
+    {
+     "word": "assessment",
+     "pos": "n.",
+     "zh": "評估"
+    },
+    {
+     "word": "opposition",
+     "pos": "n.",
+     "zh": "反對"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "step up",
+     "zh": "加強、提高"
+    },
+    {
+     "phrase": "write to",
+     "zh": "寫信給"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Pronoun)",
+     "explain": "此處使用關代子句來修飾先行詞 Labour insiders，補充說明他們的擔憂。",
+     "example": "This delay worries Labour insiders who fear it will worsen deep divisions within the parliamentary party.",
+     "focus": "who fear it will worsen deep divisions within the parliamentary party"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "此處使用被動語態表示最終決定將被延期。",
+     "example": "The final decision on the Rosebank oilfield will likely be postponed until 2027 because the energy secretary has not yet advised regulators on whether to approve the project.",
+     "focus": "will likely be postponed"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Education",
+   "title": "Badenoch brands school plans 'evil' in angry clash with PM",
+   "title_zh": "貝德諾赫在與首相的激烈交鋒中 痛批學校計畫「邪惡」",
+   "paragraphs": [
+    {
+     "en": "Conservative leader Kemi Badenoch recently denounced Labour plans for the school curriculum in England as evil during a tense exchange in the House of Commons. Speaking at Prime Minister's Questions, she accused government ministers of lowering education standards and destroying outcomes for a generation of students. In response, Prime Minister Andy Burnham defended the proposals, arguing that they would widen life opportunities for school leavers.",
+     "zh": "保守黨領袖凱米·貝德諾赫最近在英國下議院的一次緊張交鋒中，痛批工黨對英格蘭學校課程的計畫「邪惡」。她在首相質問時段發言時，指責政府部長們降低教育水準並毀了一代學生的學習成果。對此，首相安迪·伯恩漢為這些提案進行辯護，主張這些提案將拓寬畢業生的生活機會。"
+    },
+    {
+     "en": "The controversial changes unveiled on Monday would expand GCSE options to include creative and technical subjects such as ceramics and game design. Teenagers could choose these alternative courses instead of traditional humanities or foreign languages. Additionally, the government might remove the legal requirement for students to take the grammar, punctuation and spelling test at Year Six, focusing instead on speaking and listening skills throughout the year.",
+     "zh": "這項週一公佈的爭議性變革將擴大學校普通證書（GCSE）的選修範圍，納入陶瓷和遊戲設計等創意與技術科目。青少年可以選擇這些替代課程，來代替傳統的人文學科或外語。此外，政府可能會取消學生在小學六年級參加文法、標點符號與拼字測驗的法律要求，改為在整年中評量學生的口語與聆聽技巧。"
+    },
+    {
+     "en": "While Labour argues that the updates could help prepare pupils for modern work, the Conservatives claim that disadvantaged children might be dissuaded from choosing academic options. During the debate, the prime minister criticized the opposition party for previously ignoring technical education and turning schools into exam factories. Meanwhile, Badenoch described the proposed changes as a form of bigotry, stating that she chose her words very carefully.",
+     "zh": "雖然工黨主張這些更新有助於為學生做好進入現代職場的準備，但保守黨聲稱這可能會勸退弱勢兒童選擇學術選項。在辯論期間，首相批評反對黨過去忽視技術教育並將學校變成考試工廠。同時，貝德諾赫將這些擬議的變革形容為一種偏執，並表示她選擇字眼時非常小心。"
+    },
+    {
+     "en": "The proposed curriculum is planned to take effect from September 2028, with updated GCSEs introduced in phases from September 2029. The government has stated that it will consult the public on these proposals before implementation. However, the fiery clash between political leaders highlights deeply different visions for the future of the nation's education system.",
+     "zh": "擬議中的課程計畫於2028年9月開始實施，更新後的GCSE則自2029年9月起分階段導入。政府已表示將在實施前就這些提案諮詢大眾。然而，政治領袖之間的激烈交鋒凸顯出對該國教育系統未來截然不同的願景。"
+    }
+   ],
+   "words": 251,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "denounce",
+     "pos": "v.",
+     "zh": "公開指責、痛批"
+    },
+    {
+     "word": "curriculum",
+     "pos": "n.",
+     "zh": "課程"
+    },
+    {
+     "word": "propose",
+     "pos": "v.",
+     "zh": "提議、提出"
+    },
+    {
+     "word": "alternative",
+     "pos": "adj.",
+     "zh": "替代的"
+    },
+    {
+     "word": "disadvantaged",
+     "pos": "adj.",
+     "zh": "弱勢的、貧困的"
+    },
+    {
+     "word": "implementation",
+     "pos": "n.",
+     "zh": "實施、執行"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "take effect",
+     "zh": "生效、實施"
+    },
+    {
+     "phrase": "in response",
+     "zh": "作為回應"
+    },
+    {
+     "phrase": "prepare for",
+     "zh": "為……做準備"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "現在分詞當形容詞 (Present Participle as Adjective)",
+     "explain": "句中的「competing」或「rising」概念類似，此處以分詞修飾前面的名詞，表達主動的狀態。",
+     "example": "Teenagers could choose these alternative courses instead of traditional humanities or foreign languages.",
+     "focus": "alternative courses"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "使用「be + 過去分詞」結構來強調動作的承受者，此處指更新後的考試將被導入。",
+     "example": "with updated GCSEs introduced in phases from September 2029.",
+     "focus": "introduced in phases"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "title": "November first month ever where average world temperature was 2C above preindustrial era",
+   "title_zh": "十一月成為有紀錄以來全球平均氣溫首度比工業化前高出攝氏2度的一個月",
+   "paragraphs": [
+    {
+     "en": "Scientists report that November became the first month in history with an average global temperature rising more than 2 degrees Celsius above the preindustrial era baseline. This deeply concerning news was revealed through preliminary data from the Copernicus Climate Change Service, which operates as the European Union Earth observation programme.",
+     "zh": "科學家報告指出，十一月成為歷史上第一個全球平均氣溫比工業化前基準高出攝氏2度以上的一個月。這項令人深感擔憂的消息是透過歐盟地球觀測計畫「哥白尼氣候變化服務」的初步資料所揭露的。"
+    },
+    {
+     "en": "Although a single month is too brief to confirm that the Paris climate agreement upper target is permanently broken, researchers warn it may serve as a warning sign for a much warmer planet. Unless fossil fuel emissions are quickly phased out, scientists explain that temperatures will keep climbing.",
+     "zh": "儘管單單一個月過於短暫，無法確認巴黎氣候協議的上限目標已經被永久打破，但研究人員警告，這可能是更炎熱星球的一個警訊。科學家解釋，除非化石燃料排放迅速被逐步淘汰，否則氣溫將持續攀升。"
+    },
+    {
+     "en": "A combination of long term global heating and an unusually strong El Nino is driving this extended temperature spike. The burning of oil, gas, and coal by humans has added greenhouse gases to the atmosphere, while the powerful ocean heat discharge from the Pacific Ocean has pushed global temperatures even higher.",
+     "zh": "長期全球暖化與異常強烈的聖嬰現象相結合，正推動這波持續的氣溫飆升。人類燃燒石油、天然氣和煤炭將溫室氣體加入大氣中，而來自太平洋強大的海洋熱能釋放則將全球氣溫推得更高。"
+    },
+    {
+     "en": "Experts note that 2026 has a growing likelihood of becoming the hottest year since modern measurements started in 1850. Furthermore, under current policies, the planet is on course to heat up significantly by the end of the century, bringing serious environmental catastrophes.",
+     "zh": "專家指出，2026年成為自1850年開始現代測量以來最熱年份的可能性正不斷增加。此外，在當前的政策下，地球正朝著在本世紀末顯著變暖的方向發展，這將帶來嚴重的環境災難。"
+    },
+    {
+     "en": "During recent climate talks, delegates discussed ways to reduce emissions and handle the overshoot above 1.5 degrees Celsius. However, rich nations offered no new money for these efforts, and the conference ultimately ended in disagreement.",
+     "zh": "在最近的氣候談話中，代表們討論了減少排放以及應對超過攝氏1.5度的方法。然而，富裕國家沒有為這些努力提供新的資金，會議最終在意見不合中結束。"
+    }
+   ],
+   "words": 226,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "preliminary",
+     "pos": "adj.",
+     "zh": "初步的"
+    },
+    {
+     "word": "baseline",
+     "pos": "n.",
+     "zh": "基準"
+    },
+    {
+     "word": "delegate",
+     "pos": "n.",
+     "zh": "代表"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "phase out",
+     "zh": "逐步淘汰"
+    },
+    {
+     "phrase": "on course to",
+     "zh": "朝著…的方向發展"
+    },
+    {
+     "phrase": "end in",
+     "zh": "以…告終"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Pronoun)",
+     "explain": "此處使用關代which引導子句，用來補充說明前面的 Copernicus Climate Change Service。",
+     "example": "This deeply concerning news was revealed through preliminary data from the Copernicus Climate Change Service, which operates as the European Union Earth observation programme.",
+     "focus": "which operates as the European Union Earth observation programme"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "此句使用「be動詞 + 過去分詞 (was revealed)」來表達新聞被初步資料所揭露的被動語義。",
+     "example": "This deeply concerning news was revealed through preliminary data from the Copernicus Climate Change Service, which operates as the European Union Earth observation programme.",
+     "focus": "was revealed"
+    },
+    {
+     "point": "副詞子句 (Adverbial Clause)",
+     "explain": "此句使用連接詞Unless引導條件副詞子句，表達「除非化石燃料排放被逐步淘汰」的假設條件。",
+     "example": "Unless fossil fuel emissions are quickly phased out, scientists explain that temperatures will keep climbing.",
+     "focus": "Unless fossil fuel emissions are quickly phased out"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
+   "source": "The Guardian",
+   "topic": "Science",
+   "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened",
+   "title_zh": "100名專家兵棋推演大西洋重要洋流崩潰：結果如此",
+   "paragraphs": [
+    {
+     "en": "European experts and officials recently participated in roleplaying exercises to explore a potential weakening or collapse of the Atlantic meridional overturning circulation (Amoc). Staged by the Strategic Climate Risk Initiative (SCRI) in several capitals, these sessions aimed to help societies confront severe climate tipping points.",
+     "zh": "歐洲專家與官員最近參與了角色扮演演練，以探討大西洋經向翻轉環流（Amoc）潛在的減弱或崩潰。這些由戰略氣候風險倡議（SCRI）在多個首都舉辦的會議，旨在協助社會正視嚴重的氣候臨界點。"
+    },
+    {
+     "en": "The vital ocean current brings warm tropical water to Europe, but it has already slowed down due to climate breakdown. Models suggest that the current will eventually cross a tipping point, leading to extreme cold winters and chaotic monsoon rains in the future.",
+     "zh": "這個至關重要的洋流為歐洲帶來溫暖的熱帶海水，但由於氣候崩潰，它已經減緩。模型顯示，該洋流最終將跨越臨界點，導致未來出現極端寒冷的冬季以及混亂的季風降雨。"
+    },
+    {
+     "en": "One hundred experts from various institutions formed a hypothetical taskforce to test how they would respond as threats escalated. SCRI executive director Laurie Laybourn noted that the exercise successfully brought distant future risks into the present to encourage proactive planning.",
+     "zh": "來自各機構的一百名專家組成了一個假想的工作小組，以測試他們在威脅升級時將如何反應。SCRI執行長勞瑞・萊布恩指出，這項演練成功地將遙遠未來的風險帶入現在，以鼓勵積極的規劃。"
+    },
+    {
+     "en": "Governments in Europe are beginning to take this threat seriously. For instance, the Icelandic government referred the matter to its national security council last year, while the European Commission proposed including extreme risks in climate plans.",
+     "zh": "歐洲各國政府開始嚴肅看待這個威脅。例如，冰島政府去年將此議題提交給國家安全委員會，而歐洲委員會則提議將極端風險納入氣候計畫中。"
+    },
+    {
+     "en": "Although experts note that the chosen scenario was quite fast, the sessions highlighted that current institutions struggle to match the scale of climate challenges. Researchers emphasize that taking preventive steps now remains essential to protect vulnerable populations.",
+     "zh": "雖然專家指出所選的情境相當快速，但這些會議突顯出目前的機構很難應對氣候挑戰的規模。研究人員強調，現在採取預防措施對於保護弱勢族群仍然至關重要。"
+    }
+   ],
+   "words": 201,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "circulation",
+     "pos": "n.",
+     "zh": "循環、流通"
+    },
+    {
+     "word": "hypothetical",
+     "pos": "adj.",
+     "zh": "假設的"
+    },
+    {
+     "word": "escalate",
+     "pos": "v.",
+     "zh": "升高、惡化"
+    },
+    {
+     "word": "proactive",
+     "pos": "adj.",
+     "zh": "積極主動的"
+    },
+    {
+     "word": "vulnerable",
+     "pos": "adj.",
+     "zh": "脆弱的、易受傷害的"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "struggle to",
+     "zh": "掙扎著要做…、難以…"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "不定詞作目的用 (Infinitive of Purpose)",
+     "explain": "用 toV 片語來表示舉辦這些會議的目的，即協助社會正視氣候臨界點。",
+     "example": "Staged by the Strategic Climate Risk Initiative (SCRI) in several capitals, these sessions aimed to help societies confront severe climate tipping points.",
+     "focus": "to help societies confront severe climate tipping points"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "採用「be + 過去分詞」的被動結構，強調議題被冰島政府提交給國家安全委員會。",
+     "example": "For instance, the Icelandic government referred the matter to its national security council last year, while the European Commission proposed including extreme risks in climate plans.",
+     "focus": "referred the matter"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/02/climate/record-november-temperature-2-degrees",
+   "source": "CNN",
+   "topic": "Environment",
+   "title": "The planet just exceeded an alarming milestone for the first time, new data shows",
+   "title_zh": "新資料顯示，全球氣溫首次突破令人擔憂的里程碑",
+   "paragraphs": [
+    {
+     "en": "New data from the Copernicus Climate Change Service shows that November was the first month in recorded history when global warming reached and slightly exceeded two degrees Celsius above preindustrial levels. This important milestone serves as a serious warning because the Paris Agreement aimed to limit global warming to well below that number to prevent severe climate consequences.",
+     "zh": "來自哥白尼氣候變遷服務（Copernicus Climate Change Service）的新資料顯示，十一月是記錄史上第一個全球暖化達到並稍微超過工業化前水準攝氏兩度的月份。這個重要的里程碑是一個嚴重的警告，因為巴黎協定（Paris Agreement）旨在將全球暖化限制在遠低於該數字的範圍，以預防嚴重的氣候後果。"
+    },
+    {
+     "en": "Climate scientists point out that the temporary crossing of this limit is a flashing red signal. Although the Paris goal focuses on long-term averages rather than a single month, this event demonstrates how fast the Earth is warming as greenhouse gases like carbon dioxide and methane build up in the air.",
+     "zh": "氣候科學家指出，暫時跨越這個界線是一個閃爍的紅色訊號。雖然巴黎的目標聚焦於長期平均值而非單一月份，但此事件展示了隨著二氧化碳和甲烷等溫室氣體在空氣中累積，地球暖化的速度有多快。"
+    },
+    {
+     "en": "While the November figures are still preliminary and could face minor changes, experts believe the main conclusion will remain the same. The month also broke previous records by being unusually warm compared to all months since data collection started in 1940. Furthermore, fifteen days during November reached or passed the two-degree mark.",
+     "zh": "雖然十一月的數字仍屬初步資料且可能面臨微幅調整，但專家相信主要的結論將保持不變。與自1940年開始資料收集以來的所有的月份相比，該月份也因異常溫暖而打破了先前的紀錄。此外，十一月期間有十五天達到或超過了兩度的門檻。"
+    },
+    {
+     "en": "Researchers explained that this extreme warmth happened because of a strong El Nino event combined with long-term global warming caused by human activities. Experts warn that the world is on track to permanently pass the two-degree threshold in the middle of the 2040s unless people quickly reduce climate pollution.",
+     "zh": "研究人員解釋，這種極端的溫暖是由強烈聖嬰現象（El Nino）結合人類活動造成的長期全球暖化所發生的。專家警告說，除非人們迅速減少氣候汙染，否則世界預計將在2040年代中期永久超越兩度的門檻。"
+    }
+   ],
+   "words": 210,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "milestone",
+     "pos": "n.",
+     "zh": "里程碑"
+    },
+    {
+     "word": "preliminary",
+     "pos": "adj.",
+     "zh": "初步的"
+    },
+    {
+     "word": "threshold",
+     "pos": "n.",
+     "zh": "門檻；界線"
+    },
+    {
+     "word": "consequence",
+     "pos": "n.",
+     "zh": "結果；後果"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "point out",
+     "zh": "指出"
+    },
+    {
+     "phrase": "on track",
+     "zh": "進展順利；有望"
+    },
+    {
+     "phrase": "build up",
+     "zh": "累積；逐漸增加"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "被動語態 (Passive voice)",
+     "explain": "使用「be動詞 + 過去分詞」來表達資料可能面臨微幅調整。",
+     "example": "While the November figures are still preliminary and could face minor changes, experts believe the main conclusion will remain the same.",
+     "focus": "are still preliminary"
+    },
+    {
+     "point": "副詞子句 (Adverbial clause)",
+     "explain": "用連接詞unless引導條件副詞子句，表示「除非…否則…」。",
+     "example": "Experts warn that the world is on track to permanently pass the two-degree threshold in the middle of the 2040s unless people quickly reduce climate pollution.",
+     "focus": "unless people quickly reduce climate pollution"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/02/health/covid-19-variant-perijove",
+   "source": "CNN",
+   "topic": "Health",
+   "title": "A new Covid-19 variant is driving up cases in the US. Here’s what to know",
+   "title_zh": "新的新冠肺炎變異株正在美國推升病例。以下是需要了解的事項",
+   "paragraphs": [
+    {
+     "en": "Respiratory illnesses are rising in the United States, with flu and a heavily mutated new coronavirus variant spreading around the same time. The new variant is called PJ.2.1, and researchers nicknamed it perijove. Experts noted that having both illnesses circulate together is unusual for this time of the year.",
+     "zh": "呼吸道疾病在美國逐漸增加，流感與一個高度突變的新新冠病毒變異株同時在各地傳播。這個新變異株稱為PJ.2.1，研究人員將其暱稱為perijove。專家指出，這兩種疾病同時流行在今年這個時期並不常見。"
+    },
+    {
+     "en": "The World Health Organization (WHO) published a risk evaluation showing that PJ.2.1 possesses numerous changes on its spike protein compared to its closest relative. Scientists observed that the variant binds strongly to ACE2 receptors, which are doorways used by viruses to enter human cells. This characteristic tends to make the infection process faster.",
+     "zh": "世界衛生組織（WHO）發布了一項風險評估顯示，與其最近的親戚相比，PJ.2.1在其棘蛋白上擁有眾多改變。科學家觀察到，該變異株與ACE2受體的結合力很強，這是病毒用來進入人體細胞的大門。這項特徵通常會使感染過程更快。"
+    },
+    {
+     "en": "Despite these major genetic changes, laboratory tests indicate that human antibodies can still recognize and neutralize features of PJ.2.1. People who received updated vaccines targeting related Omicron family strains showed good antibody responses. Researchers at Columbia University are currently testing the new variant against blood samples from Americans who received the latest shots.",
+     "zh": "儘管有這些重大的基因變化，實驗室測試表明人類抗體仍然可以識別並中和PJ.2.1的特徵。接種了針對相關Omicron家族病毒株之更新疫苗的人表現出良好的抗體反應。哥倫比亞大學的研究人員目前正將新變異株與接種最新疫苗的美國人血液樣本進行測試。"
+    },
+    {
+     "en": "While the variant has appeared in at least eighteen countries, health experts believe it is unlikely to trigger massive waves of infection. Our immune systems retain tools from past infections and vaccines to fight off unfamiliar threats. Dr. Jennifer Nuzzo mentioned that more people might catch mild sickness, but severe cases requiring hospitalization remain steady.",
+     "zh": "雖然該變異株已出現在至少十八個國家，但健康專家認為它不太可能引發大規模的感染浪潮。我們的免疫系統保留了來自過去感染和疫苗的工具來對抗不熟悉的威脅。珍妮佛·努佐（Jennifer Nuzzo）博士提到，可能會有更多人得到輕微生病，但需要住院的嚴重病例保持平穩。"
+    },
+    {
+     "en": "Medical professionals remind the public that combo test kits checking for flu and Covid are widely available in pharmacies. Older adults and individuals with weaker immune systems should consider boosting their protection before joining holiday gatherings. As Dr. Andrew Pekosz stated, it takes about two weeks to achieve maximum protection from a vaccine.",
+     "zh": "醫療專業人員提醒大眾，檢查流感和新冠肺炎的複合式檢測試劑在藥局隨處可買到。長者和免疫系統較弱的個人在參加節日聚會前應考慮加強防護。正如安德魯·佩科斯（Andrew Pekosz）博士所言，從疫苗獲得最大保護大約需要兩週的時間。"
+    }
+   ],
+   "words": 263,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "variant",
+     "pos": "n.",
+     "zh": "變異株"
+    },
+    {
+     "word": "receptor",
+     "pos": "n.",
+     "zh": "受體"
+    },
+    {
+     "word": "antibody",
+     "pos": "n.",
+     "zh": "抗體"
+    },
+    {
+     "word": "neutralize",
+     "pos": "v.",
+     "zh": "中和"
+    },
+    {
+     "word": "hospitalization",
+     "pos": "n.",
+     "zh": "住院"
+    },
+    {
+     "word": "pharmacy",
+     "pos": "n.",
+     "zh": "藥局"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "spread around",
+     "zh": "四處傳播"
+    },
+    {
+     "phrase": "fight off",
+     "zh": "擊退；對抗"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Pronoun)",
+     "explain": "用來引導形容詞子句，修飾前面的名詞 receptors。",
+     "example": "Scientists observed that the variant binds strongly to ACE2 receptors, which are doorways used by viruses to enter human cells.",
+     "focus": "which are doorways used by viruses to enter human cells"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "表示主詞接受動作，結構為 be 動詞加過去分詞 are available。",
+     "example": "Medical professionals remind the public that combo test kits checking for flu and Covid are widely available in pharmacies.",
+     "focus": "are widely available"
+    },
+    {
+     "point": "不定詞作副詞用表目的 (Infinitive of Purpose)",
+     "explain": "用來補充說明動作的目的，回答「為什麼」的問題。",
+     "example": "As Dr. Andrew Pekosz stated, it takes about two weeks to achieve maximum protection from a vaccine.",
+     "focus": "to achieve maximum protection from a vaccine"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/02/travel/the-worlds-oldest-food-trail-lets-you-taste-10-000-years-of-history-in-a-weekend",
+   "source": "CNN",
+   "topic": "Travel",
+   "title": "The world’s oldest food trail lets you taste 10,000 years of history in a weekend",
+   "title_zh": "全球最古老的食物步道：讓你能在週末品嚐一萬年的歷史",
+   "paragraphs": [
+    {
+     "en": "Central Turkey offers travelers a chance to experience ten thousand years of culinary history over a single weekend. While Istanbul has long been famous for its dining scene, the true foundation of Turkish cooking lies in the heartland of Anatolia. This region combines the traditions of many ancient civilizations that once ruled the land, including the Hittites, Persians, and Ottomans. Today, food lovers can easily travel by high-speed train to explore these deep historical roots.",
+     "zh": "土耳其中部為旅客提供了一個在單一週末體驗一萬年飲食歷史的機會。雖然伊斯坦堡長久以來以其餐飲風貌聞名，但土耳其料理真正的基石卻在安那托利亞（Anatolia）的心臟地帶。這個地區結合了曾經統治這片土地的許多古代文明的傳統，包括西臺人、波斯人以及鄂圖曼人。如今，美食愛好者可以輕鬆搭乘高速火車去探索這些深厚的歷史根源。"
+    },
+    {
+     "en": "In the south-central city of Konya, food culture draws from four distinct periods: Neolithic, Dervish, Seljuk, and Ottoman. Local restaurant owner Harun Dönmez works hard to revive nearly forgotten recipes from old documents. His restaurant serves unique local dishes such as slow-cooked lamb with apricots and an ancient tarragon soup that older residents once described to him. Not far away, the Mevlâna Museum houses the historic Matbah kitchen, where spiritual novices once proved their dedication through years of careful kitchen duties.",
+     "zh": "在中南部城市孔亞（Konya），飲食文化取材自四個不同的時期：新石器時代、德爾維希時代、塞爾柱時代以及鄂圖曼時代。當地餐廳老闆哈魯恩·多恩梅茲（Harun Dönmez）努力重現古老文獻中幾乎被遺忘的食譜。他的餐廳供應獨特的當地菜餚，例如慢煮杏桃羊肉，以及年長居民曾向他描述過的一道古老龍蒿湯。離此不遠的梅夫拉那博物館（Mevlâna Museum）內設有歷史悠久的馬特巴廚房，精神初學者過去曾在那裡透過多年的細心廚房職責來證明他們的奉獻精神。"
+    },
+    {
+     "en": "Further historical depth is found nearby at Çatalhöyük, a Neolithic settlement dating back between 7500 and 5200 BCE. This important archaeological site shows humanity's transition from hunting to settled farming. Excavations reveal uniform mud-brick homes equipped with clay ovens, grain-grinding stones, and ceramic bins for holding barley and wheat. Chemical tests on bones and pottery indicate that early villagers grew peas, kept animals, and baked bread in ways that strongly resemble modern Anatolian cooking methods.",
+     "zh": "在附近的加塔希于克（Çatalhöyük）可以發現更深厚的歷史，這是一個可追溯至公元前 7500 年至 5200 年間的新石器時代定居點。這個重要的考古遺址展示了人類從狩獵向定居農業的轉變。發掘顯示出配備有黏土烤爐、磨穀石以及用於存放大麥和小麥的陶製容器的整齊泥磚房。對骨骼和陶器的化學檢測表明，早期村民種育豌豆、飼養動物，並以極其類似現代安那托利亞烹調方式的方法烘烤麵包。"
+    },
+    {
+     "en": "Moving north by high-speed train, travelers reach Ankara, which became the modern capital of the Turkish Republic in 1923. The city now hosts diverse food options, but traditional regional dishes remain the favorite choice. A cozy cafe named Sobalı Köşk serves traditional breakfasts using handmade ingredients from the Black Sea coast. The cafe features an antique woodfire stove that reminds diners of the past, offering items like warm cornmeal with cheese and spicy pepper spreads.",
+     "zh": "搭乘高速火車向北移動，旅客將抵達安卡拉（Ankara），該市於 1923 年成為土耳其共和國的現代首都。這座城市現在擁有多樣化的美食選擇，但傳統的區域菜餚仍然是人們最喜愛的選擇。一家名為 Sobalı Köşk 的溫馨咖啡館使用來自黑海海岸的手工食材供應傳統早餐。該咖啡館設有一個令人回想起過去的古老木柴爐，提供如起司熱玉米麵和香辣胡椒抹醬等品項。"
+    },
+    {
+     "en": "Ankara also offers wonderful seafood and famous local kebabs. Restaurants such as Sargus Seafood bring in fresh catches from the three seas surrounding Anatolia. Meanwhile, local spots like Mutlu Kebap Tunus specialize in slow-roasted lamb slices over charcoal, while historical venues like Uludağ serve classic İskender kebab and a special cave-aged cheese. As Ersan Kaya explains, local legends suggest that the historical Ottoman sultans used to feed this special cheese to their soldiers before sending them into battle.",
+     "zh": "安卡拉也提供絕佳的海鮮和著名的當地烤肉串。諸如 Sargus Seafood 等餐廳從環繞安那托利亞的三個海域運來新鮮漁獲。同時，像 Mutlu Kebap Tunus 這樣的當地餐館專門製作炭火慢烤羊肉片，而像烏魯達（Uludağ）這樣的歷史場所則供應經典的伊斯坎德爾烤肉串以及一種特殊的洞穴熟成起司。正如埃爾桑·卡亞（Ersan Kaya）所解釋的，當地傳說暗示歷史上的鄂圖曼蘇丹過去常在派士兵上戰場前餵食他們這種特殊的起司。"
+    }
+   ],
+   "words": 384,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "culinary",
+     "pos": "adj.",
+     "zh": "烹飪的，美食的"
+    },
+    {
+     "word": "revive",
+     "pos": "v.",
+     "zh": "復興，使甦醒"
+    },
+    {
+     "word": "archaeological",
+     "pos": "adj.",
+     "zh": "考古學的"
+    },
+    {
+     "word": "transition",
+     "pos": "n.",
+     "zh": "轉變，過渡"
+    },
+    {
+     "word": "resemble",
+     "pos": "v.",
+     "zh": "相似，像"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "draw from",
+     "zh": "取材自，借鏡"
+    },
+    {
+     "phrase": "date back",
+     "zh": "追溯至"
+    },
+    {
+     "phrase": "bring in",
+     "zh": "引進，帶進"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "以分詞片語簡化副詞子句，補充說明動作發生的背景或狀態。",
+     "example": "Excavations reveal uniform mud-brick homes equipped with clay ovens, grain-grinding stones, and ceramic bins for holding barley and wheat.",
+     "focus": "equipped with clay ovens"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/02/style/rankin-photos-celebrity-portraits-contact-sheets",
+   "source": "CNN",
+   "topic": "Culture",
+   "title": "Bowie, Blondie and the photos they never expected you to see",
+   "title_zh": "鮑伊、布蘭蒂與那些他們從沒預料你會看到的照片",
+   "paragraphs": [
+    {
+     "en": "The British photographer Rankin has captured portraits of many famous people and leaders during his career spanning more than three decades. Starting with an encounter with David Bowie in 1995, he learned an invaluable lesson about photographing stars. Instead of holding a preconceived idea, he realized that he should interact with the actual person in the room.",
+     "zh": "英國攝影師藍金（Rankin）在他的職業生涯中，為許多知名人士與領袖拍攝過肖像，其資歷橫跨三十多年。從一九九五年與大衛·鮑伊（David Bowie）的相遇開始，他學到了關於拍攝明星的寶貴經驗。與其抱持既定印象，他意識到自己應該與身處同一個房間的真實人物進行互動。"
+    },
+    {
+     "en": "Those historic sessions resulted in raw black and white pictures of the famous musician twisting into unusual shapes. Today, those rolls of film, known as contact sheets, are part of a new exhibition and a four-hundred-page book titled Contact. Rankin always granted kill rights to his subjects, which allowed them to veto certain images and feel more relaxed during the creative process.",
+     "zh": "那些歷史性的拍攝過程，拍出了這位知名音樂人扭曲成不尋常形狀的原始黑白照片。如今，那些被稱為聯絡印樣的底片捲，成為一場全新展覽以及一本名為《Contact》的四百頁書籍的一部分。藍金總是賦予被拍攝者刪除權，這讓他們能夠否決某些影像，並在創作過程中感到更加放鬆。"
+    },
+    {
+     "en": "Throughout his career, Rankin has worked with numerous icons, including Heidi Klum, Mick Jagger, and Debbie Harry. He fondly remembers Heidi Klum as an energetic and positive model who brings great enthusiasm to her work. Working with Mick Jagger even led to a playful moment where the musician borrowed the camera to take pictures. When photographing Debbie Harry, he wanted to celebrate her natural beauty without hiding her age.",
+     "zh": "在他的職業生涯中，藍金曾與許多偶像合作，包括海蒂·克隆（Heidi Klum）、米克·傑格（Mick Jagger）與黛比·哈利（Debbie Harry）。他深情地回憶海蒂·克隆是一位充滿活力與積極的模特兒，為工作帶來了巨大的熱情。與米克·傑格的合作甚至帶來了一個有趣的時刻，這位音樂人借了相機來拍照。在拍攝黛比·哈利時，他希望讚頌其自然美，而不去掩飾她的年齡。"
+    },
+    {
+     "en": "After switching to digital photography in years past, Rankin recently experimented with artificial intelligence tools. However, this technology only made him appreciate physical photography more because it lacks genuine human collaboration. Even when photographing a waxwork of Kylie Minogue, he sought to capture the authentic character of the real pop star.",
+     "zh": "在過去幾年轉向數位攝影後，藍金最近嘗試了人工智慧工具。然而，這項技術只讓他更 apreciar 實體攝影，因為它缺乏真正的真人合作。即使在拍攝凱莉·米洛（Kylie Minogue）的蠟像時，他也試圖捕捉這位真實流行巨星的純粹特質。"
+    },
+    {
+     "en": "Not every subject was easy to manage, as former Venezuelan president Hugo Chávez refused to pose for a portrait. Although the politician made him wait, Rankin eventually caught a final shot of him boarding a helicopter. Looking back at these contact sheets, the photographer sees a visual time capsule of memories rather than a source of regret.",
+     "zh": "並非每個拍攝對象都容易應付，前委內瑞拉總統烏戈·查維茲（Hugo Chávez）就拒絕擺姿勢拍攝肖像。儘管這位政治人物讓他空等，藍金最終仍捕捉到他登上一架直升機的最後畫面。回顧這些聯絡印樣，這位攝影師看到的是記憶的視覺時間膠囊，而非遺憾的來源。"
+    }
+   ],
+   "words": 296,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "span",
+     "pos": "v.",
+     "zh": "持續、跨越"
+    },
+    {
+     "word": "invaluable",
+     "pos": "adj.",
+     "zh": "極具價值的、無價的"
+    },
+    {
+     "word": "preconceived",
+     "pos": "adj.",
+     "zh": "預想的、先入為主的"
+    },
+    {
+     "word": "veto",
+     "pos": "v.",
+     "zh": "否決、禁止"
+    },
+    {
+     "word": "enthusiasm",
+     "pos": "n.",
+     "zh": "熱情、熱忱"
+    },
+    {
+     "word": "authentic",
+     "pos": "adj.",
+     "zh": "真實的、地道的"
+    },
+    {
+     "word": "capsule",
+     "pos": "n.",
+     "zh": "膠囊、太空艙"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "look back at",
+     "zh": "回顧、回想"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞子句 (Relative Clause)",
+     "explain": "使用關代 which 引導子句，補充說明前面的整件事情或先行詞。",
+     "example": "Rankin always granted kill rights to his subjects, which allowed them to veto certain images and feel more relaxed during the creative process.",
+     "focus": "which allowed them to veto certain images and feel more relaxed during the creative process"
+    },
+    {
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "使用現在分詞 V-ing 表示伴隨發生的狀況或主動動作。",
+     "example": "Instead of holding a preconceived idea, he realized that he should interact with the actual person in the room.",
+     "focus": "Instead of holding a preconceived idea"
+    },
+    {
+     "point": "不定詞作目的副詞用 (Infinitive of Purpose)",
+     "explain": "使用 to 加原形動詞來表達做某事的目的（為了……）。",
+     "example": "When photographing Debbie Harry, he wanted to celebrate her natural beauty without hiding her age.",
+     "focus": "to celebrate her natural beauty without hiding her age"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+   "source": "NPR",
+   "topic": "Education",
+   "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+   "title_zh": "正在找工作？雇主比起AI技能更偏好批判性思考能力",
+   "paragraphs": [
+    {
+     "en": "A recent poll of 2,500 hiring decision-makers in the United States shows that employers greatly value traditional human skills over artificial intelligence skills when hiring entry-level workers. Released on Wednesday by the Lumina Foundation and Gallup, the report titled \"What Employers Value\" reveals that the rise of technology has not weakened the importance of basic abilities or higher education.",
+     "zh": "美國一項針對兩千五百名雇用決策者的最新民調顯示，雇主在招募基層員工時，非常重視傳統的人際技能，勝過人工智慧技能。該報告由露米娜基金會（Lumina Foundation）與蓋洛普（Gallup）於週三發布，題為「雇主重視什麼」，內容顯示科技的興起並未減弱基本能力或高等教育的重要性。"
+    },
+    {
+     "en": "According to the study, communication skills rank at the very top for first-time hires, with 83% of employers rating them as very important across various industries. Other top-rated qualities include the ability to engage in civil discourse, think critically, and adjust to new situations. In contrast, only 30% of employers believe that familiarity with AI tools is crucial for new workers.",
+     "zh": "根據這項研究，溝通技巧在初次求職者的評比中名列前茅，在各行各業中，有百分之八十三的雇主將其評為非常重要。其他獲得高度評價的特質包括參與理性對話、進行批判性思考以及適應新情況的能力。相比之下，只有百分之三十的雇主認為熟悉AI工具對新員工至關重要。"
+    },
+    {
+     "en": "Courtney Brown from the Lumina Foundation explains that companies still look for individuals who can exercise good judgment and express themselves clearly. Companies expect new staff members to use AI, but they view strong analytical skills as the key tool to handle fast-moving technology. Furthermore, employers highly value civil discourse, which means employees can listen to different arguments and reach a compromise peacefully.",
+     "zh": "來自露米娜基金會的寇特妮·布朗（Courtney Brown）解釋說，公司仍然在尋找能夠發揮良好判斷力並清晰表達自己的人。企業期望新員工使用AI，但他們將強大的分析能力視為應對快速變遷技術的關鍵工具。此外，雇主高度重視理性對話，這意味著員工能夠傾聽不同的論點並和平達成妥協。"
+    },
+    {
+     "en": "Interestingly, critical-thinking skills are considered the hardest abilities to find among job seekers. The survey also notes that the impact of AI varies by company size and region, affecting larger organizations and specific sectors like information and finance much more than smaller businesses. Surprisingly, about 34% of employers state that AI has actually caused their hiring numbers to go up rather than down.",
+     "zh": "有趣的是，批判性思考能力被認為是求職者中最難找到的能力。調查也指出，AI的影響因公司規模和地區而異，對大型組織以及資訊和金融等特定產業的影響，遠大於小型企業。令人驚訝的是，大約百分之三十四的雇主表示，AI實際上促使他們的雇用人數上升而非下降。"
+    },
+    {
+     "en": "Finally, the poll highlights a strong belief in the value of college degrees. Nearly half of the participating employers think college will become even more valuable in the next five years because of AI. While the general public has lost some confidence in higher education mostly due to high costs, 60% of employers maintain strong trust in the college system.",
+     "zh": "最後，這項民調凸顯了對大學學位價值的堅定信念。近半數參與調查的雇主認為，由於AI的發展，大學在未來五年內將變得更有價值。儘管一般大眾對高等教育失去了一些信心，主要是由於高昂成本，但有百分之六十的雇主對大學體系保持強烈的信任。"
+    }
+   ],
+   "words": 306,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "crucial",
+     "pos": "adj.",
+     "zh": "至關重要的"
+    },
+    {
+     "word": "compromise",
+     "pos": "n.",
+     "zh": "妥協"
+    },
+    {
+     "word": "sector",
+     "pos": "n.",
+     "zh": "產業"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "rank at the top",
+     "zh": "名列前茅"
+    },
+    {
+     "phrase": "go up",
+     "zh": "上升"
+    },
+    {
+     "phrase": "due to",
+     "zh": "由於"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "說明伴隨發生的狀況或時間，此處使用過去分詞片語修飾前面的報告。",
+     "example": "Released on Wednesday by the Lumina Foundation and Gallup, the report titled \"What Employers Value\" reveals that the rise of technology has not weakened the importance of basic abilities or higher education.",
+     "focus": "Released on Wednesday by the Lumina Foundation and Gallup"
+    },
+    {
+     "point": "名詞子句 (Noun Clause)",
+     "explain": "由 that 引導的名詞子句，在句中擔任受詞，用來說明研究揭露的內容。",
+     "example": "Released on Wednesday by the Lumina Foundation and Gallup, the report titled \"What Employers Value\" reveals that the rise of technology has not weakened the importance of basic abilities or higher education.",
+     "focus": "that the rise of technology has not weakened the importance of basic abilities or higher education"
+    },
+    {
+     "point": "關係代名詞子句 (Relative Clause)",
+     "explain": "使用關代 which 引導形容詞子句，用來修飾前面的先行詞 civil discourse 並做進一步補充說明。",
+     "example": "Furthermore, employers highly value civil discourse, which means employees can listen to different arguments and reach a compromise peacefully.",
+     "focus": "which means employees can listen to different arguments and reach a compromise peacefully"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+   "source": "The Guardian",
+   "topic": "Science",
+   "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+   "title_zh": "蓋亞望遠鏡的海量資料寶庫揭開銀河系的神祕面紗",
+   "paragraphs": [
+    {
+     "en": "Astronomers have found numerous dormant black holes and thousands of possible planets by analyzing over a trillion observations of the Milky Way. This incredible achievement comes from the flagship Gaia space telescope operated by the European Space Agency.",
+     "zh": "天文學家透過分析對銀河系超過一兆次的觀測，發現了為數眾多的休眠黑洞與數千顆可能的行星。這項驚人的成就是來自歐洲太空總署所營運的旗艦級蓋亞太空望遠鏡。"
+    },
+    {
+     "en": "The eleven-year mission studied nearly three billion stars and other celestial objects, creating a massive information pool of over four hundred terabytes. Researchers around the world will study these detailed records for many years.",
+     "zh": "這項為期十一年的任務研究了近三十億顆恆星與其他天體，創造了超過四百太位元組的海量資訊池。世界各地的研究人員將在未來多年研究這些詳細的紀錄。"
+    },
+    {
+     "en": "This huge collection of observations has already brought important discoveries, including the closest black hole to Earth at a distance of six hundred and fifty light years. Scientists believe that many more exciting surprises are still hidden inside the data.",
+     "zh": "這批龐大的觀測資料已經帶來了重要的發現，包括距離地球僅六百五十光年、離我們最近的黑洞。科學家相信，資料庫中仍隱藏著更多令人興奮的驚喜。"
+    },
+    {
+     "en": "The European Space Agency launched the galaxy-mapping mission in 2013 to measure the positions, distances, and movements of a billion stars. Before the project ended last year, the telescope had exceeded every original expectation by recording twice as many stars as planned.",
+     "zh": "歐洲太空總署於2013年發射了這項銀河系繪圖任務，以測量十億顆恆星的位置、距離與運動。在該計畫於去年結束之前，該望遠鏡記錄了計畫中兩倍數量的恆星，超越了所有最初的預期。"
+    },
+    {
+     "en": "Using the fresh information, experts built the first catalog of dormant black holes in the galaxy. Because these quiet objects do not feed on surrounding matter to release X-rays, they are usually difficult to locate in space.",
+     "zh": "利用這筆最新資訊，專家們建立了銀河系中休眠黑洞的第一份目錄。由於這些安靜的天體不會吞噬周圍物質來釋放X射線，因此它們通常很難在太空中被定位。"
+    },
+    {
+     "en": "Gaia spotted these massive objects by noticing how they caused nearby stars to wobble. As Professor Steven Baker stated, it is arguably the most successful astrophysics science mission ever launched.",
+     "zh": "蓋亞透過注意到這些巨大的天體如何導致附近的恆星晃動，因而發現了它們。正如史蒂芬·貝克教授所言，這可說是有史以來最成功的天文物理科學任務。"
+    }
+   ],
+   "words": 221,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "dormant",
+     "pos": "adj.",
+     "zh": "休眠的"
+    },
+    {
+     "word": "observation",
+     "pos": "n.",
+     "zh": "觀測"
+    },
+    {
+     "word": "celestial",
+     "pos": "adj.",
+     "zh": "天體的"
+    },
+    {
+     "word": "exceed",
+     "pos": "v.",
+     "zh": "超越"
+    },
+    {
+     "word": "catalog",
+     "pos": "n.",
+     "zh": "目錄"
+    },
+    {
+     "word": "wobble",
+     "pos": "v.",
+     "zh": "晃動"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "space telescope",
+     "zh": "太空望遠鏡"
+    },
+    {
+     "phrase": "light year",
+     "zh": "光年"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "在此句中使用「be動詞 + 過去分詞」來表達主詞被執行的動作。",
+     "example": "This incredible achievement comes from the flagship Gaia space telescope operated by the European Space Agency.",
+     "focus": "operated by"
+    },
+    {
+     "point": "現在分詞作分詞構句 (Present Participle Clause)",
+     "explain": "用現在分詞V-ing表示伴隨發生的動作或結果，前面沒有連接詞。",
+     "example": "Gaia spotted these massive objects by noticing how they caused nearby stars to wobble.",
+     "focus": "noticing how they caused nearby stars to wobble"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+   "title_zh": "研究所不確定人工智慧協助的數學家是否能領取一百萬美元獎金",
+   "paragraphs": [
+    {
+     "en": "The organisers of a major mathematics award are facing a difficult choice about whether to award a one million dollar prize to a researcher who heavily used artificial intelligence to solve a famous math problem. For over twenty-five years, the Clay Mathematics Institute has promised this money to anyone capable of solving the Riemann hypothesis.",
+     "zh": "一個重大數學獎項的主辦單位正面臨一項艱難的抉擇，考慮是否要將一百萬美元的獎金頒發給一位大量使用人工智慧來解決著名數學問題的研究人員。二十多年來，克雷數學研究所（Clay Mathematics Institute）一直承諾將這筆獎金頒給任何有能力解開黎曼猜想的人。"
+    },
+    {
+     "en": "In November, a mathematics expert announced that he had finally cracked the problem by using an unreleased version of a chatbot created by Anthropic. This breakthrough showed the strong power of artificial intelligence in advancing mathematical research and created many difficult questions. People are now wondering who should receive the credit when advanced technology plays a central role in such a discovery.",
+     "zh": "十一月份，一位數學專家宣佈他透過使用人工智慧公司Anthropic所開發聊天機器人的未發布版本，終於破解了這個問題。這項突破展現了人工智慧在推動數學研究方面的強大力量，並引發了許多棘手的問題。人們現在都在好奇，當先進技術在此類重大發現中扮演核心角色時，究竟誰應該獲得功勞。"
+    },
+    {
+     "en": "The Riemann hypothesis had confused experts for more than one hundred and sixty years before the solution was found by Turkish-American mathematician Levent Alpöge and the chatbot. The institute president, Professor Martin Bridson, explained that this is an unprecedented situation because the rules were written before the era of artificial intelligence. He described the recent progress as heralding a new epoch for the field.",
+     "zh": "在土耳其裔美國數學家勒文特·阿爾波格（Levent Alpöge）與該聊天機器人找到解答之前，黎曼猜想已經困惑專家們一百六十年之久。研究所所長馬丁·布里德森（Martin Bridson）教授解釋說，這是一個史無前例的情況，因為獎項規則是在人工智慧時代之前制定的。他形容最近的進展預示著該領域迎來了一個新紀元。"
+    },
+    {
+     "en": "The hypothesis focuses on the hidden patterns of prime numbers, which is an important subject in pure mathematics and has major impacts on modern computer science. Alpoege mentioned that the system often moved faster than him during the research, leaving him feeling deeply amazed. Although some experts are excited about these rapid changes, others feel slightly unsatisfied because humans do not fully understand the AI-generated proof.",
+     "zh": "該猜想關注的是質數背後的隱藏規律，這是純數學中的一個重要主題，並對現代電腦科學具有重大影響。阿爾波格提到，該系統在研究過程中經常跑得比他還快，讓他感到非常驚嘆。儘管有些專家對這些快速變化感到興奮，但其他人則感到有些不滿意，因為人類並無法完全理解這個由人工智慧生成的證明。"
+    }
+   ],
+   "words": 247,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "organiser",
+     "pos": "n.",
+     "zh": "主辦單位"
+    },
+    {
+     "word": "researcher",
+     "pos": "n.",
+     "zh": "研究人員"
+    },
+    {
+     "word": "breakthrough",
+     "pos": "n.",
+     "zh": "突破"
+    },
+    {
+     "word": "unprecedented",
+     "pos": "adj.",
+     "zh": "史無前例的"
+    },
+    {
+     "word": "epoch",
+     "pos": "n.",
+     "zh": "紀元"
+    },
+    {
+     "word": "hypothesis",
+     "pos": "n.",
+     "zh": "猜想"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "face a choice",
+     "zh": "面臨抉擇"
+    },
+    {
+     "phrase": "play a central role",
+     "zh": "扮演核心角色"
+    },
+    {
+     "phrase": "focus on",
+     "zh": "聚焦於"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Clause)",
+     "explain": "用which引導的形容詞子句，用來修飾先行詞pure mathematics所指涉的事物。",
+     "example": "The hypothesis focuses on the hidden patterns of prime numbers, which is an important subject in pure mathematics and has major impacts on modern computer science.",
+     "focus": "which is an important subject in pure mathematics"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "使用過去分詞與be動詞結合，表達規則在過去被制定的被動語態。",
+     "example": "Professor Martin Bridson, explained that this is an unprecedented situation because the rules were written before the era of artificial intelligence.",
+     "focus": "were written"
+    },
+    {
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "使用現在分詞leaving引導的分詞構句，補充說明研究過程帶給主角的情緒反應。",
+     "example": "Alpoege mentioned that the system often moved faster than him during the research, leaving him feeling deeply amazed.",
+     "focus": "leaving him feeling deeply amazed"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Education",
+   "title": "Navigating the first Christmas without a loved one - from those who have done it",
+   "title_zh": "度過失去摯親的第一個聖誕節：來自過來人的心聲",
+   "paragraphs": [
+    {
+     "en": "For many people, the holiday season brings sadness rather than joy when they face their first Christmas without a loved one. Becca Murphy experienced this reality last year after her father, Alex, passed away from a brain tumour at the age of 66. As a butcher, her father always took charge of preparing the holiday meats, leaving his family to struggle with carving the turkey on their own.",
+     "zh": "對許多人來說，當他們面臨沒有摯親陪伴的第一個聖誕節時，假期帶來的往往是悲傷而非喜悅。貝卡·墨菲（Becca Murphy）在她的父親亞歷克斯（Alex）因腦瘤於66歲過世後，去年經歷了這樣的現實。身為一名肉販，她的父親總是負責準備節日肉品，這使得他的家人只能艱難地自己切火雞。"
+    },
+    {
+     "en": "To cope with the overwhelming grief, experts suggest allowing yourself to feel sadness instead of putting too much pressure on creating a perfect celebration. The Reverend Kate Bottley advises setting time aside to reflect and cry if needed. Similarly, Louise Dillon Bennett, whose son Fred died at age 14, notes that the build-up to the holiday is often the hardest part because of societal expectations about how a celebration should look.",
+     "zh": "為了應對排山倒海而來的悲傷，專家建議允許自己感受悲傷，而不是把過大壓力放在營造完美的慶祝活動上。凱特·博特利（Kate Bottley）牧師建議撥出時間沉澱，有需要時就哭泣。同樣地，兒子弗雷德（Fred）在14歲時過世的露易絲·狄倫·班尼特（Louise Dillon Bennett）指出，由於社會對慶祝活動應該是什麼樣子有既定期待，假期的前置期通常是最艱難的部分。"
+    },
+    {
+     "en": "Families can find various ways to honour those who have passed away while adapting their traditions to fit their new circumstances. Bottley recalls setting a place at the table for her late mother, while Becca's family replaced their old dining table with a circular one and lit a special photo candle. Meanwhile, Louise's family remembers her son by cooking his favourite foods, such as his beloved mac and cheese and pigs in blankets.",
+     "zh": "家人們可以尋找各種方式來紀念逝者，同時調整傳統以適應新的情況。博特利回憶起為已故母親在桌上位子留位子，而貝卡一家則把舊餐桌換成圓形餐桌，並點燃一根特殊的相片蠟燭。同時，露易絲的家人透過烹煮她兒子最喜愛的食物來懷念他，例如他深愛的通心粉起司和包裹著培根的香腸。"
+    },
+    {
+     "en": "Ultimately, grieving families are encouraged to take each day as it comes and try volunteering or spending time with others who understand their pain. Accepting imperfections and changing old traditions can help individuals navigate through the quiet moments and discover moments of peace during the holiday season.",
+     "zh": "最終，悲傷的家庭受到鼓勵去過好每一天，並嘗試當義工或與理解他們痛苦的人共度時光。接受不完美並改變舊傳統，有助於個人在假期中度過安靜的時刻並發現平靜的時刻。"
+    }
+   ],
+   "words": 259,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "tumour",
+     "pos": "n.",
+     "zh": "腫瘤"
+    },
+    {
+     "word": "grief",
+     "pos": "n.",
+     "zh": "悲傷，憂傷"
+    },
+    {
+     "word": "imperfection",
+     "pos": "n.",
+     "zh": "缺點，不完美"
+    },
+    {
+     "word": "reflect",
+     "pos": "v.",
+     "zh": "反思，沉思"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "pass away",
+     "zh": "過世，去世"
+    },
+    {
+     "phrase": "take charge of",
+     "zh": "負責，掌管"
+    },
+    {
+     "phrase": "set aside",
+     "zh": "撥出，留出（時間或金錢）"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Pronoun)",
+     "explain": "句中的「whose son Fred died at age 14」為所有格關係代名詞子句，用來補充說明先行詞 Louise Dillon Bennett。",
+     "example": "Similarly, Louise Dillon Bennett, whose son Fred died at age 14, notes that the build-up to the holiday is often the hardest part because of societal expectations about how a celebration should look.",
+     "focus": "whose son Fred died at age 14"
+    },
+    {
+     "point": "不定詞作目的副詞用 (Infinitive of Purpose)",
+     "explain": "句中的「to honour those who have passed away」為不定詞片語，用來表達採取各種方式的「目的」。",
+     "example": "Families can find various ways to honour those who have passed away while adapting their traditions to fit their new circumstances.",
+     "focus": "to honour those who have passed away"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "句中的「are encouraged to take each day as it comes」使用了「be + 過去分詞」的被動語態結構，強調 grieving families 受到鼓勵。",
+     "example": "Ultimately, grieving families are encouraged to take each day as it comes and try volunteering or spending time with others who understand their pain.",
+     "focus": "are encouraged"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/01/sport/mlb-lockout-explainer",
+   "source": "CNN",
+   "topic": "Sports",
+   "title": "MLB owners lock out players after collective bargaining agreement expires. Here’s what you need to know",
+   "title_zh": "MLB老闆們在勞資協議到期後對球員實施封鎖。以下是你需要知道的事情",
+   "paragraphs": [
+    {
+     "en": "Major League Baseball (MLB) team owners have officially locked out the players after their collective bargaining agreement expired. This work stoppage threatens the upcoming 2027 season, following a pattern of tense labor relations in the sport. The previous agreement was reached only after a lengthy lockout in 2022, and both sides knew another conflict was approaching.",
+     "zh": "美國職棒大聯盟（MLB）球隊老闆在他們的團體協商協議到期後，已正式對球員實施封鎖。這場工作停擺威脅到了即將到來的2027年賽季，延續了該運動緊張的勞資關係模式。前一份協議是在2022年經歷漫長的封鎖後才達成的，雙方都知道另一場衝突正在逼近。"
+    },
+    {
+     "en": "The core disagreement centers on a fundamental economic question: whether the league should introduce a salary cap. Commissioner Rob Manfred argued that small and medium market clubs face a severe disadvantage and need a salary cap-and-floor system to stay competitive. In contrast, the players union is strongly opposed to any cap, arguing that owners want it simply to increase their own profits while avoiding the duty to field strong teams.",
+     "zh": "核心分歧集中在一個基本的經濟問題上：聯盟是否應該引入薪資上限。聯盟主席羅布·曼佛瑞（Rob Manfred）主張，中小型市場球隊面臨嚴重的劣勢，需要薪資上下限制度來保持競爭力。相比之下，球員工會強烈反對任何上限，認為老闆們要這個制度只是為了增加自己的利潤，同時逃避組建強大球隊的責任。"
+    },
+    {
+     "en": "A lockout is a work stoppage started by management, which differs from a player strike. By locking out the players during the offseason, the league aims to apply financial pressure without immediately canceling regular season games. During this period, all transactions involving 40-man roster players are frozen, and team officials are banned from communicating with union members about work.",
+     "zh": "封鎖是由管理層發起的工作停擺，這與球員罷工不同。透過在休賽季期間封鎖球員，聯盟旨在施加財務壓力，而不至於立即取消例行賽事。在此期間，所有涉及40人名單球員的交易都被凍結，球隊官員被禁止與工會成員談論工作。"
+    },
+    {
+     "en": "Beyond the salary cap debate, the two sides are discussing other major proposals. The league has suggested centralizing local media rights and sharing the revenue equally among all thirty clubs, a change the union has agreed to under certain conditions. Other proposed changes include a 154-game season, an international draft, and faster free agency for older players, though most of these ideas are tied to accepting the cap.",
+     "zh": "除了薪資上限的辯論外，雙方還在討論其他主要提案。聯盟建議將地方媒體權益集中化，並在所有三十支俱樂部之間平分收入，工會在特定條件下同意了這一項改變。其他建議的改變包括154場的賽季、國際選秀，以及讓較年長球員更快成為自由球員，不過這些想法大多與接受上限綁在一起。"
+    }
+   ],
+   "words": 253,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "agreement",
+     "pos": "n.",
+     "zh": "協議"
+    },
+    {
+     "word": "disagreement",
+     "pos": "n.",
+     "zh": "分歧"
+    },
+    {
+     "word": "disadvantage",
+     "pos": "n.",
+     "zh": "劣勢"
+    },
+    {
+     "word": "profit",
+     "pos": "n.",
+     "zh": "利潤"
+    },
+    {
+     "word": "pressure",
+     "pos": "n.",
+     "zh": "壓力"
+    },
+    {
+     "word": "proposal",
+     "pos": "n.",
+     "zh": "提案"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "lock out",
+     "zh": "對…實施封鎖"
+    },
+    {
+     "phrase": "center on",
+     "zh": "以…為中心"
+    },
+    {
+     "phrase": "opposed to",
+     "zh": "反對"
+    },
+    {
+     "phrase": "tie to",
+     "zh": "與…綁在一起"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "此句使用被動語態來強調動作的承受者。",
+     "example": "The previous agreement was reached only after a lengthy lockout in 2022, and both sides knew another conflict was approaching.",
+     "focus": "was reached"
+    },
+    {
+     "point": "現在分詞當形容詞 (Present Participle as Adjective)",
+     "explain": "此句使用現在分詞修飾名詞，表示主動或進行的概念。",
+     "example": "During this period, all transactions involving 40-man roster players are frozen, and team officials are banned from communicating with union members about work.",
+     "focus": "involving"
+    },
+    {
+     "point": "目的不定詞 (Infinitive of Purpose)",
+     "explain": "此句使用不定詞片語來表達目的，說明聯盟採取行動的原因。",
+     "example": "By locking out the players during the offseason, the league aims to apply financial pressure without immediately canceling regular season games.",
+     "focus": "to apply financial pressure"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
   {
    "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
    "source": "NPR",
@@ -347,98 +2070,370 @@
    "model": "gemini-flash-lite-latest"
   },
   {
-   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
+   "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+   "source": "NPR",
    "topic": "Tech",
-   "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
-   "title_zh": "輝達從新創公司到數兆美元企業的非凡崛起",
+   "title": "Canadian government detects suspected AI-assisted cyberattack",
+   "title_zh": "加拿大政府偵測到疑似人工智慧輔助之網路攻擊",
    "paragraphs": [
     {
-     "en": "Nvidia is one of the most powerful technology companies in the world today. It supplies the microchips and computing technology that support the artificial intelligence, or AI, boom. Founded in 1993 by Jensen Huang and others, the firm originally aimed to create chips for 3D graphics in personal computers and video games. For a long time, it was a relatively small player known mainly for gaming hardware.",
-     "zh": "輝達是現今世界上最強大的科技公司之一。它供應支援人工智慧（AI）熱潮的微晶片與運算技術。該公司由黃仁勳（Jensen Huang）等人於1993年創立，最初的目標是為個人電腦和電玩遊戲製作3D圖形晶片。很長一段時間裡，它只是一家主要以遊戲硬體聞名的相對小型業者。"
+     "en": "The Canadian government announced that it discovered unauthorized activity within its computer networks. Officials warned that certain public websites and online services might be temporarily taken offline as a precaution while security updates are applied.",
+     "zh": "加拿大政府宣布，其在電腦網路中發現了未經授權的活動。官方警告說，在套用安全更新的預防措施期間，某些公共網站與線上服務可能會暫時離線。"
     },
     {
-     "en": "As time passed, the company found that its high-end microchips, known as graphics processing units, or GPUs, could be used in many other industries. They became important for robotics and autonomous cars, leading to business growth. In late 2011, Nvidia had a market value of nine billion dollars, which grew to one hundred billion dollars by 2018 and eight hundred billion dollars by 2021.",
-     "zh": "隨著時間過去，該公司發現其稱為圖形處理器（GPU）的高階微晶片可以應用於許多其他產業。它們對機器人技術和自動駕駛車變得十分重要，進而帶動了業務成長。在2011年底時，輝達的市值為90億美元，到了2018年成長至1000億美元，並在2021年達到8000億執行美元。"
+     "en": "Foreign Affairs Minister Anita Anand stated that the foreign ministry found a security breach in an online system used for issuing export permits. Officials are currently investigating the incident and contacting affected users, though they have not yet identified the attackers or confirmed if any data was stolen.",
+     "zh": "外交部長安妮塔·阿南德（Anita Anand）表示，外交部在一個用於核發出口許可證的線上系統中發現了安全漏洞。官員目前正在調查此事件並聯繫受影響的使用者，儘管他們尚未識別攻擊者或確認是否有任何資料被竊取。"
     },
     {
-     "en": "The firm's business accelerated quickly in 2022 after the release of OpenAI's ChatGPT and other generative AI chat tools. These systems needed massive amounts of computing power, which raised the demand for data centres equipped with Nvidia's chips. In 2024, the company passed Apple and Microsoft to become the most valuable company globally, and it reached five trillion dollars in October of last year.",
-     "zh": "在OpenAI的ChatGPT與其他生成式AI聊天工具發布後，該公司的業務在2022年快速加速。這些系統需要大量的運算能力，因而推升了對配備輝達晶片的資料中心的 डिमांड（需求）。在2024年，該公司超越了蘋果與微軟，成為全球價值最高的公司，並在去年10月達到了5兆美元。"
+     "en": "British Prime Minister Andy Burnham also reported that artificial intelligence tools enabled an attack against his nation's welfare and pensions department. He cautioned that artificial intelligence capabilities could outpace the ability to oversee and control them, adding that Britain plans to push for international safety rules during its Group of 20 presidency next year.",
+     "zh": "英國首相安迪·伯恩漢（Andy Burnham）也報告稱，人工智慧工具促成了一起針對其國家福利與養老金部門的攻擊。他警告說，人工智慧的能力可能會超越監督和控制它們的能力，並補充說英國計畫在明年擔任二十國集團（Group of 20）輪值主席國期間推動國際安全規則。"
     },
     {
-     "en": "However, the firm has dropped back from its highest point following a sharp fall in its share price. This drop was partly connected to controversy surrounding the personal life of boss Jensen Huang, who recently resigned and was then reinstated after an intervention from US President Donald Trump. Zoe Kleinman stated that nobody is irreplaceable, unless they are the chief executive officer.",
-     "zh": "然而，在股價急跌之後，該公司已從最高點回落。這次下跌部分與執行長黃仁勳的個人生活爭議有關，他最近辭職，隨後在美國總統唐納·川普（Donald Trump）介入後復職。柔伊·克萊曼（Zoe Kleinman）表示，沒有人是不可取代的，除非你是執行長。"
-    },
-    {
-     "en": "Today, Nvidia still accounts for a large share of the high-end AI chip market and reports huge revenue and net profits. Yet, some investors worry that AI technology will not live up to its full potential, and problems in the stock market have caused share prices to fall. As Zoe Kleinman noted, the spectacular growth of the firm could now be at risk.",
-     "zh": "如今，輝達仍然占有高階AI晶片市場的大部分比率，並通報了龐大的營收與淨利。然而，有些投資人擔心AI技術將無法達到其全部的潛力，股市中的問題也導致股價下跌。正如柔伊·克萊曼所指出，該公司驚人的成長現在可能面臨風險。"
+     "en": "Canadian Prime Minister Mark Carney responded positively, stating that Canada is ready to cooperate with international partners on secure technology. These events follow a similar incident involving the European Commission, as public institutions globally face rising threats from automated attacks that move faster than traditional responses.",
+     "zh": "加拿大總理馬克·卡尼（Mark Carney）做出正面回應，表示加拿大已準備好與國際夥伴就安全技術進行合作。這些事件發生在歐洲委員會（European Commission）涉及類似事件之後，因為全球的公共機構正面臨來自自動化攻擊不斷上升的威脅，這些攻擊的移動速度快於傳統的應對措施。"
     }
    ],
-   "words": 320,
+   "words": 183,
    "v": 2,
    "vocab": [
     {
-     "word": "microchip",
-     "pos": "n.",
-     "zh": "微晶片"
-    },
-    {
-     "word": "autonomous",
+     "word": "unauthorized",
      "pos": "adj.",
-     "zh": "自動駕駛的；自主的"
+     "zh": "未經授權的"
     },
     {
-     "word": "accelerate",
+     "word": "precaution",
+     "pos": "n.",
+     "zh": "預防措施"
+    },
+    {
+     "word": "breach",
+     "pos": "n.",
+     "zh": "漏洞；違規"
+    },
+    {
+     "word": "investigate",
      "pos": "v.",
-     "zh": "加速"
+     "zh": "調查"
     },
     {
-     "word": "controversy",
+     "word": "capability",
      "pos": "n.",
-     "zh": "爭議"
-    },
-    {
-     "word": "spectacular",
-     "pos": "adj.",
-     "zh": "壯觀的；驚人的"
+     "zh": "能力"
     }
    ],
    "phrases": [
     {
-     "phrase": "live up to",
-     "zh": "達到（期望）；實踐"
+     "phrase": "take offline",
+     "zh": "使下線；停止運作"
     },
     {
-     "phrase": "account for",
-     "zh": "占……比例"
+     "phrase": "outpace",
+     "zh": "超越；跑得比…快"
     },
     {
-     "phrase": "at risk",
-     "zh": "處於危險中"
+     "phrase": "push for",
+     "zh": "力爭；敦促"
     }
    ],
    "grammar": [
     {
      "point": "關係代名詞 (Relative Pronoun)",
-     "explain": "使用關代which引導形容詞子句，修飾前面的先行詞microchips。",
-     "example": "It supplies the microchips and computing technology that support the artificial intelligence, or AI, boom.",
-     "focus": "that support the artificial intelligence, or AI, boom"
+     "explain": "本句使用關係代名詞 that 引導形容詞子句，用來修飾先行詞 an online system。",
+     "example": "Foreign Affairs Minister Anita Anand stated that the foreign ministry found a security breach in an online system used for issuing export permits.",
+     "focus": "that the foreign ministry found a security breach in an online system used for issuing export permits"
     },
     {
      "point": "被動語態 (Passive Voice)",
-     "explain": "使用「be + 過去分詞」結構來表達主詞承受的動作。",
-     "example": "These systems needed massive amounts of computing power, which raised the demand for data centres equipped with Nvidia's chips.",
-     "focus": "equipped with Nvidia's chips"
+     "explain": "本句使用被動語態 (be + 過去分詞)，強調動作的承受者 users 而非動作執行者。",
+     "example": "Officials are currently investigating the incident and contacting affected users, though they have not yet identified the attackers or confirmed if any data was stolen.",
+     "focus": "if any data was stolen"
     },
     {
-     "point": "分詞構句 (Participial Construction)",
-     "explain": "使用現在分詞leading來表示前面子句所自然導致的結果。",
-     "example": "They became important for robotics and autonomous cars, leading to business growth.",
-     "focus": "leading to business growth"
+     "point": "副詞子句 (Adverbial Clause)",
+     "explain": "本句使用連接詞 as 引導副詞子句，用來表達同時發生的背景狀況。",
+     "example": "These events follow a similar incident involving the European Commission, as public institutions globally face rising threats from automated attacks that move faster than traditional responses.",
+     "focus": "as public institutions globally face rising threats from automated attacks that move faster than traditional responses"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment",
+   "source": "NPR",
+   "topic": "Education",
+   "title": "School districts look to close public schools amid declining enrollment",
+   "title_zh": "學区因入學人數下降而考慮關閉公立學校",
+   "paragraphs": [
+    {
+     "en": "Public school districts across the United States are facing a difficult challenge as student enrollment drops significantly. In places like Tucson, Arizona, communities are seeing protests because the local school district is considering closing several schools within the next two years. This trend is not isolated, as national public school enrollment has fallen by more than 2% since the COVID-19 pandemic.",
+     "zh": "隨著學生入學人數顯著下降，全美國的公立學區正面臨一項艱難的挑戰。在亞利桑那州土克遜（Tucson）等地方，社區民眾紛紛走上街頭抗議，因為當地學區正在考慮在未來兩年內關閉幾所學校。這種趨勢並非特例，自嚴重特殊傳染性肺炎（COVID-19）疫情爆發以來，全國公立學校的入學人數已經下降了百分之二以上。"
+    },
+    {
+     "en": "Several major factors are driving this downward trend. First, birth rates are declining nationwide, which leads to fewer kindergarten students entering the system. For instance, Tucson Unified Schools experienced an 11% drop in kindergarten enrollment in a single year, while local births in Pima County have fallen by over 24% since 2013.",
+     "zh": "幾個主要的因素正在推動這項下降的趨勢。首先，全國出生率正在下降，導致進入體制的幼稚園學生減少。舉例來說，土克遜聯合學校（Tucson Unified Schools）光是在今年就經歷了幼稚園入學人數百分之十一的降幅，而皮馬郡（Pima County）當地的出生人數自二○一三年以來也已經下跌了百分之二十四以上。"
+    },
+    {
+     "en": "In addition to falling birth rates, international migration has also decreased sharply. Officials point out that fewer immigrants are being admitted to the country on humanitarian grounds, and refugee student enrollment has dropped by 40% over the last five years. At the same time, aggressive immigration enforcement is further reducing the number of students available for public schools.",
+     "zh": "除了出生率下降之外，國際移居人數也急劇減少。官方指出，基於人道主義理由被允許入境本國的移民變少了，過去五年中，難民學生的入學人數下降了百分之四十。同時，積極的移民執法行動也進一步減少了可供公立學校就讀的學生人數。"
+    },
+    {
+     "en": "Another significant issue contributing to these budget problems is the use of state school voucher programs. In Arizona, families can take public funding and use it for private school tuition or homeschooling, which takes crucial resources away from public education. School leaders hope that upcoming legislative changes could help address these financial troubles and bring much-needed reform.",
+     "zh": "另一個造成這些預算問題的重要議題是使用州立學校學券計畫。在亞利桑那州，家庭可以拿取公部門資金並將其用於私立學校學費或在家教育，這剝奪了公立教育極為重要的資源。學校領導人希望即將到來的立法變革能夠有助於解決這些財務困境並帶來極需的改革。"
+    }
+   ],
+   "words": 228,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "enrollment",
+     "pos": "n.",
+     "zh": "註冊人數、入學人數"
+    },
+    {
+     "word": "protest",
+     "pos": "n.",
+     "zh": "抗議、抗議活動"
+    },
+    {
+     "word": "trend",
+     "pos": "n.",
+     "zh": "趨勢、傾向"
+    },
+    {
+     "word": "factor",
+     "pos": "n.",
+     "zh": "因素、要素"
+    },
+    {
+     "word": "migration",
+     "pos": "n.",
+     "zh": "移居、移民"
+    },
+    {
+     "word": "funding",
+     "pos": "n.",
+     "zh": "資金、經費"
+    },
+    {
+     "word": "reform",
+     "pos": "n.",
+     "zh": "改革"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "face a challenge",
+     "zh": "面臨挑戰"
+    },
+    {
+     "phrase": "in addition to",
+     "zh": "除了……之外"
+    },
+    {
+     "phrase": "point out",
+     "zh": "指出"
+    },
+    {
+     "phrase": "take away from",
+     "zh": "剝奪、拿走"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "此處使用 are being admitted 表示現在進行式的被動語態，強調移民正被允許入境。",
+     "example": "Officials point out that fewer immigrants are being admitted to the country on humanitarian grounds, and refugee student enrollment has dropped by 40% over the last five years.",
+     "focus": "are being admitted"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+   "source": "NPR",
+   "topic": "Health",
+   "title": "A simple sleep hack could improve your health",
+   "title_zh": "一個簡單的睡眠小撇步就能改善你的健康",
+   "paragraphs": [
+    {
+     "en": "Many people struggle to keep a consistent bedtime because daily distractions easily derail their routines. While public health messaging has usually focused on how many hours people sleep each night, recent research suggests that maintaining a regular sleep schedule might be an even stronger predictor of overall health and lifespan.",
+     "zh": "許多人很難保持固定的就寢時間，因為日常的分心事物很容易打亂他們的作息。雖然公共衛生訊息通常著重於人們每晚睡幾個小時，但最近的研究表明，保持規律的睡眠時間表可能是整體健康和壽命更強有力的預測指標。"
+    },
+    {
+     "en": "Large population studies show that people with irregular sleep patterns face a higher risk of heart disease, metabolic problems, and early death. Andrew Phillips, a professor of sleep medicine in Australia, notes that regularity is actually a stronger predictor of how long you will live than total sleep duration.",
+     "zh": "大型族群研究顯示，睡眠作息不規律的人面臨心臟病、代謝問題和過早死亡的更高風險。澳洲的睡眠醫學教授安德魯·菲利普斯指出，規律性實際上比總睡眠時數更能預測你能活多久。"
+    },
+    {
+     "en": "Although these observational studies can only show associations rather than direct causes, the findings align well with circadian science. Internal body clocks shape various bodily functions, including blood sugar control and immune defense. Disrupting these systems by exposing the body to light at unexpected times can quickly harm a person's health and mental well-being.",
+     "zh": "儘管這些觀察性研究只能顯示關聯性而非直接原因，但這些發現與晝夜節律科學非常吻合。身體的內部時鐘塑造了各種身體功能，包括血糖控制和免疫防禦。在意想不到的時間讓身體接觸光線而破壞這些系統，會迅速損害一個人的健康與心理狀態。"
+    },
+    {
+     "en": "A recent study analyzing wearable device data found that individuals with the most regular sleep patterns experienced the lowest levels of depression, anxiety, and loneliness. Experts suggest that aiming for a consistent wake-up time is an easy first step to build natural sleep pressure.",
+     "zh": "一項分析穿戴式裝置資料的近期研究發現，睡眠規律性最高的人經歷的憂鬱、焦慮和寂寞程度最低。專家建議，以固定的起床時間為目標，是建立自然睡眠壓力的簡單第一步。"
+    },
+    {
+     "en": "While catching up on sleep during the weekend is acceptable for fixing a short-term sleep debt, experts advise keeping the weekend time window within about two hours to avoid disrupting the following week. In clinical practice, evening technology use remains the biggest barrier, but addressing sleep regularity can significantly improve blood pressure, mental health, and weight management.",
+     "zh": "雖然在週末補眠對於彌補短期睡眠債是可以接受的，但專家建議將週末的時間窗控制在大約兩小時內，以免干擾接下來的一週。在臨床實踐中，晚間使用科技產品仍然是最大的障礙，但處理睡眠規律性能顯著改善血壓、心理健康和體重管理。"
+    }
+   ],
+   "words": 254,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "consistent",
+     "pos": "adj.",
+     "zh": "一致的，固定的"
+    },
+    {
+     "word": "derail",
+     "pos": "v.",
+     "zh": "破壞，使偏離軌道"
+    },
+    {
+     "word": "regularity",
+     "pos": "n.",
+     "zh": "規律性"
+    },
+    {
+     "word": "duration",
+     "pos": "n.",
+     "zh": "持續時間"
+    },
+    {
+     "word": "observational",
+     "pos": "adj.",
+     "zh": "觀察的"
+    },
+    {
+     "word": "disrupt",
+     "pos": "v.",
+     "zh": "干擾，破壞"
+    },
+    {
+     "word": "barrier",
+     "pos": "n.",
+     "zh": "障礙"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "face a risk",
+     "zh": "面臨風險"
+    },
+    {
+     "phrase": "align with",
+     "zh": "與…相符"
+    },
+    {
+     "phrase": "catch up on",
+     "zh": "補上（落後或欠缺的事物）"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "名詞子句 (Noun Clause)",
+     "explain": "作為 show 的受詞，用來表達研究顯示的內容。",
+     "example": "Large population studies show that people with irregular sleep patterns face a higher risk of heart disease, metabolic problems, and early death.",
+     "focus": "that people with irregular sleep patterns face a higher risk of heart disease, metabolic problems, and early death"
+    },
+    {
+     "point": "不定詞作目的用語 (Infinitive of Purpose)",
+     "explain": "用來表示為了修復短期睡眠債的目的。",
+     "example": "While catching up on sleep during the weekend is acceptable for fixing a short-term sleep debt, experts advise keeping the weekend time window within about two hours to avoid disrupting the following week.",
+     "focus": "to avoid disrupting the following week"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+   "source": "NPR",
+   "topic": "Tech",
+   "title": "Who will clean up when AI data centers become obsolete?",
+   "title_zh": "人工智慧資料中心過時後，誰來清理善後？",
+   "paragraphs": [
+    {
+     "en": "Hartford Mayor Arunan Arulampalam recently observed the demolition of a vacant computing facility in downtown Hartford, Connecticut. Built in 1968, this five-story structure served various banks before closing in 2008. After multiple failed proposals to reuse the building, the city took over the property in 2015. Mayor Arulampalam noted that the city spent a decade raising funds to finally tear down the aging building, which had become a costly headache and a magnet for vandals.",
+     "zh": "哈特福市長阿魯納曼·阿魯拉姆帕拉姆最近視察了康乃狄克州哈特福市中心一處空置計算設施的拆除工程。這棟建於1968年的五層樓建築在2008年關閉之前曾服務過多家銀行。在多次重新利用該建築的提案失敗後，該市於2015年接管了這處房產。阿魯拉姆帕拉姆市長指出，該市花費了十年時間籌集資金，終於拆除了這棟老化建築，這棟建築已經成為一個代價高昂的頭痛問題以及破壞者和掠奪者的聚集地。"
+    },
+    {
+     "en": "As massive investments flow into artificial intelligence infrastructure, experts are raising long-term concerns about what will happen when these facilities become obsolete. Kate Gordon, a former energy adviser, explained that once a data center shuts down, communities are often left with a large building that has no obvious reuse. Without contractual requirements for owners to restore the land, taxpayers might end up paying the cleanup costs, similar to historical patterns seen in mining and shopping malls.",
+     "zh": "隨著巨額投資湧入人工智慧基礎設施，專家們對這些設施過時後將會發生什麼情況提出了長期擔憂。前能源顧問凱特·戈登解釋說，一旦資料中心關閉，社區通常會留下一個沒有明顯重複使用價值的大型建築。如果沒有合約要求所有者恢復土地，納稅人最後可能會支付清理費用，這類似於採礦業和購物中心歷史上見到的模式。"
+    },
+    {
+     "en": "Some experts suggest that the economic viability of large data centers might decline faster than expected. Ashwin Murthy from Columbia University points out that developers often present unrealistic thirty-year timelines for their facilities. Furthermore, the rise of large language models running locally on smaller systems could reduce the demand for giant AI data centers. If technology advances rapidly, local communities might face situations where expensive developments become outdated within just a few years.",
+     "zh": "一些專家認為，大型資料中心的經濟可行性可能會比預期更快下降。來自哥倫比亞大學的阿什溫·墨蒂指出，開發商經常為其設施提出不切實際的三十年時間表。此外，在較小系統上本地運行的大型語言模型的興起，可能會減少對巨型人工智慧資料中心的需求。如果技術快速進步，地方社區可能會面臨昂貴的開發項目在短短幾年內就會過時的情況。"
+    },
+    {
+     "en": "Industry representatives argue that proper maintenance and equipment upgrades allow data centers to last for a long time, and companies should pay for dismantling structures at the end of their life cycle. However, local governments still face financial risks if projects fail or companies go bankrupt. In addition, powering these large facilities often requires costly electrical grid upgrades, leaving utility customers to share the financial burden when projects do not materialize as planned.",
+     "zh": "業界代表主張，適當的維護和設備升級能讓資料中心持續很長時間，且公司應該在生命週期結束時支付拆除結構的費用。然而，如果項目失敗或公司破產，地方政府仍面臨財務風險。此外，為這些大型設施供電通常需要昂貴的電網升級，當項目未如計畫實現時，讓公用事業客戶分擔財務負擔。"
+    }
+   ],
+   "words": 297,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "obsolete",
+     "pos": "adj.",
+     "zh": "過時的、廢棄的"
+    },
+    {
+     "word": "demolition",
+     "pos": "n.",
+     "zh": "拆除、破壞"
+    },
+    {
+     "word": "vacant",
+     "pos": "adj.",
+     "zh": "空置的、未被佔用的"
+    },
+    {
+     "word": "infrastructure",
+     "pos": "n.",
+     "zh": "基礎設施"
+    },
+    {
+     "word": "viability",
+     "pos": "n.",
+     "zh": "生存能力、可行性"
+    },
+    {
+     "word": "materialize",
+     "pos": "v.",
+     "zh": "實現、具體化"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "shut down",
+     "zh": "關閉、停工"
+    },
+    {
+     "phrase": "end up",
+     "zh": "結果變成、最終處於"
+    },
+    {
+     "phrase": "go bankrupt",
+     "zh": "破產"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞子句 (Relative Clause)",
+     "explain": "說明用來修飾先行詞 buildings 的形容詞子句，補充說明該建築物成為問題的背景。",
+     "example": "Mayor Arulampalam noted that the city spent a decade raising funds to finally tear down the aging building, which had become a costly headache and a magnet for vandals.",
+     "focus": "which had become a costly headache and a magnet for vandals"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "說明主詞受到動作影響的句型，強調建築物被拆除的事實而非執行動作的人。",
+     "example": "Built in 1968, this five-story structure served various banks before closing in 2008.",
+     "focus": "Built in 1968"
     }
    ],
    "model": "gemini-flash-lite-latest"
   }
  ],
- "lessonsDate": "2026-12-01"
+ "lessonsDate": "2026-12-03"
 }
