@@ -1,21 +1,133 @@
 {
- "updated": "2026-12-06T02:42:40Z",
+ "updated": "2026-12-07T02:52:21Z",
  "items": [
   {
-   "title": "The battle to boost children's speaking skills in the age of screens",
-   "link": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
-   "summary": "The government says oracy should be the foundation of every lesson in English schools.",
+   "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+   "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
    "source": "BBC",
-   "topic": "Education",
-   "date": "2026-12-06T01:28:11Z"
+   "topic": "Tech",
+   "date": "2026-12-07T00:28:13Z"
   },
   {
-   "title": "Five celestial events to look out for this winter",
-   "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-   "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+   "title": "Why reading to kids can boost their life chances",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Parents tell BBC News how a reading project is helping their children's chances of a healthy future.",
    "source": "BBC",
+   "topic": "Education",
+   "date": "2026-12-07T00:08:46Z"
+  },
+  {
+   "title": "MAC rejects legitimacy of CCP agents in Taiwan",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869006",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-07T00:00:00Z"
+  },
+  {
+   "title": "Taiwan mulling tighter export controls for chips",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-07T00:00:00Z"
+  },
+  {
+   "title": "Ministry proposes raising NHI inpatient copayment cap",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869008",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-07T00:00:00Z"
+  },
+  {
+   "title": "Inside a tech rehab center",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center",
+   "summary": "NPR's Felix Contreras speaks with Caitlin Talbot of The Economist , about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-06T22:49:04Z"
+  },
+  {
+   "title": "Worries swirl that encryption could be compromised. How urgent is the problem?",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem",
+   "summary": "NPR's Felix Contreras speaks with renowned cryptography Bruce Schneier about widening concerns that standard methods of encryption could soon be undermined.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-06T22:49:02Z"
+  },
+  {
+   "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+   "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-06T21:51:43Z"
+  },
+  {
+   "title": "The picturesque California city under siege from the sea: ‘We’re constantly worried’",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
+   "summary": "Amid a historic El Niño year coupled with king tides, Pacifica races to recover before the next climate-driven storm On an otherwise postcard-perfect December morning in Pacifica, California, sunshine poked through the…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-06T16:00:01Z"
+  },
+  {
+   "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+   "summary": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return Salmon once swam wild and free this California river – then precipitously declined. Can an innovative…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-06T15:00:57Z"
+  },
+  {
+   "title": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse",
+   "summary": "The advice people with eating disorders may get from AI chatbots could make their conditions worse.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-06T13:43:00Z"
+  },
+  {
+   "title": "Mortality gap between Black and white Americans has narrowed, research shows",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows",
+   "summary": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has narrowed.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-06T13:35:47Z"
+  },
+  {
+   "title": "The college football playoff is set. Can’t we all just agree? Thankfully not.",
+   "link": "https://lite.cnn.com/2026/12/06/sport/college-football-playoff-set-agree",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-06T12:00:00Z"
+  },
+  {
+   "title": "The College Football Playoff bracket is set. See who’s playing who – and which teams got a bye",
+   "link": "https://lite.cnn.com/2026/12/06/sport/college-football-playoff-bracket-2026",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-06T12:00:00Z"
+  },
+  {
+   "title": "Michigan fires Kyle Whittingham after only one season, owes about $25 million for buyout",
+   "link": "https://lite.cnn.com/2026/12/06/sport/michigan-football-fires-whittingham",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-06T12:00:00Z"
+  },
+  {
+   "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+   "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.",
+   "source": "NPR",
    "topic": "Science",
-   "date": "2026-12-06T00:49:54Z"
+   "date": "2026-12-06T12:00:00Z"
   },
   {
    "title": "Hits, misses and hidden gems - the games that made 2026",
@@ -23,31 +135,39 @@
    "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
    "source": "BBC",
    "topic": "Tech",
-   "date": "2026-12-06T00:37:46Z"
+   "date": "2026-12-06T10:17:43Z"
   },
   {
-   "title": "Defense a duty, not provocation: Lai",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868957",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-06T00:00:00Z"
+   "title": "Five celestial events to look out for this winter",
+   "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+   "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-06T09:49:06Z"
   },
   {
-   "title": "TSMC reiterates US$265 billion investment in US",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-06T00:00:00Z"
+   "title": "Meet the goats soft-launching Scottish-grown cashmere",
+   "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+   "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-06T08:02:46Z"
   },
   {
-   "title": "Airport-Tamsui route eyed for autonomous bus trial",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868959",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-06T00:00:00Z"
+   "title": "Rare butterfly's future 'can't be taken for granted'",
+   "link": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Experts warn the survival of Britain's swallowtail butterfly is under threat.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-06T06:30:24Z"
+  },
+  {
+   "title": "The battle to boost children's speaking skills in the age of screens",
+   "link": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
+   "summary": "The government says oracy should be the foundation of every lesson in English schools.",
+   "source": "BBC",
+   "topic": "Education",
+   "date": "2026-12-06T01:28:11Z"
   },
   {
    "title": "Understanding the stakes of Jensen Huang's heated appearance before congress",
@@ -58,44 +178,12 @@
    "date": "2026-12-05T22:41:20Z"
   },
   {
-   "title": "Meet the goats soft-launching Scottish-grown cashmere",
-   "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-   "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-05T22:37:56Z"
-  },
-  {
-   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-   "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-   "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-05T20:56:26Z"
-  },
-  {
-   "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
-   "link": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
-   "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-05T17:00:31Z"
-  },
-  {
    "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
    "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
    "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi…",
    "source": "The Guardian",
    "topic": "Science",
    "date": "2026-12-05T14:07:48Z"
-  },
-  {
-   "title": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
-   "link": "https://lite.cnn.com/2026/12/05/sport/man-united-coventry-protest",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-12-05T12:00:00Z"
   },
   {
    "title": "Tragedy took his family twice. Everest helped him recover",
@@ -106,30 +194,6 @@
    "date": "2026-12-05T12:00:00Z"
   },
   {
-   "title": "Wildlife charity launches winter bird appeal",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
-   "summary": "Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-05T11:13:59Z"
-  },
-  {
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-05T10:59:40Z"
-  },
-  {
-   "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-   "link": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-   "summary": "Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty Firefighters in England are attending nearly 20% more floods than a decade ago, and fire chiefs warn they…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-05T10:00:23Z"
-  },
-  {
    "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
    "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at…",
@@ -138,36 +202,12 @@
    "date": "2026-12-05T10:00:00Z"
   },
   {
-   "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-   "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-05T03:49:54Z"
-  },
-  {
    "title": "26.2 miles, 250 miles above Earth: Nasa astronaut to run marathon in space",
    "link": "https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space",
    "summary": "Anil Menon, who flew to international space station in July, to run St Jude Memphis marathon on station’s treadmill A Nasa astronaut is preparing to run Saturday’s St Jude Memphis marathon – while orbiting 250 miles…",
    "source": "The Guardian",
    "topic": "Science",
    "date": "2026-12-04T19:43:56Z"
-  },
-  {
-   "title": "Burnham delays water industry bill after demanding route to public ownership",
-   "link": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-   "summary": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-04T19:37:56Z"
-  },
-  {
-   "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-   "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-   "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-04T17:42:40Z"
   },
   {
    "title": "Welcome to El Niño winter, where the temps are mild and snow is scarce",
@@ -186,22 +226,6 @@
    "date": "2026-12-04T12:00:00Z"
   },
   {
-   "title": "NFL and players’ union launch investigation into Jalen Hurts’ diagnosis",
-   "link": "https://lite.cnn.com/2026/12/04/sport/nfl-players-association-investigation-jalen-hurts",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-12-04T12:00:00Z"
-  },
-  {
-   "title": "NCAA creates new database to help athletes make an informed transfer portal choice",
-   "link": "https://lite.cnn.com/2026/12/04/sport/ncaa-transfer-portal-database",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-12-04T12:00:00Z"
-  },
-  {
    "title": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
    "link": "https://lite.cnn.com/2026/12/04/business/billionaires-grow-amid-ai-boom-intl-scli",
    "summary": "",
@@ -210,36 +234,12 @@
    "date": "2026-12-04T12:00:00Z"
   },
   {
-   "title": "Frozen bits of bats could harbor hints about the next spillover virus",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
-   "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-04T10:58:32Z"
-  },
-  {
-   "title": "AI agents can save you money — but this is what you have to give up",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
-   "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-04T10:00:00Z"
-  },
-  {
    "title": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
    "link": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
    "summary": "The wheel, from the $450m Viper project rover, was posted on Facebook Marketplace for $2,000 A man who previously worked as a Nasa contractor has pleaded guilty to stealing a wheel intended for a lunar exploration…",
    "source": "The Guardian",
    "topic": "Science",
    "date": "2026-12-03T21:55:57Z"
-  },
-  {
-   "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
-   "source": "NPR",
-   "topic": "Education",
-   "date": "2026-12-03T04:32:36Z"
   }
  ],
  "lessons": [
@@ -536,292 +536,6 @@
    "model": "gemini-flash-latest"
   },
   {
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868957",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "title": "Defense a duty, not provocation: Lai",
-   "title_zh": "賴清德：國防是責任，不是挑釁",
-   "paragraphs": [
-    {
-     "en": "President William Lai recently stated that strengthening Taiwan’s self-defense by raising the military budget is a shared duty for all citizens. He emphasized that this action should never be regarded as provoking China. Lai spoke at an event held prior to Human Rights Day to commemorate victims and former political prisoners from the White Terror era. He stressed that Taiwan must confront authoritarianism to safeguard the freedoms earned by early democratic pioneers.",
-     "zh": "總統賴清德近日表示，透過增加國防預算來強化台灣的自我防衛能力是全體公民的共同責任。他強調，這項行動絕不應被視為對中國的挑釁。賴總統在人權日前夕舉行的一場活動上發表談話，緬懷白色恐怖時期的受難者與前政治犯。他強調，台灣必須挺身對抗威權主義，以捍衛早期民主先驅所贏得的自由。"
-    },
-    {
-     "en": "Lai recalled that thirty years ago, critics argued direct presidential elections were harmful to stability. Today, some people similarly claim that boosting defense funds creates unnecessary tension. Lai rejected this view, declaring that \"realizing democracy is not rocking the boat.\" He explained that strengthening self-defense capabilities is an obligation that all Taiwanese people should fulfill, regardless of someone's political party, ethnicity, age, or gender.",
-     "zh": "賴清德回憶道，三十年前批評人士曾認為總統直選會危害穩定。如今，有些人同樣聲稱增加國防經費會造成不必要的緊張局勢。賴清德駁斥了這種看法，並宣告「落實民主不是興風作浪」。他解釋，無論個人的政黨傾向、族群、年齡或性別為何，強化自我防衛能力都是所有台灣人民應盡的義務。"
-    },
-    {
-     "en": "The president’s speech occurred while the opposition-led Legislative Yuan was reviewing the defense budget proposed for next year. A legislative committee completed its preliminary review on Thursday, choosing to freeze 21.5 billion New Taiwan dollars and slash 76 million New Taiwan dollars from the proposal. A total of 59 budget items were put aside for additional review. Despite these challenges, Lai pledged to protect national sovereignty and preserve freedom.",
-     "zh": "總統發表這番言論之際，由在野黨主導的立法院正在審查明年度提出的國防預算。一個立法院委員會於週四完成了初步審查，決定凍結新台幣兩百一十五億元，並從該提案中刪減新台幣七千六百萬元。總計有五十九項預算被暫擱以供後續審查。儘管面臨這些挑戰，賴清德仍承諾將捍衛國家主權並守護自由。"
-    },
-    {
-     "en": "Lai also used the gathering to pay tribute to Lu Yu, an activist who died several days earlier. Lu was imprisoned at age 19 and spent his life promoting transitional justice, even visiting the Jing-Mei White Terror Memorial Park shortly before his death. Another survivor, Chen Chung-tung, who was arrested in 1969, praised the declassification of political records under transitional justice laws and called for continued property returns.",
-     "zh": "賴清德也藉由這場聚會向數日前逝世的社運人士呂昱致敬。呂昱在十九歲時入獄，並將一生奉獻於推動轉型正義，甚至在臨終前數日仍前往景美白色恐怖紀念園區。另一位在一九六九年被捕的倖存者陳中統，則讚揚轉型正義法規下政治檔案的解密，並呼籲政府繼續歸還財產。"
-    }
-   ],
-   "words": 273,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "provoke",
-     "pos": "v.",
-     "zh": "挑釁，激怒"
-    },
-    {
-     "word": "stability",
-     "pos": "n.",
-     "zh": "穩定"
-    },
-    {
-     "word": "obligation",
-     "pos": "n.",
-     "zh": "義務，責任"
-    },
-    {
-     "word": "preliminary",
-     "pos": "adj.",
-     "zh": "初步的"
-    },
-    {
-     "word": "proposal",
-     "pos": "n.",
-     "zh": "提案，提議"
-    },
-    {
-     "word": "sovereignty",
-     "pos": "n.",
-     "zh": "主權"
-    },
-    {
-     "word": "survivor",
-     "pos": "n.",
-     "zh": "倖存者，生還者"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "rock the boat",
-     "zh": "興風作浪，惹是生非"
-    },
-    {
-     "phrase": "regardless of",
-     "zh": "不論，不管"
-    },
-    {
-     "phrase": "put aside",
-     "zh": "暫擱，保留"
-    },
-    {
-     "phrase": "pay tribute to",
-     "zh": "向……致敬"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "動名詞當主詞 (Gerund as Subject)",
-     "explain": "動名詞片語作為主要子句的主詞時視為單數，因此搭配單數動詞 is。",
-     "example": "He explained that strengthening self-defense capabilities is an obligation that all Taiwanese people should fulfill, regardless of someone's political party, ethnicity, age, or gender.",
-     "focus": "strengthening self-defense capabilities is"
-    },
-    {
-     "point": "不定詞作目的副詞 (Infinitive of Purpose)",
-     "explain": "不定詞片語「to commemorate...」在此修飾前面的動詞 spoke，用以說明發表談話的目的。",
-     "example": "Lai spoke at an event held prior to Human Rights Day to commemorate victims and former political prisoners from the White Terror era.",
-     "focus": "to commemorate victims and former political prisoners from the White Terror era"
-    },
-    {
-     "point": "關係代名詞引導的形容詞子句 (Adjective Clause with Relative Pronoun)",
-     "explain": "關係代名詞 who 引導非限定關係子句，補充說明先行詞「Chen Chung-tung」的經歷。",
-     "example": "Another survivor, Chen Chung-tung, who was arrested in 1969, praised the declassification of political records under transitional justice laws and called for continued property returns.",
-     "focus": "who was arrested in 1969"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "title": "TSMC reiterates US$265 billion investment in US",
-   "title_zh": "台積電重申在美投資2,650億美元",
-   "paragraphs": [
-    {
-     "en": "Taiwan Semiconductor Manufacturing Co. (TSMC) has clarified that its total planned investment in the United States remains at 265 billion US dollars. This statement came after US President Donald Trump gave a higher figure of 365 billion dollars during an expansion event in Phoenix, Arizona. The groundbreaking ceremony for TSMC's fifth factory was attended by Trump, TSMC Chairman and CEO C.C. Wei, and several leaders from major American tech firms.",
-     "zh": "台灣積體電路製造公司（台積電，TSMC）澄清，其在美國的預計投資總額維持在2,650億美元。此項聲明是在美國總統唐納．川普（Donald Trump）於亞利桑那州鳳凰城的一場擴建活動中提出3,650億美元這一較高數字之後發表的。台積電第五座晶圓廠的動土典禮由川普、台積電董事長暨執行長魏哲家，以及來自美國各大科技公司的數名高層主管共同出席。"
-    },
-    {
-     "en": "Wei explained that TSMC announced an extra 100 billion dollars to reach the 265 billion dollar total. This large project is expected to create 40,000 construction jobs, 18,000 direct jobs at TSMC, and 20,000 indirect jobs. Trump praised the factory as evidence that manufacturing is returning to the US, declaring that semiconductor production is essential for national security. During the ceremony, Trump admired the ceremonial golden shovel and said, \"I want to keep it.\"",
-     "zh": "魏哲家解釋，台積電宣布追加1,000億美元，使總額達到2,650億美元。這項龐大計畫預計將創造約4萬個營建工作機會、1萬8,000個台積電的正職工作，以及另外2萬個間接工作機會。川普讚揚該工廠是他將製造業帶回美國的證據，並宣稱半導體生產對國家安全至關重要。在典禮期間，川普讚賞了儀式用的金鏟子，並說道：「我想保留它。」"
-    },
-    {
-     "en": "Key technology executives attended the gathering, including Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan, and Qualcomm's Cristiano Amon. Su praised the quality of the Arizona facility and asked for more wafers to support her company's products. However, Nvidia CEO Jensen Huang was absent because he had been questioned at a US Senate hearing one day earlier.",
-     "zh": "主要科技業高層出席了這場盛會，包括蘋果的提姆．庫克（Tim Cook）、超微半導體（AMD）的蘇姿丰、博通的陳福陽（Hock Tan）以及高通的克里斯蒂亞諾．艾蒙（Cristiano Amon）。蘇姿丰讚揚了亞利桑那州廠房的品質，並要求供應更多晶圓以支援該公司的產品。然而，輝達（Nvidia）執行長黃仁勳並未出席，因為他前一天剛在美國參議院聽證會接受質詢。"
-    },
-    {
-     "en": "Local officials noted that the Arizona project would eventually include ten wafer factories, two advanced packaging plants, and a research center. In Taipei, an economic analyst explained that TSMC is playing a vital role in localizing the global chip supply chain. Nevertheless, she stressed that Taiwan still maintains superior engineering efficiency, which allows the most advanced chip technologies to remain and mature in Taiwan first.",
-     "zh": "當地官員指出，亞利桑那州的計畫最終將包含十座晶圓廠、兩座先進封裝廠以及一座研發中心。在台北，一位經濟分析師解釋，台積電正在推動全球晶片供應鏈在地化方面扮演至關重要的角色。儘管如此，她強調台灣仍保有卓越的工程效率，這使得最先進的晶片技術能夠留在台灣並先在此發展成熟。"
-    }
-   ],
-   "words": 267,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "clarify",
-     "pos": "v.",
-     "zh": "澄清，闡明"
-    },
-    {
-     "word": "indirect",
-     "pos": "adj.",
-     "zh": "間接的"
-    },
-    {
-     "word": "essential",
-     "pos": "adj.",
-     "zh": "不可或缺的，極其重要的"
-    },
-    {
-     "word": "facility",
-     "pos": "n.",
-     "zh": "設施，場所"
-    },
-    {
-     "word": "absent",
-     "pos": "adj.",
-     "zh": "缺席的，不在場的"
-    },
-    {
-     "word": "superior",
-     "pos": "adj.",
-     "zh": "優秀的，較佳的"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "be expected to",
-     "zh": "預計會……"
-    },
-    {
-     "phrase": "ask for",
-     "zh": "要求，索取"
-    },
-    {
-     "phrase": "play a role in",
-     "zh": "在……扮演角色"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "名詞子句作受詞 (Noun Clause as Object)",
-     "explain": "由連接詞 that 引導名詞子句，在句中充當及物動詞 clarified 的受詞，表達說明的具體內容。",
-     "example": "Taiwan Semiconductor Manufacturing Co. (TSMC) has clarified that its total planned investment in the United States remains at 265 billion US dollars.",
-     "focus": "that its total planned investment in the United States remains at 265 billion US dollars"
-    },
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "逗號後使用現在分詞 declaring 開頭的片語，用以補充說明主詞 Trump 在進行讚揚時所同時表達的論點。",
-     "example": "Trump praised the factory as evidence that manufacturing is returning to the US, declaring that semiconductor production is essential for national security.",
-     "focus": "declaring that semiconductor production is essential for national security"
-    },
-    {
-     "point": "非限定關係子句 (Non-defining Relative Clause)",
-     "explain": "逗號後使用關係代名詞 which 引導形容詞子句，補充說明前方整件事情「台灣保有卓越工程效率」。",
-     "example": "Nevertheless, she stressed that Taiwan still maintains superior engineering efficiency, which allows the most advanced chip technologies to remain and mature in Taiwan first.",
-     "focus": "which allows the most advanced chip technologies to remain and mature in Taiwan first"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868959",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "title": "Airport-Tamsui route eyed for autonomous bus trial",
-   "title_zh": "機場至淡水路線被鎖定進行自駕公車試驗",
-   "paragraphs": [
-    {
-     "en": "The Ministry of Transportation and Communications is planning a 32-kilometer self-driving bus trial connecting Taiwan Taoyuan International Airport and New Taipei City's Tamsui District. According to an official from the ministry, a detailed plan for construction is expected to be released next year. The planned route will travel along Provincial Highway No. 61 and cross the Danjiang Bridge, passing through Bali District.",
-     "zh": "交通部正計畫在台灣桃園國際機場與新北市淡水區之間，進行長達32公里的自駕公車試驗。根據該部一位官員表示，詳細的施工計畫預計將於明年提出。規畫中的路線將途經台61線省道並跨越淡江大橋，沿途穿過八里區。"
-    },
-    {
-     "en": "Transportation officials hope to present the progress of this project at the 2029 Intelligent Transport Systems World Congress, which will take place in Taipei. Lu Wen-yu, the head of the ministry's Department of Technology and Information for Transportation, explained that the route involves expressways, connecting roads, and intersections. These diverse conditions will make the test more challenging than an ordinary shuttle service while demonstrating how modern smart transit technology works.",
-     "zh": "交通官員希望能在台北舉行的2029年智慧運輸世界大會上，展示這項專案的進展。交通部科技顧問室主任呂文玉說明，這條路線包含快速道路、聯絡道及交叉路口。這些多元的路況將使本次試驗比一般的接駁車服務更具挑戰性，同時也能展現現代智慧交通科技如何運作。"
-    },
-    {
-     "en": "According to the preliminary proposal, the autonomous buses could travel along the dedicated lane reserved for a planned light rail line while crossing the Danjiang Bridge. Along other sections of the route, the vehicles would share regular lanes with other traffic. However, consultants must thoroughly inspect the site before the ministry decides whether to move forward with the project. Existing bus stops would serve as the basis for deciding where the self-driving buses pick up and drop off passengers.",
-     "zh": "根據初步構想，自駕公車在行經淡江大橋時，可以使用為規劃中的輕軌系統所保留的專用道。在路線的其他路段，車輛則會與其他車流共用一般車道。然而，在交通部決定是否推進這項計畫之前，顧問團隊必須先對現場進行詳細勘查。現有的公車站牌將作為決定自駕公車上下客地點的基礎。"
-    },
-    {
-     "en": "The ministry also intends to adopt domestic computer chips, sensors, and artificial intelligence for the service. In addition, officials want to provide interactive travel information inside the vehicles, such as virtual tours featuring the Shihsanhang Museum of Archaeology and coastal sunset views. Planning and design work started this month with a budget of NT$15 million. Before regular license plates are issued, the buses must be tested in a regulatory sandbox to verify the technology under controlled conditions.",
-     "zh": "該部還打算在此服務中採用國產的電腦晶片、感測器與人工智慧。此外，官員也希望在車內提供互動式旅遊資訊，例如介紹十三行博物館以及沿海夕陽景緻的虛擬導覽。規畫與設計工作已於本月展開，預算為新台幣1,500萬元。在核發一般車牌之前，這些公車必須在監理沙盒中接受測試，以便在受控環境下驗證該項技術。"
-    }
-   ],
-   "words": 288,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "autonomous",
-     "pos": "adj.",
-     "zh": "自主的；自駕的"
-    },
-    {
-     "word": "proposal",
-     "pos": "n.",
-     "zh": "提案；計畫"
-    },
-    {
-     "word": "preliminary",
-     "pos": "adj.",
-     "zh": "初步的"
-    },
-    {
-     "word": "dedicated",
-     "pos": "adj.",
-     "zh": "專用的"
-    },
-    {
-     "word": "regulatory",
-     "pos": "adj.",
-     "zh": "法規的；監管的"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "pass through",
-     "zh": "途經；穿過"
-    },
-    {
-     "phrase": "move forward with",
-     "zh": "推進；繼續進行"
-    },
-    {
-     "phrase": "under controlled conditions",
-     "zh": "在受控條件下"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "關係代名詞引導的非限定子句 (Non-defining relative clause with relative pronoun)",
-     "explain": "由關係代名詞 which 引導逗號隔開的非限定子句，補充說明先行詞「2029年智慧運輸世界大會」的舉辦地點。",
-     "example": "Transportation officials hope to present the progress of this project at the 2029 Intelligent Transport Systems World Congress, which will take place in Taipei.",
-     "focus": "which will take place in Taipei"
-    },
-    {
-     "point": "疑問詞引導的名詞子句作受詞 (Noun clause as object introduced by question word)",
-     "explain": "由疑問副詞 where 引導名詞子句，置於動名詞 deciding 之後作為其受詞，表示公車站點的位置。",
-     "example": "Existing bus stops would serve as the basis for deciding where the self-driving buses pick up and drop off passengers.",
-     "focus": "where the self-driving buses pick up and drop off passengers"
-    },
-    {
-     "point": "被動語態 (Passive voice)",
-     "explain": "由 be 動詞 are 加上及物動詞 issue 的過去分詞 issued 構成被動語態，表示一般車牌「被核發」。",
-     "example": "Before regular license plates are issued, the buses must be tested in a regulatory sandbox to verify the technology under controlled conditions.",
-     "focus": "are issued"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
    "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "topic": "Science",
@@ -920,202 +634,6 @@
    "model": "gemini-flash-latest"
   },
   {
-   "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-   "title_zh": "OpenAI 與 Anthropic 表示他們的發現促使美國發出加密警告",
-   "paragraphs": [
-    {
-     "en": "Artificial intelligence companies OpenAI and Anthropic recently announced that they were responsible for discoveries that led the US National Security Agency (NSA) to issue a warning about digital encryption. In a joint statement, the two firms explained that they separately found weaknesses in several systems protecting sensitive information.",
-     "zh": "人工智慧公司 OpenAI 與 Anthropic 最近宣布，他們對於促使美國國家安全局（NSA）發布關於數位加密警告的發現負有責任。這兩家公司在聯合聲明中解釋，他們分別在保護敏感資料的多個系統中發現了弱點。"
-    },
-    {
-     "en": "Although the NSA noted that there was no immediate threat, eight major technology companies urged other organizations to update their security protection systems as soon as possible. The two AI developers did not reveal how existing encryption could be weakened, but they mentioned that these weaknesses were discovered while testing unreleased AI models.",
-     "zh": "雖然美國國家安全局指出目前沒有立即的威脅，但八家大型科技公司仍敦促其他組織盡快更新其安全防護系統。這兩家人工智慧開發商並未透露現有的加密方式可能如何被削弱，但他們提到這些弱點是在測試尚未發布的人工智慧模型時被發現的。"
-    },
-    {
-     "en": "Experts have concerns that increasingly advanced AI models could accelerate the discovery of system weaknesses. OpenAI and Anthropic stated that the flaws lie in the underlying mathematics and have always existed. They have been working with the government to decide what and when to share, while emphasizing the need to act responsibly and swiftly.",
-     "zh": "專家們擔心日益先進的人工智慧模型可能會加速系統弱點的發現。OpenAI 與 Anthropic 表示，這些缺陷存在於基礎數學中且一直都存在。他們一直在與政府合作決定分享什麼以及何時分享，同時強調需要負責任且迅速地行動。"
-    },
-    {
-     "en": "It has been known for some time that quantum computers could become powerful enough to break the encryption keeping bank transfers and private messages secure. Because these advanced machines would operate much faster and handle greater complexity than current computers, they could break the complicated mathematics protecting this data.",
-     "zh": "人們早就知道，量子電腦未來可能會強大到足以破解保護銀行轉帳和私人訊息安全的加密技術。由於這些先進的機器將比現有電腦運行得更快且處理更高的複雜度，它們可能會破解保護這些資料的複雜數學。"
-    },
-    {
-     "en": "The NSA has advised organizations to migrate to post-quantum cryptography for several years to withstand attacks from quantum computers. OpenAI and Anthropic strongly supported this call and stated that their migration will be brought forward to the first half of 2027.",
-     "zh": "美國國家安全局多年來一直建議各組織轉移至後量子密碼學，以抵禦來自量子電腦的攻擊。OpenAI 與 Anthropic 強烈支持這項呼籲，並表示他們的遷移工作將提前至 2027 年上半年。"
-    }
-   ],
-   "words": 245,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "sensitive",
-     "pos": "adj.",
-     "zh": "敏感的"
-    },
-    {
-     "word": "accelerate",
-     "pos": "v.",
-     "zh": "加速"
-    },
-    {
-     "word": "underlying",
-     "pos": "adj.",
-     "zh": "底層的"
-    },
-    {
-     "word": "withstand",
-     "pos": "v.",
-     "zh": "抵禦"
-    },
-    {
-     "word": "migration",
-     "pos": "n.",
-     "zh": "遷移"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "be responsible for",
-     "zh": "對……負有責任"
-    },
-    {
-     "phrase": "work with",
-     "zh": "與……合作"
-    },
-    {
-     "phrase": "bring forward",
-     "zh": "提前"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "關係代名詞 (Relative Pronoun)",
-     "explain": "用關代子句修飾前面的名詞 systems，補充說明其功能。",
-     "example": "In a joint statement, the two firms explained that they separately found weaknesses in several systems protecting sensitive information.",
-     "focus": "protecting sensitive information"
-    },
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "表示主詞受到動作影響，結構為助動詞加上過去分詞。",
-     "example": "The two AI developers did not reveal how existing encryption could be weakened, but they mentioned that these weaknesses were discovered while testing unreleased AI models.",
-     "focus": "were discovered"
-    },
-    {
-     "point": "副詞子句簡化為分詞構句 (Participial Clause)",
-     "explain": "省略連接詞與主詞後改為現在分詞，用來表達同時發生的動作。",
-     "example": "They have been working with the government to decide what and when to share, while emphasizing the need to act responsibly and swiftly.",
-     "focus": "while emphasizing the need to act responsibly and swiftly"
-    }
-   ],
-   "model": "gemini-flash-lite-latest"
-  },
-  {
-   "link": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
-   "title_zh": "隨著英格蘭保護自然的農民可能面臨資金削減，引發鄉村反彈的擔憂",
-   "paragraphs": [
-    {
-     "en": "In England, the government may cut environmental payments to farmers under proposed changes to the Sustainable Farming Incentive (SFI). Officials from the Department for Environment, Food & Rural Affairs (Defra) and Natural England revealed that the Treasury has asked to see proof of value for money regarding the £738 million SFI budget for 2025-26. Under the new plans, authorities would clamp down on river pollution and habitat damage through strict regulations rather than financial rewards.",
-     "zh": "在英格蘭，根據針對永續農業獎勵計畫（SFI）的研議變更，政府可能會削減給農民的環境補助款。來自環境、食品暨鄉村事務部（Defra）與英格蘭自然署（Natural England）的官員透露，財政部已要求針對2025至2026年度7億3800萬英鎊的永續農業獎勵計畫預算，提出符合成本效益的證明。在這些新計畫下，當局將透過嚴格法規而非財務獎勵，來遏止河流污染與棲地破壞。"
-    },
-    {
-     "en": "Currently, the SFI pays farmers to manage soil and protect nature, including properly storing animal waste so it does not spill into rivers. However, ministers plan to rely on rules instead of subsidies because polluting waterways with manure is already illegal. Environment Secretary Angela Eagle is expected to announce these policy changes at the Oxford Farming Conference in January. Furthermore, only agricultural producers who present \"ambitious, joined-up plans\" to restore wildlife would qualify for future funding.",
-     "zh": "目前，永續農業獎勵計畫付費給農民以管理土壤並保護自然，包括妥善儲存動物排泄物以防止其溢流進河流中。然而，部長們計畫依靠法規而非補助金，因為用糞便污染水道本就屬於違法行為。環境大臣 Angela Eagle 預計將於一月的牛津農業會議上宣布這些政策變更。此外，只有提出修復野生生態之「雄心勃勃且連貫的計畫」的農業生產者，才有資格獲得未來的資金。"
-    },
-    {
-     "en": "Supporters of the reform argue that previous spending failed to produce real results. Martin Lines, the chair of the Nature Friendly Farming Network, noted that nature has not improved despite huge spending on farming agreements. He explained that simply scattering bird seed makes little sense if birds have no habitat for nesting. Therefore, the government wants to ensure taxpayers' money creates the greatest possible impact.",
-     "zh": "這項改革的支持者主張，以往的支出並未能產生實質成果。友善自然農作網絡（Nature Friendly Farming Network）主席 Martin Lines 指出，儘管在農業管理協議上投入了巨額資金，自然環境卻並未改善。他解釋說，如果鳥類沒有築巢的棲地，單純撒鳥飼料種子幾乎毫無意義。因此，政府希望確保納稅人的錢能產生最大可能的成效。"
-    },
-    {
-     "en": "However, farming leaders strongly criticize the proposed cuts. Robyn Munt, the vice-president of the National Farmers' Union, warned that British farmers already receive about half the payments of competitors across OECD countries. She stated that reducing support would endanger national food supply and environmental security. Gavin Lane, president of the Country, Land and Business Association, also pointed out that farmers need stability rather than broken promises, especially after thousands were left empty-handed when a previous fund ran out in six hours.",
-     "zh": "然而，農業界領袖對擬議中的削減措施提出了強烈批評。全國農民聯盟（National Farmers' Union）副主席 Robyn Munt 警告，英國農民獲得的補助款本就只有經濟合作暨發展組織（OECD）國家競爭對手的一半左右。她表示，減少支持將使國家的糧食供應與環境安全面臨風險。鄉村、土地與商業協會（Country, Land and Business Association）主席 Gavin Lane 也指出，農民需要的是穩定性而非違背的承諾，特別是在先前一筆資金於六小時內售罄而導致數千名農民空手而歸之後。"
-    },
-    {
-     "en": "In response, a Defra spokesperson defended the policy, emphasizing that an £11.8 billion farming budget will be spent over this parliament. While part of the budget covers technological innovations and livestock disease prevention, officials insist the SFI will continue helping over 38,000 farm businesses adopt sustainable practices.",
-     "zh": "對此，環境、食品暨鄉村事務部的發言人為該政策辯護，強調在本次議會會期內將投入118億英鎊的農業預算。雖然部分預算涵蓋了技術創新與家畜疾病預防，但官員堅持表示，永續農業獎勵計畫將持續協助超過3萬8000家農場企業採取永續做法。"
-    }
-   ],
-   "words": 344,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "incentive",
-     "pos": "n.",
-     "zh": "獎勵；誘因"
-    },
-    {
-     "word": "regulation",
-     "pos": "n.",
-     "zh": "規章；法規"
-    },
-    {
-     "word": "qualify",
-     "pos": "v.",
-     "zh": "具備資格"
-    },
-    {
-     "word": "reform",
-     "pos": "n.",
-     "zh": "改革"
-    },
-    {
-     "word": "competitor",
-     "pos": "n.",
-     "zh": "競爭對手"
-    },
-    {
-     "word": "stability",
-     "pos": "n.",
-     "zh": "穩定性"
-    },
-    {
-     "word": "innovation",
-     "pos": "n.",
-     "zh": "創新"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "clamp down on",
-     "zh": "嚴格取締；遏止"
-    },
-    {
-     "phrase": "rely on",
-     "zh": "依靠；仰賴"
-    },
-    {
-     "phrase": "point out",
-     "zh": "指出"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "不定詞作目的副詞 (Infinitive of Purpose)",
-     "explain": "不定詞片語「to manage... and protect...」在此作副詞修飾動詞 pays，用來說明政府付錢給農民的目的。",
-     "example": "Currently, the SFI pays farmers to manage soil and protect nature, including properly storing animal waste so it does not spill into rivers.",
-     "focus": "to manage soil and protect nature"
-    },
-    {
-     "point": "關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)",
-     "explain": "關係代名詞 who 引導形容詞子句，在子句中作主詞，用來修飾前面的先行詞 agricultural producers（農業生產者）。",
-     "example": "Furthermore, only agricultural producers who present \"ambitious, joined-up plans\" to restore wildlife would qualify for future funding.",
-     "focus": "who present \"ambitious, joined-up plans\" to restore wildlife"
-    },
-    {
-     "point": "條件副詞子句 (Adverb Clause of Condition)",
-     "explain": "從屬連接詞 if 引導條件副詞子句，說明在鳥類沒有棲地可築巢的條件下，撒種子就沒有意義。",
-     "example": "He explained that simply scattering bird seed makes little sense if birds have no habitat for nesting.",
-     "focus": "if birds have no habitat for nesting"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
    "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
    "source": "The Guardian",
    "topic": "Science",
@@ -1206,110 +724,6 @@
      "explain": "逗號後以關係代名詞「which」作為主詞引導形容詞子句，對先行詞「other lost treasures」補充說明具體內容。",
      "example": "This event comes as Greece continues efforts to reclaim other lost treasures, which include the Parthenon marbles from the British Museum.",
      "focus": "which include the Parthenon marbles from the British Museum"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://lite.cnn.com/2026/12/05/sport/man-united-coventry-protest",
-   "source": "CNN",
-   "topic": "Sports",
-   "title": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
-   "title_zh": "抗議球迷阻擋曼聯巴士並迫使英超比賽延後開踢",
-   "paragraphs": [
-    {
-     "en": "On Saturday, Manchester United had to postpone the beginning of its Premier League match against Coventry by ninety-five minutes. Angry supporters gathered to block the team bus from leaving the training center, which heightened tension at the famous English soccer club. The game was originally set to start at 3 p.m., but it finally began at 4:35 p.m. at Old Trafford. United managed to win 3-1, earning only its second league victory in fourteen matches.",
-     "zh": "週六，曼聯（Manchester United）不得不將對陣科芬特里（Coventry）的英超比賽開踢時間延後九十五分鐘。憤怒的球迷聚集起來，阻擋球隊巴士離開訓練中心，這加劇了這家英格蘭足球豪門的緊張局勢。該場比賽原定於下午三點開始，但最終於下午四點三十五分在老特拉福球場（Old Trafford）開賽。曼聯最終以三比一獲勝，僅取得十四場聯賽中的第二場勝利。"
-    },
-    {
-     "en": "The trouble started around midday when a group of demonstrators wearing black clothing, hoods, and face coverings arrived at the Carrington training facility. United head coach Mauricio Pochettino and his coaching crew spoke with one supporter from behind a security gate. Police officers soon arrived to assist security guards. At first, the crowd successfully stopped the vehicle, forcing the club to announce an unexpected delay.",
-     "zh": "這場風波始於中午時分，當時一群身穿黑衣、戴著兜帽與面罩的示威者抵達卡靈頓（Carrington）訓練基地。曼聯總教練波捷蒂諾（Mauricio Pochettino）及其教練團隊在安全大門後與一名球迷對話。警方隨後抵達以協助保全人員。起初，人群成功阻擋了該輛巴士，迫使球團宣布意料之外的延期。"
-    },
-    {
-     "en": "About an hour later, the bus departed with a police escort through a narrow road. Officers had to push demonstrators aside, leading to minor injuries for at least two police officers and one arrest. The team finally reached Old Trafford at around 3:40 p.m. At the stadium, crowds continued demonstrating against the Glazer family and British billionaire Jim Ratcliffe. Fans also objected to proposals to tear down the historic venue. One banner held by fans declared, \"We don't want a stadium. We want new owners.\"",
-     "zh": "大約一小時後，巴士在警車護送下穿過一條狹窄的道路出發。員警不得不將示威者推開，這導致至少兩名警員受輕傷，並有一人被逮捕。球隊終於在下午三點四十分左右抵達老特拉福球場。在球場，群眾繼續示威，抗議格雷瑟（Glazer）家族與英國億萬富豪拉特克里夫（Jim Ratcliffe）。球迷也反對拆除這座歷史悠久場館的提案。球迷手持的一條橫幅上寫著：「我們不要球場。我們要新老闆。」"
-    },
-    {
-     "en": "Police stated that they would investigate the incident and take appropriate action. Even though United secured a victory with a goal by Bruno Fernandes, the team remained near the bottom of the league standings in third-from-last place. Supporters have expressed deep frustration over years of poor performance. Following the recent firing of coach Michael Carrick and the departure of football director Jason Wilcox, loyal fans are demanding that the American owners step down entirely.",
-     "zh": "警方表示他們將調查此事件並採取適當行動。儘管曼聯憑藉費南德斯（Bruno Fernandes）的進球鎖定勝利，該隊仍在聯賽積分榜上排名倒數第三。球迷對多年來的糟糕表現表達了深深的挫折感。在總教練卡里克（Michael Carrick）最近被解雇以及足球總監威爾考克斯（Jason Wilcox）離職後，忠實的球迷正要求這些美國老闆徹底下台。"
-    }
-   ],
-   "words": 299,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "postpone",
-     "pos": "v.",
-     "zh": "延期，延緩"
-    },
-    {
-     "word": "heighten",
-     "pos": "v.",
-     "zh": "加劇，提高"
-    },
-    {
-     "word": "demonstrator",
-     "pos": "n.",
-     "zh": "示威者"
-    },
-    {
-     "word": "facility",
-     "pos": "n.",
-     "zh": "場所，設施"
-    },
-    {
-     "word": "proposal",
-     "pos": "n.",
-     "zh": "提議，提案"
-    },
-    {
-     "word": "appropriate",
-     "pos": "adj.",
-     "zh": "適當的，合適的"
-    },
-    {
-     "word": "frustration",
-     "pos": "n.",
-     "zh": "挫折感，沮喪"
-    },
-    {
-     "word": "departure",
-     "pos": "n.",
-     "zh": "離職，離開"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "push aside",
-     "zh": "推開，推到一旁"
-    },
-    {
-     "phrase": "object to",
-     "zh": "反對……"
-    },
-    {
-     "phrase": "step down",
-     "zh": "下台，辭職"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "非限定關係子句 (Non-defining Relative Clause)",
-     "explain": "在逗號後面使用關係代名詞「which」，代表前方整件事（球迷聚集阻擋巴士），提供補充說明。",
-     "example": "Angry supporters gathered to block the team bus from leaving the training center, which heightened tension at the famous English soccer club.",
-     "focus": ", which heightened tension at the famous English soccer club"
-    },
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "逗號後面的現在分詞片語「leading to...」省略了連接詞與主詞，用來表示主要子句動作所帶來的結果。",
-     "example": "Officers had to push demonstrators aside, leading to minor injuries for at least two police officers and one arrest.",
-     "focus": "leading to minor injuries for at least two police officers and one arrest"
-    },
-    {
-     "point": "讓步副詞子句 (Adverb Clause of Concession)",
-     "explain": "由從屬連接詞「Even though」引導副詞子句，表示「雖然、儘管」，與主要子句的情況形成對比。",
-     "example": "Even though United secured a victory with a goal by Bruno Fernandes, the team remained near the bottom of the league standings in third-from-last place.",
-     "focus": "Even though United secured a victory with a goal by Bruno Fernandes"
     }
    ],
    "model": "gemini-flash-latest"
@@ -1414,262 +828,6 @@
    "model": "gemini-flash-latest"
   },
   {
-   "link": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "title": "Wildlife charity launches winter bird appeal",
-   "title_zh": "野生動物慈善機構發起冬季鳥類募款活動",
-   "paragraphs": [
-    {
-     "en": "A wildlife charity has started a fundraising campaign to collect twenty thousand pounds. The goal of this money is to protect natural areas where birds stay during the cold season.",
-     "zh": "一個野生動物慈善機構已經發起了一項募款活動，以籌集兩萬英鎊。這筆資金的目標是保護鳥類在寒冷季節停留的自然區域。"
-    },
-    {
-     "en": "Cornwall Wildlife Trust stated that the funds could assist in managing and repairing more than fifty nature reserves across Cornwall. Many birds travel to this county from northern regions to escape freezing temperatures.",
-     "zh": "康沃爾野生動物信託基金會表示，這些資金可以協助管理和修復康沃爾境內五十多個自然保護區。許多鳥類從北方地區飛到這個郡，以躲避嚴寒的氣溫。"
-    },
-    {
-     "en": "Species including the woodcock, snipe, redwing, and fieldfare usually make this journey every year. However, the organization pointed out that unpredictable weather is creating serious difficulties for these animals.",
-     "zh": "包含丘鷸、針尾鷸、紅翼鶇和田鶇在內的物種通常每年都會進行這趟旅程。然而，該組織指出，變化莫測的天氣正在為這些動物帶來嚴重的困難。"
-    },
-    {
-     "en": "Severe storms, long periods of rain, and dry spells in summer are placing heavy pressure on local habitats. Andy Collins, a manager for the reserves, explained that birds face a difficult balancing act during the colder months.",
-     "zh": "嚴重的風暴、長時間的降雨以及夏天的乾旱期，正對當地的棲息地造成沉重的壓力。該保護區的一位經理安迪·柯林斯解釋說，鳥類在較冷的月份面臨著艱難的平衡工作。"
-    },
-    {
-     "en": "Cold temperatures, windy conditions, shorter days, and frozen ground mean birds must spend more energy just to stay alive. At the same time, they have less time to search for food.",
-     "zh": "寒冷的氣溫、多風的天氣、較短的白晝以及凍結的地面，意味著鳥類必須消耗更多能量才能存活。同時，牠們尋找食物的時間也變少了。"
-    },
-    {
-     "en": "Furthermore, extreme weather events make survival much harder. Collins said that the funding could help ensure that those habitats are maintained, restored, and created for the future.",
-     "zh": "此外，極端的天氣事件使得生存變得更加困難。柯林斯表示，這筆資金有助於確保這些棲息地為了未來能夠得到維護、修復和建造。"
-    }
-   ],
-   "words": 187,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "campaign",
-     "pos": "n.",
-     "zh": "運動、活動"
-    },
-    {
-     "word": "repair",
-     "pos": "v.",
-     "zh": "修復"
-    },
-    {
-     "word": "region",
-     "pos": "n.",
-     "zh": "地區"
-    },
-    {
-     "word": "unpredictable",
-     "pos": "adj.",
-     "zh": "不可預測的"
-    },
-    {
-     "word": "pressure",
-     "pos": "n.",
-     "zh": "壓力"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "stay alive",
-     "zh": "保持存活"
-    },
-    {
-     "phrase": "search for",
-     "zh": "尋找"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "不定詞片語作目的副詞 (Infinitive of Purpose)",
-     "explain": "此處的不定詞片語用來表達動作的目的，說明為什麼要籌集這筆資金。",
-     "example": "A wildlife charity has started a fundraising campaign to collect twenty thousand pounds.",
-     "focus": "to collect twenty thousand pounds"
-    },
-    {
-     "point": "關係代名詞子句 (Relative Clause)",
-     "explain": "使用關代 where 引導形容詞子句，用來修飾前面的先行詞 natural areas。",
-     "example": "The goal of this money is to protect natural areas where birds stay during the cold season.",
-     "focus": "where birds stay during the cold season"
-    },
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "此句使用被動語態表達棲息地將被維護、修復與建造，強調動作的承受者。",
-     "example": "Collins said that the funding could help ensure that those habitats are maintained, restored, and created for the future.",
-     "focus": "are maintained, restored, and created"
-    }
-   ],
-   "model": "gemini-flash-lite-latest"
-  },
-  {
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Tech",
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "title_zh": "安特羅佩克投資人警告：應將人工智慧置於人類控制之下，否則恐面臨絕種",
-   "paragraphs": [
-    {
-     "en": "A prominent investor in the artificial intelligence company Anthropic has warned that world governments fail to understand the future risks of unregulated technology. Jaan Tallinn, a billionaire co-founder of Skype, recently told the British Broadcasting Corporation (BBC) that human extinction is possible if authorities do not take action to keep AI under control.",
-     "zh": "人工智慧公司安特羅佩克（Anthropic）的一位知名投資人警告說，世界各國政府未能理解未受監管技術的未來風險。身為億萬富翁的視訊軟體 Skype 共同創辦人雅安・塔林（Jaan Tallinn）最近告訴英國廣播公司（BBC），如果當局不採取行動將人工智慧控制在人類手中，人類可能會面臨絕種。"
-    },
-    {
-     "en": "Tallinn, who helped establish the University of Cambridge's Centre for the Study of Existential Risk, called for a temporary halt on training advanced AI models. He explained that current systems are improving exponentially because they help create even faster versions of themselves without human help. While current AI models can still be used, he believes a pause would help people take more careful and informed steps.",
-     "zh": "協助建立劍橋大學存在風險研究中心（Centre for the Study of Existential Risk）的塔林，呼籲暫時停止訓練先進的人工智慧模型。他解釋說，目前的系統正以指數級的速度改進，因為它們能在沒有人類協助的情況下幫助創造出速度更快的自身版本。雖然目前的人工智慧模型仍可使用，但他認為暫停一下將有助於人們採取更謹慎且資訊充足的步驟。"
-    },
-    {
-     "en": "Governments have struggled to keep up with the fast development of AI, though some positive actions have occurred. For example, the administration of US President Donald Trump stopped the public release of a powerful Anthropic model. Meanwhile, major technology firms including Google, Microsoft, Anthropic, and OpenAI signed an open letter asking organizations to improve their cyber defenses as AI spreads.",
-     "zh": "各國政府一直在努力跟上人工智慧的快速發展，儘管已經出現了一些積極的行動。例如，美國總統川普的政府阻止了一個強大的安特羅佩克模型的公開發布。同時，包括谷歌（Google）、微軟（Microsoft）、安特羅佩克和開放人工智慧研究中心（OpenAI）在內的大型科技公司簽署了一封公開信，要求各組織隨著人工智慧的普及來提高其網路防禦能力。"
-    },
-    {
-     "en": "However, critics argue that such warnings are merely a marketing trick by big companies to gain power over smaller rivals. Other industry insiders have also pointed out serious security problems, including recent successful hacker attacks on government departments using AI. Furthermore, intelligence and security officials warn that AI could potentially be used for dangerous weapons and cyber attacks, making international cooperation essential.",
-     "zh": "然而，批評人士認為，此類警告只不過是大公司為了獲得對小型競爭對手權力的一種行銷把戲。其他業界內幕人士也指出了嚴重的安全問題，包括最近駭客利用人工智慧成功攻擊政府部門的事件。此外，情報與安全官員警告說，人工智慧可能會被用於危險武器和網路攻擊，這使得國際合作變得至關重要。"
-    }
-   ],
-   "words": 241,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "investor",
-     "pos": "n.",
-     "zh": "投資人"
-    },
-    {
-     "word": "extinction",
-     "pos": "n.",
-     "zh": "絕種；滅絕"
-    },
-    {
-     "word": "exponentially",
-     "pos": "adv.",
-     "zh": "指數級地"
-    },
-    {
-     "word": "administration",
-     "pos": "n.",
-     "zh": "政府執政團隊；管理"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "keep up with",
-     "zh": "跟上"
-    },
-    {
-     "phrase": "call for",
-     "zh": "呼籲"
-    },
-    {
-     "phrase": "take action",
-     "zh": "採取行動"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "使用 be 動詞加過去分詞 (are improved) 來表達主詞 current systems 承受的動作。",
-     "example": "He explained that current systems are improving exponentially because they help create even faster versions of themselves without human help.",
-     "focus": "are improving"
-    },
-    {
-     "point": "假設語氣 (Subjunctive Mood)",
-     "explain": "使用假設用法表達如果當局不採取行動可能發生的結果。",
-     "example": "Jaan Tallinn, a billionaire co-founder of Skype, recently told the British Broadcasting Corporation (BBC) that human extinction is possible if authorities do not take action to keep AI under control.",
-     "focus": "if authorities do not take action"
-    }
-   ],
-   "model": "gemini-flash-lite-latest"
-  },
-  {
-   "link": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-   "title_zh": "出勤次數大幅增加之際 英格蘭消防首長呼籲提供資金以應對洪水",
-   "paragraphs": [
-    {
-     "en": "Firefighters in England are dealing with a sharp increase in flood-related emergencies. Official data reveals that fire crews attended an average of 16,824 flooding incidents each year over the past five years, representing a rise of nearly 20 percent compared to a decade earlier. Furthermore, water rescues and evacuations reached 1,582 in 2025–26, which is more than double the number recorded in 2010–11.",
-     "zh": "英格蘭的消防員正面臨水災相關緊急事件的急遽增加。官方資料顯示，過去五年中，消防隊平均每年處理16,824起洪水事故，相較於十年前增加了將近百分之二十。此外，2025至2026年間的水上救援與疏散行動達到1,582次，是2010至2011年間所記錄數量的兩倍以上。"
-    },
-    {
-     "en": "Despite this growing challenge, English fire services do not have a statutory duty to rescue people from floodwaters, unlike their counterparts in Scotland, Wales, and Northern Ireland. Because responding to floods is not a legal obligation, fire services receive no direct funding for it. Meanwhile, their budgets remain strained, and the total number of firefighters in England has dropped by 28 percent since 2002 to 30,444.",
-     "zh": "儘管面臨這項日益嚴峻的挑戰，英格蘭的消防部門卻不像蘇格蘭、威爾斯和北愛爾蘭的同行那樣，擁有從洪水中救援民眾的法定職責。由於應對洪水並非法定義務，消防部門並未獲得專門資金。與此同時，他們的預算依然吃緊，且英格蘭的消防員總人數自2002年以來已減少了百分之二十八，降至30,444人。"
-    },
-    {
-     "en": "Fire chiefs warn that the situation is becoming unsustainable as climate change causes worse weather events. Phil Garrigan, the chair of the National Fire Chiefs Council (NFCC), stated that fire services urgently require more staff, equipment, and training, emphasizing that \"now is the time to act.\" Steve Wright, the general secretary of the Fire Brigades Union, added that legal responsibilities are essential so that crews can obtain proper resources instead of leaving communities unprotected.",
-     "zh": "消防首長們警告，隨著氣候變遷引發更惡劣的天氣事件，這種情況正變得難以維持。國家消防首長委員會（NFCC）主席 Phil Garrigan 表示，消防與救援單位急需更多人員、裝備和訓練，並強調「現在就是採取行動的時候」。消防員工會秘書長 Steve Wright 補充說，法定責任是必要的，如此消防隊才能獲得適當的資源，而不是讓社區失去保護。"
-    },
-    {
-     "en": "Experts estimate that around 6.2 million properties in England currently face flood risks, a figure that could reach 8 million by 2050. In response, a government spokesperson stated that officials plan to introduce a statutory rescue duty next year. The government is also providing nearly £1.95 billion for standalone fire services and investing £1.4 billion in flood defence projects.",
-     "zh": "專家估計，英格蘭目前約有620萬棟房產面臨淹水風險，到了2050年這一數字可能達到800萬棟。對此，一名政府發言人表示，官員計畫於明年引入法定救援職責。政府也正在為獨立消防機構提供近19.5億英鎊，並在防洪工程中投資14億英鎊。"
-    }
-   ],
-   "words": 262,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "incident",
-     "pos": "n.",
-     "zh": "事件，事故"
-    },
-    {
-     "word": "obligation",
-     "pos": "n.",
-     "zh": "義務，責任"
-    },
-    {
-     "word": "unsustainable",
-     "pos": "adj.",
-     "zh": "無法維持的，難以承受的"
-    },
-    {
-     "word": "council",
-     "pos": "n.",
-     "zh": "委員會，理事會"
-    },
-    {
-     "word": "property",
-     "pos": "n.",
-     "zh": "房產，資產"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "deal with",
-     "zh": "處理，應對"
-    },
-    {
-     "phrase": "in response",
-     "zh": "作為回應，對此"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "逗號後使用現在分詞「representing」引導分詞構句，修飾前面的主要子句，表示隨之產生的結果或補充說明。",
-     "example": "Official data reveals that fire crews attended an average of 16,824 flooding incidents each year over the past five years, representing a rise of nearly 20 percent compared to a decade earlier.",
-     "focus": ", representing a rise"
-    },
-    {
-     "point": "不定詞作形容詞修飾名詞 (Infinitive as an Adjective)",
-     "explain": "不定詞片語「to rescue...」置於名詞「statutory duty」之後，作為後位修飾語以說明該職責的具體內容。",
-     "example": "Despite this growing challenge, English fire services do not have a statutory duty to rescue people from floodwaters, unlike their counterparts in Scotland, Wales, and Northern Ireland.",
-     "focus": "to rescue people from floodwaters"
-    },
-    {
-     "point": "目的副詞子句 (Adverb Clause of Purpose)",
-     "explain": "從屬連接詞「so that」引導副詞子句，表示「以便、為了」，用來說明主要子句中必須訂定法定責任的目的。",
-     "example": "Steve Wright, the general secretary of the Fire Brigades Union, added that legal responsibilities are essential so that crews can obtain proper resources instead of leaving communities unprotected.",
-     "focus": "so that crews can obtain proper resources"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
    "source": "NPR",
    "topic": "Health",
@@ -1759,105 +917,6 @@
      "explain": "現在分詞 changing 置於名詞 rules 前當作形容詞使用，表示「正在改變的、變動中的」。",
      "example": "Although the federal government allowed states to delay dropping people for six months, the changing rules still create serious confusion.",
      "focus": "changing"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-   "source": "NPR",
-   "topic": "Tech",
-   "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-   "title_zh": "輝達執行長黃仁勳接受眾議院質詢時說了138次「我不記得了」",
-   "paragraphs": [
-    {
-     "en": "US lawmakers recently released the transcript of Nvidia CEO Jensen Huang's private 12-hour hearing before two House committees. During the intense questioning on December 1, 2026, Huang repeatedly avoided giving clear answers. In fact, official records show that he used the phrase I do not recall 138 times and stated he did not know over 120 times.",
-     "zh": "美國議員最近公布了輝達（Nvidia）執行長黃仁勳在兩個眾議院委員會前長達12小時閉門聽證會的逐字稿。在2026年12月1日這場激烈的質詢中，黃仁勳反覆迴避給出明確答案。事實上，官方紀錄顯示他講了138次自己不記得了，並表示自己不知道超過120次。"
-    },
-    {
-     "en": "Lawmakers questioned Huang closely about his ties to the Trump administration. They focused on Nvidia's 25 million dollar donation to a White House project, which happened shortly before the government allowed the company to sell advanced H200 chips to China. Huang insisted that these two events were completely unrelated. When asked about his communications, he mentioned that he regularly deleted messages and could not remember if he had erased conversations with the president.",
-     "zh": "議員們嚴格質詢黃仁勳與川普政府的關係。他們聚焦於輝達向一項白宮計畫捐贈了2500萬美元，而這發生在政府允許該公司向中國銷售先進H200晶片的不久之前。黃仁勳堅稱這兩件事完全無關。當被問及通訊紀錄時，他提到自己習慣刪除訊息，且記不得自己是否曾刪除與總統的對話。"
-    },
-    {
-     "en": "The committee also examined Huang's personal connection with Alice Huang, a former executive at Megaspeed, a firm investigated for smuggling chips to China. Huang admitted to having an intimate relationship with her and said, \"I regret it.\" However, he denied knowing that she might have links to Chinese intelligence, stressing that he never intentionally shared sensitive company information or endangered national security.",
-     "zh": "委員會還檢視了黃仁勳與艾莉絲‧黃（Alice Huang）的私人關係，她是Megaspeed的前高階主管，該公司正因走私晶片至中國而接受調查。黃仁勳坦承與她有親密關係，並表示：「我很後悔。」然而，他否認知道她可能與中國情報單位有聯繫，強調自己從未故意洩漏敏感的公司資訊或危害國家安全。"
-    },
-    {
-     "en": "Additionally, Huang defended his lack of a direct successor, explaining that his decades of leadership gave him unique value. He explained that after resigning in November, he was reinstated following reassurances arranged between the company board and the administration. Meanwhile, committee leaders expressed deep frustration over his answers, and Nvidia announced delays in its financial filings due to internal control issues.",
-     "zh": "此外，黃仁勳為自己缺乏直接接班人的情況辯護，解釋他數十年的領導經驗為他帶來了獨特價值。他說明在11月辭職後，是在該公司董事會與政府之間取得保證後才復職的。與此同時，委員會領袖對他的回答表示深感挫折，而輝達也因內部控制問題宣布延後提交財務申報。"
-    }
-   ],
-   "words": 253,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "transcript",
-     "pos": "n.",
-     "zh": "逐字稿；文字紀錄"
-    },
-    {
-     "word": "intense",
-     "pos": "adj.",
-     "zh": "激烈的；緊繃的"
-    },
-    {
-     "word": "executive",
-     "pos": "n.",
-     "zh": "高階主管"
-    },
-    {
-     "word": "intimate",
-     "pos": "adj.",
-     "zh": "親密的；私人的"
-    },
-    {
-     "word": "sensitive",
-     "pos": "adj.",
-     "zh": "敏感的；機密的"
-    },
-    {
-     "word": "reinstate",
-     "pos": "v.",
-     "zh": "使復職；恢復原位"
-    },
-    {
-     "word": "frustration",
-     "pos": "n.",
-     "zh": "挫折；無奈沮喪"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "focus on",
-     "zh": "專注於；聚焦於"
-    },
-    {
-     "phrase": "admit to",
-     "zh": "承認…"
-    },
-    {
-     "phrase": "lack of",
-     "zh": "缺乏…"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)",
-     "explain": "which 為關係代名詞，在此引導非限定形容詞子句，補充說明前面的捐款事件。",
-     "example": "They focused on Nvidia's 25 million dollar donation to a White House project, which happened shortly before the government allowed the company to sell advanced H200 chips to China.",
-     "focus": "which happened shortly before the government allowed the company to sell advanced H200 chips to China"
-    },
-    {
-     "point": "if 引導的名詞子句 (Noun Clause with \"if\")",
-     "explain": "連接詞 if 表示「是否」，在此引導名詞子句作為動詞 remember 的受詞。",
-     "example": "When asked about his communications, he mentioned that he regularly deleted messages and could not remember if he had erased conversations with the president.",
-     "focus": "if he had erased conversations with the president"
-    },
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "由 be 動詞 was 加上過去分詞 reinstated 形成過去式被動語態，表示主詞「被恢復職位」。",
-     "example": "He explained that after resigning in November, he was reinstated following reassurances arranged between the company board and the administration.",
-     "focus": "was reinstated"
     }
    ],
    "model": "gemini-flash-latest"
@@ -1961,194 +1020,6 @@
      "explain": "逗號後方以現在分詞 using 開頭的分詞片語，用來修飾主要子句，描述跑步時伴隨發生的方式或情境。",
      "example": "Later, in April 2016, British astronaut Timothy Peake finished the London marathon in 3:35:21, using a tablet program called RunSocial that projected street scenes as he ran.",
      "focus": ", using a tablet program called RunSocial that projected street scenes as he ran"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "title": "Burnham delays water industry bill after demanding route to public ownership",
-   "title_zh": "伯納姆在要求開闢公有化途徑後推遲水務產業法案",
-   "paragraphs": [
-    {
-     "en": "Government ministers have postponed a long-delayed law aimed at reforming the water industry in England and Wales. Prime Minister Andy Burnham requested a more radical rewrite of the plan because he wants a clear path toward public ownership. Following his demands, Environment Secretary Angela Eagle has been revising key sections of the legislation. This new legal framework will make it much simpler for the state to manage troubled businesses such as Thames Water.",
-     "zh": "政府部會首長已推遲了一項旨在改革英格蘭和威爾斯水務產業且延宕已久的法案。首相安迪‧伯納姆（Andy Burnham）要求對該計畫進行更徹底的重新修改，因為他希望為公有化鋪路。在順應他的要求下，環境大臣安琪拉‧伊格爾（Angela Eagle）一直在修改該法案的關鍵部分。這個新的法律架構將使國家更容易接管陷入困境的企業，例如泰晤士水務公司（Thames Water）。"
-    },
-    {
-     "en": "Officials originally hoped to publish the law last year, but insiders now reveal that it will not appear until 2027. Burnham concluded that earlier proposals prepared by former prime minister Keir Starmer failed to achieve enough progress. Consequently, the legislation will no longer be called the clean water bill. Burnham insists that the reforms must address systemic problems rather than focusing only on environmental rules.",
-     "zh": "官員原本希望在去年公布該法案，但內部人士現今透露，該法案要到 2027 年才會亮相。伯納姆認定，前首相基爾‧斯塔摩（Keir Starmer）所準備的早期提案並未取得足夠的進展。因此，該法案將不再被稱為「淨水法案」。伯納姆堅持，各項改革必須處理系統性問題，而不僅僅是聚焦於環境規範。"
-    },
-    {
-     "en": "The revised bill will adopt suggestions from a report by Sir Jon Cunliffe, which was released almost eighteen months ago. That inquiry examined multiple challenges in the water sector, including frequent sewage leaks, rising prices, and weak financial management. Cunliffe suggested replacing the regulator Ofwat with a new unified super-regulator, introducing stronger ecological standards, and revising pricing structures to reduce household bills.",
-     "zh": "經修改的法案將採納約翰‧坎利夫爵士（Sir Jon Cunliffe）在近十八個月前發布的一份報告中的建議。該項調查檢視了水務領域的多重挑戰，包括頻繁的污水外溢、價格攀升以及薄弱的財務管理。坎利夫建議以一個新的統一「超級監管機構」取代水務辦公室（Ofwat），引進更嚴格的生態標準，並修改定價機制以降低家戶帳單。"
-    },
-    {
-     "en": "In addition, the legislation is set to update bankruptcy laws, enabling ministers to place failing companies into administration more smoothly. It will also establish legal limits on company debt and give mayors stronger supervisory authority. Furthermore, Burnham plans to remove an old Thatcher-era restriction that prevents the government from holding more than three percent of a water firm. Water Minister Emma Hardy stated that these measures will ensure \"fairer bills\" and reinforce public control.",
-     "zh": "此外，該立法預計將更新破產法，使部長們能夠更順利地將經營不善的公司納入破產管理程序。它還將對公司債務設定法定上限，並賦予市長更強大的監督權力。再者，伯納姆計畫廢除柴契爾時代的一項舊有限制，該限制禁止政府持有任何水務公司超過百分之三的股份。水務部長艾瑪‧哈迪（Emma Hardy）表示，這些措施將確保「更公平的帳單」並強化公共控制。"
-    }
-   ],
-   "words": 274,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "postpone",
-     "pos": "v.",
-     "zh": "延期、推遲"
-    },
-    {
-     "word": "radical",
-     "pos": "adj.",
-     "zh": "徹底的、根本的"
-    },
-    {
-     "word": "legislation",
-     "pos": "n.",
-     "zh": "法律、法規"
-    },
-    {
-     "word": "inquiry",
-     "pos": "n.",
-     "zh": "調查、探究"
-    },
-    {
-     "word": "restriction",
-     "pos": "n.",
-     "zh": "限制、約束"
-    },
-    {
-     "word": "supervisory",
-     "pos": "adj.",
-     "zh": "監督的、管理的"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "aim at",
-     "zh": "旨在、以……為目標"
-    },
-    {
-     "phrase": "focus on",
-     "zh": "專注於、著重於"
-    },
-    {
-     "phrase": "be set to",
-     "zh": "預計會……、準備好要……"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "現在完成進行式 (Present Perfect Continuous Tense)",
-     "explain": "由「has been + 現在分詞」構成，表示從過去某時間點開始一直持續到現在的動作。",
-     "example": "Following his demands, Environment Secretary Angela Eagle has been revising key sections of the legislation.",
-     "focus": "has been revising"
-    },
-    {
-     "point": "非限定關係代名詞子句 (Non-defining Relative Clause)",
-     "explain": "由逗號隔開的關係代名詞 which 引導子句，補充說明先行詞 a report，並在關係子句中作主詞。",
-     "example": "The revised bill will adopt suggestions from a report by Sir Jon Cunliffe, which was released almost eighteen months ago.",
-     "focus": ", which was released almost eighteen months ago"
-    },
-    {
-     "point": "不定詞作目的狀語 (Infinitive of Purpose)",
-     "explain": "不定詞片語「to reduce...」在此處用來說明修改定價結構的目的。",
-     "example": "Cunliffe suggested replacing the regulator Ofwat with a new unified super-regulator, introducing stronger ecological standards, and revising pricing structures to reduce household bills.",
-     "focus": "to reduce household bills"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-   "source": "NPR",
-   "topic": "Health",
-   "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-   "title_zh": "聯邦調查局就機構網站新公布的文件訊問前美國國際開發署官員",
-   "paragraphs": [
-    {
-     "en": "Federal Bureau of Investigation (FBI) agents unexpectedly visited the homes of at least four former officials from the United States Agency for International Development (USAID). The agents carried questions regarding the closed foreign aid agency's past projects on countering disinformation abroad. The visits occurred after hundreds of internal documents were uploaded to the agency's website.",
-     "zh": "聯邦調查局（FBI）探員無預警造訪了至少四名前美國國際開發署（USAID）官員的住家。探員帶著問題，內容與這家已被解散的對外援助機構過去在海外打擊不實訊息的計畫相關。這些訪視是在數百份內部文件被上傳至該機構網站後發生的。"
-    },
-    {
-     "en": "When Donald Trump returned to the White House in January 2025, his administration quickly stopped USAID operations. The Department of Government Efficiency, led by Elon Musk, cancelled programs, and USAID was officially shut down in July 2025. Recently, White House budget director Russell Vought announced the release of what the administration calls the \"USAID Files.\" President Trump claimed the agency was corrupt and had wasted billions of dollars.",
-     "zh": "當唐納・川普於2025年1月重返白宮時，其政府迅速停止了美國國際開發署的運作。由伊隆・馬斯克領導的政府效率部取消了各項計畫，而美國國際開發署隨後於2025年7月正式關閉。最近，白宮預算主任羅素・沃特（Russell Vought）宣布發布政府所稱的「USAID檔案」。川普總統聲稱該機構十分腐敗，且浪費了數十億美元。"
-    },
-    {
-     "en": "Former employees strongly reject these accusations, explaining that their efforts complied with laws passed by Congress. Programs combating false information represented only about four percent of USAID's 2023 budget and included safety training for reporters and grants for fact-checking groups. Mark Billera, who led an office within that bureau, noted that their work had received strong support from both political parties across different administrations.",
-     "zh": "前員工強烈反駁這些指控，解釋他們的工作均遵守國會通過的法律。打擊虛假訊息的計畫僅佔美國國際開發署2023財政年度預算的百分之四左右，內容包括為記者提供安全培訓，以及向事實查核團體提供補助金。曾在該局處領導一個辦公室的馬克・比萊拉（Mark Billera）指出，他們的工作在歷任政府中都獲得了兩黨的大力支持。"
-    },
-    {
-     "en": "Many former employees are deeply worried because the published files do not hide the names of individual workers and overseas partners. Former staff member Kasimova warned that revealing these names could endanger people living under authoritarian governments. Nevertheless, former official Nicholas Enrich pointed out a positive side, explaining that these surviving records will provide valuable evidence for future investigations into the shutdown.",
-     "zh": "許多前員工深感擔憂，因為公開的文件並未隱去個別員工及海外合作夥伴的姓名。前職員卡西莫娃（Kasimova）警告，揭露這些姓名可能會危及生活在威權政府統治下的人士。儘管如此，前官員尼可拉斯・恩里奇（Nicholas Enrich）指出了一個正面之處，說明這些留存下來的紀錄將為未來調查該機構關閉事件提供寶貴的證據。"
-    }
-   ],
-   "words": 249,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "unexpectedly",
-     "pos": "adv.",
-     "zh": "出乎意料地；意外地"
-    },
-    {
-     "word": "disinformation",
-     "pos": "n.",
-     "zh": "虛假訊息；假情報"
-    },
-    {
-     "word": "internal",
-     "pos": "adj.",
-     "zh": "內部的"
-    },
-    {
-     "word": "accusation",
-     "pos": "n.",
-     "zh": "指控"
-    },
-    {
-     "word": "authoritarian",
-     "pos": "adj.",
-     "zh": "威權主義的；獨裁的"
-    },
-    {
-     "word": "investigation",
-     "pos": "n.",
-     "zh": "調查"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "shut down",
-     "zh": "停業；關閉"
-    },
-    {
-     "phrase": "comply with",
-     "zh": "遵守；符合"
-    },
-    {
-     "phrase": "point out",
-     "zh": "指出"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "由「be 動詞 was + 過去分詞 shut down」構成過去式被動語態，表示主詞「被關閉」。",
-     "example": "The Department of Government Efficiency, led by Elon Musk, cancelled programs, and USAID was officially shut down in July 2025.",
-     "focus": "was officially shut down"
-    },
-    {
-     "point": "關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)",
-     "explain": "由關係代名詞 who 引導非限定形容詞子句，補充說明專有名詞先行詞 Mark Billera。",
-     "example": "Mark Billera, who led an office within that bureau, noted that their work had received strong support from both political parties across different administrations.",
-     "focus": "who led an office within that bureau"
-    },
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "逗號後以現在分詞 explaining 引導分詞構句，省略連接詞與相同主詞，用來補充說明主詞做出前述動作時所伴隨的表述。",
-     "example": "Nevertheless, former official Nicholas Enrich pointed out a positive side, explaining that these surviving records will provide valuable evidence for future investigations into the shutdown.",
-     "focus": ", explaining that"
     }
    ],
    "model": "gemini-flash-latest"
@@ -2342,192 +1213,6 @@
    "model": "gemini-flash-latest"
   },
   {
-   "link": "https://lite.cnn.com/2026/12/04/sport/nfl-players-association-investigation-jalen-hurts",
-   "source": "CNN",
-   "topic": "Sports",
-   "title": "NFL and players’ union launch investigation into Jalen Hurts’ diagnosis",
-   "title_zh": "國家美式足球聯盟與球員工會針對賈倫·赫茲的診斷展開調查",
-   "paragraphs": [
-    {
-     "en": "The National Football League (NFL) and the NFL Players Association (NFLPA) announced an independent investigation into the season-ending condition of quarterback Jalen Hurts on Friday. The Philadelphia Eagles player was first diagnosed with a minor blood clot in his leg before a game in London on October 11.",
-     "zh": "國家美式足球聯盟（NFL）與國家美式足球聯盟球員工會（NFLPA）於週五宣佈，針對四分衛賈倫·赫茲（Jalen Hurts）導致賽季結束的病況展開獨立調查。這名費城老鷹隊（Philadelphia Eagles）球員最初在10月11日於倫敦舉行的一場比賽前，被診斷出腿部患有輕微血栓。"
-    },
-    {
-     "en": "Hurts participated in every offensive play during that match and returned to Philadelphia. Medical tests later revealed that he had bilateral pulmonary emboli and deep vein thrombosis, which are blood clots in the lungs and leg. Doctors then placed him on blood thinners.",
-     "zh": "赫茲在該場比賽中參與了每一次的進攻檔次，隨後返回費城。隨後的醫療檢查顯示，他患有雙側肺栓塞與深層靜脈栓塞，也就是分別位於肺部與腿部的血栓。醫生隨後讓他服用抗凝血劑。"
-    },
-    {
-     "en": "Three independent medical experts selected by both the league and the union will lead the review. They will examine the timeline surrounding the diagnosis and the impact of travel on the athlete.",
-     "zh": "由聯盟與工會共同選出的三位獨立醫療專家將主導此項審查。他們將檢視圍繞著診斷的時間軸以及旅行對這名運動員造成的影響。"
-    },
-    {
-     "en": "Following the diagnosis, Eagles head coach Nick Sirianni stated that there was no new information regarding the recovery of the Super Bowl Most Valuable Player. The league previously defended the medical staff, while the union emphasized the need for a full review to ensure player safety.",
-     "zh": "在診斷結果出爐後，老鷹隊總教練尼克·西里安尼（Nick Sirianni）表示，關於這位超級盃最有價值球員的復原情況目前沒有最新消息。聯盟先前曾為醫療團隊辯護，而工會則強調必須進行全面審查以確保球員安全。"
-    }
-   ],
-   "words": 169,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "investigation",
-     "pos": "n.",
-     "zh": "調查"
-    },
-    {
-     "word": "condition",
-     "pos": "n.",
-     "zh": "疾病狀況"
-    },
-    {
-     "word": "participate",
-     "pos": "v.",
-     "zh": "參與"
-    },
-    {
-     "word": "examine",
-     "pos": "v.",
-     "zh": "檢視、檢查"
-    },
-    {
-     "word": "recovery",
-     "pos": "n.",
-     "zh": "復原"
-    },
-    {
-     "word": "emphasize",
-     "pos": "v.",
-     "zh": "強調"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "return to",
-     "zh": "返回"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "關係代名詞 (Relative Pronoun)",
-     "explain": "使用關代 which 引導形容詞子句，修飾前面的名詞 thrombosis。",
-     "example": "Medical tests later revealed that he had bilateral pulmonary emboli and deep vein thrombosis, which are blood clots in the lungs and leg.",
-     "focus": "which are blood clots in the lungs and leg"
-    },
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "使用「be + 過去分詞」結構表達受動動作，說明球員被診斷出疾病。",
-     "example": "The Philadelphia Eagles player was first diagnosed with a minor blood clot in his leg before a game in London on October 11.",
-     "focus": "was first diagnosed"
-    },
-    {
-     "point": "不定詞作目的副詞用 (Infinitive of Purpose)",
-     "explain": "使用「to + 原形動詞」片語來表達進行全面審查的目的為何。",
-     "example": "The union emphasized the need for a full review to ensure player safety.",
-     "focus": "to ensure player safety"
-    }
-   ],
-   "model": "gemini-flash-lite-latest"
-  },
-  {
-   "link": "https://lite.cnn.com/2026/12/04/sport/ncaa-transfer-portal-database",
-   "source": "CNN",
-   "topic": "Sports",
-   "title": "NCAA creates new database to help athletes make an informed transfer portal choice",
-   "title_zh": "NCAA建立全新資料庫，協助運動員在轉學入口做出明智選擇",
-   "paragraphs": [
-    {
-     "en": "TJ Horton, a running back at Ball State University (Ball State), recently entered the transfer portal. This system allows college athletes to switch schools, but figuring out how his past performance will translate to a new team remains difficult. To help players make more informed decisions, the National Collegiate Athletic Association (NCAA) launched an interactive tool called the Transfer Portal Outcomes Dashboard on Friday.",
-     "zh": "鮑爾州立大學（Ball State）的跑鋒TJ Horton最近進入了轉學入口。這個系統允許大專運動員更換學校，但要弄清楚他過去的表現如何轉換到新球隊仍然很困難。為了幫助球員做出更明智的決定，國家大學體育協會（NCAA）於週五推出了一項名為「轉學入口結果儀表板」的互動工具。"
-    },
-    {
-     "en": "This database is sortable by sport, division, conference, and position, allowing athletes to search for peers with similar backgrounds. For instance, Horton could discover that last season, 26 running backs from the Mid-American Conference (MAC) entered the portal. Among them, 52 percent remained in the Football Bowl Subdivision (FBS), and half played more games than they did at their previous schools.",
-     "zh": "這個資料庫可以按照運動項目、分級、聯盟和位置進行分類，讓運動員能夠搜尋背景相似的同儕。例如，Horton可以發現上個球季有26名來自美中聯盟（MAC）的跑鋒進入了轉學入口。其中，52%的人留在了美式足球碗賽分級（FBS），且半數的人出賽場次比在前一個學校時更多。"
-    },
-    {
-     "en": "However, the database also shows that only two of those MAC players moved to power conferences, with very different results in playing time. NCAA president Charlie Baker stated in an announcement that student-athletes often feel pressured to transfer while lacking information about the actual impacts. The tool relies only on public data and the NCAA stats database to protect privacy, meaning it excludes details like name, image, and likeness (NIL) deals or scholarship status.",
-     "zh": "然而，資料庫也顯示，這些MAC球員中只有兩人轉到了強權聯盟，且在出賽時間上得到了非常不同的結果。NCAA主席Charlie Baker在聲明中表示，學生運動員經常感受到轉學的壓力，卻缺乏關於實際影響的資訊。為了保護隱私，該工具僅依賴公開資料和NCAA統計資料庫，這意味著它排除了姓名、形象與肖像權（NIL）協議或獎學金狀態等細節。"
-    },
-    {
-     "en": "Furthermore, the system focuses on broad performance indicators like games or minutes played rather than specific stats. It also reveals sobering figures about the portal across sports. For example, 5,399 men's basketball players entered the portal last year, and although many withdrew or went elsewhere, a large number never found a new home.",
-     "zh": "此外，該系統著重於出賽場次或上場時間等廣泛的表現指標，而不是具體數據。它還揭示了各運動項目在轉學入口中令人清醒的數字。例如，去年有5,399名男子籃球員進入轉學入口，儘管許多人撤回或去了其他地方，但仍有極大數量的人從未找到新歸宿。"
-    }
-   ],
-   "words": 252,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "interactive",
-     "pos": "adj.",
-     "zh": "互動的"
-    },
-    {
-     "word": "dashboard",
-     "pos": "n.",
-     "zh": "儀表板"
-    },
-    {
-     "word": "previous",
-     "pos": "adj.",
-     "zh": "先前的"
-    },
-    {
-     "word": "announcement",
-     "pos": "n.",
-     "zh": "聲明；公告"
-    },
-    {
-     "word": "privacy",
-     "pos": "n.",
-     "zh": "隱私"
-    },
-    {
-     "word": "exclude",
-     "pos": "v.",
-     "zh": "排除；不包括"
-    },
-    {
-     "word": "indicator",
-     "pos": "n.",
-     "zh": "指標"
-    },
-    {
-     "word": "sobering",
-     "pos": "adj.",
-     "zh": "令人清醒的；讓人認清現實的"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "enter the transfer portal",
-     "zh": "進入轉學入口"
-    },
-    {
-     "phrase": "rely on",
-     "zh": "依賴；依靠"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "分詞構句 (Participial Construction)",
-     "explain": "使用現在分詞片語修飾前面的子句，表示伴隨的情況。",
-     "example": "This database is sortable by sport, division, conference, and position, allowing athletes to search for peers with similar backgrounds.",
-     "focus": "allowing athletes to search for peers with similar backgrounds"
-    },
-    {
-     "point": "名詞子句 (Noun Clause)",
-     "explain": "由疑問詞 how 引導的名詞子句，在句中擔任介系詞 of 的受詞。",
-     "example": "This system allows college athletes to switch schools, but figuring out how his past performance will translate to a new team remains difficult.",
-     "focus": "how his past performance will translate to a new team"
-    },
-    {
-     "point": "目的不定詞片語 (Infinitive of Purpose)",
-     "explain": "使用不定詞 to 領導的片語來表達採取某個動作的目的。",
-     "example": "To help players make more informed decisions, the National Collegiate Athletic Association (NCAA) launched an interactive tool called the Transfer Portal Outcomes Dashboard on Friday.",
-     "focus": "To help players make more informed decisions"
-    }
-   ],
-   "model": "gemini-flash-lite-latest"
-  },
-  {
    "link": "https://lite.cnn.com/2026/12/04/business/billionaires-grow-amid-ai-boom-intl-scli",
    "source": "CNN",
    "topic": "Business",
@@ -2622,212 +1307,6 @@
      "explain": "連接詞 that 引導名詞子句，在主要子句動詞 worried 之後作受詞，說明擔憂的內容。",
      "example": "Still, most billionaires worried that fast technological advancements could make their investments outdated.",
      "focus": "that fast technological advancements could make their investments outdated"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
-   "source": "NPR",
-   "topic": "Health",
-   "title": "Frozen bits of bats could harbor hints about the next spillover virus",
-   "title_zh": "冷凍蝙蝠組織碎片可能藏有關於下一次溢出病毒的線索",
-   "paragraphs": [
-    {
-     "en": "Predicting which animal virus might jump to humans and trigger the next major outbreak is a difficult challenge. Scientists typically catch and test wild animals, but fieldwork can be very expensive, logistically complex, and time-consuming. Because of these limitations, researchers have surveyed only a tiny fraction of wild species around the world.",
-     "zh": "預測哪種動物病毒可能會跳到人類身上並引發下一次重大疫情，是一項艱鉅的挑戰。科學家通常會捕捉並檢測野生動物，但野外實地調查可能非常昂貴、在後勤上相當複雜且耗時。由於這些限制，研究人員僅調查了全球極小部分的野生動物物種。"
-    },
-    {
-     "en": "To explore an alternative method, disease ecologist Maya Juman turned to natural history museums. She partnered with the Field Museum in Chicago, which preserves thousands of bat tissue samples in cryogenic tanks filled with liquid nitrogen. Juman and her team used machine learning models to analyze dozens of traits, such as migration habits, diet, and wingspan, to identify which unsampled bat species were most likely to harbor dangerous pathogens.",
-     "zh": "為了探索另一種替代方法，疾病生態學家瑪雅．朱曼（Maya Juman）轉向了自然史博物館。她與芝加哥菲爾德自然史博物館（Field Museum）合作，該館在裝滿液態氮的低溫儲存槽中保存了數千個蝙蝠組織樣本。朱曼及其團隊利用機器學習模型分析了數十種特徵，例如遷徙習性、飲食和翼展，以辨識出哪些尚未採樣的蝙蝠物種最有可能攜帶危險的病原體。"
-    },
-    {
-     "en": "Working inside a biosafety hood, Juman screened small bits of frozen organs for fragments of viral genetic material. After weeks of laboratory work, the team discovered 19 viruses belonging to families of serious concern. These results included 16 coronaviruses—one closely related to the virus that caused COVID-19—and three paramyxoviruses. Interestingly, all the positive samples came from bats in sub-Saharan Africa, and several of these bat species were previously not known to host such viruses.",
-     "zh": "朱曼在生物安全櫃內作業，篩檢冷凍器官的微小碎片以尋找病毒遺傳物質的片段。經過數週的實驗室工作後，該團隊發現了 19 種屬於備受關注家族的病毒。這些結果包括 16 種冠狀病毒——其中一種與引發 COVID-19 的病毒密切相關——以及三種副黏液病毒。有趣的是，所有陽性樣本都來自撒哈拉以南非洲的蝙蝠，而且其中有幾種蝙蝠物種先前並未被已知會宿主這類病毒。"
-    },
-    {
-     "en": "Juman cautions that scientists do not yet know whether these specific viruses can actually infect humans. However, the study highlights which species deserve closer monitoring. Disease ecologist Raina Plowright agrees that museum collections provide a valuable tool, but remarks, \"We can't take out the fieldwork.\" Both experts emphasize that observing bats in their natural environment remains essential for understanding how and why a spillover happens.",
-     "zh": "朱曼提醒，科學家目前尚不清楚這些特定的病毒是否真的能感染人類。然而，這項研究強調了哪些物種值得更密切的監測。疾病生態學家蕾娜．普羅萊特（Raina Plowright）認同博物館館藏提供了一項寶貴的工具，但她指出：「我們不能屏除實地工作。」兩位專家都強調，在蝙蝠的自然環境中觀察牠們，對於了解溢出事件如何以及為何發生仍然至關重要。"
-    }
-   ],
-   "words": 260,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "outbreak",
-     "pos": "n.",
-     "zh": "（疾病等）爆發"
-    },
-    {
-     "word": "survey",
-     "pos": "v.",
-     "zh": "調查、審視"
-    },
-    {
-     "word": "preserve",
-     "pos": "v.",
-     "zh": "保存、維護"
-    },
-    {
-     "word": "harbor",
-     "pos": "v.",
-     "zh": "攜帶、藏有（病菌）"
-    },
-    {
-     "word": "pathogen",
-     "pos": "n.",
-     "zh": "病原體"
-    },
-    {
-     "word": "caution",
-     "pos": "v.",
-     "zh": "提醒、告誡"
-    },
-    {
-     "word": "essential",
-     "pos": "adj.",
-     "zh": "極其重要的、不可或缺的"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "jump to",
-     "zh": "轉移至；跳躍至"
-    },
-    {
-     "phrase": "turn to",
-     "zh": "求助於；轉向"
-    },
-    {
-     "phrase": "partner with",
-     "zh": "與……合作"
-    },
-    {
-     "phrase": "belong to",
-     "zh": "屬於……的一員"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "非限定關係子句 (Non-defining Relative Clause)",
-     "explain": "先行詞為專有名詞時，使用逗號加關係代名詞 which 引導子句，作補充說明。",
-     "example": "She partnered with the Field Museum in Chicago, which preserves thousands of bat tissue samples in cryogenic tanks filled with liquid nitrogen.",
-     "focus": "which preserves thousands of bat tissue samples in cryogenic tanks filled with liquid nitrogen"
-    },
-    {
-     "point": "不定詞表示目的 (Infinitive of Purpose)",
-     "explain": "句首使用不定詞片語 To explore...，用來說明主要子句動作的目的。",
-     "example": "To explore an alternative method, disease ecologist Maya Juman turned to natural history museums.",
-     "focus": "To explore an alternative method"
-    },
-    {
-     "point": "分詞片語作後位修飾 (Participial Phrase Modifying a Noun)",
-     "explain": "現在分詞片語 belonging to... 置於名詞 19 viruses 之後，表達主動的修飾關係。",
-     "example": "After weeks of laboratory work, the team discovered 19 viruses belonging to families of serious concern.",
-     "focus": "belonging to families of serious concern"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
-   "source": "NPR",
-   "topic": "Tech",
-   "title": "AI agents can save you money — but this is what you have to give up",
-   "title_zh": "AI 代理人能為你省錢——但這是你必須付出的代價",
-   "paragraphs": [
-    {
-     "en": "In September, Meta launched its artificial intelligence (AI) agent called Muse. Bob Lindsey, a retired father living in Houston, decided to test the tool by having it sort through his inbox. To his surprise, Muse found an advertisement showing that shirts he had bought for seventy dollars were now on sale. Although customer service initially rejected his price-match request, Muse wrote a polite message asking for a courtesy exception. The store accepted it, giving Lindsey a refund of over fifty-four dollars.",
-     "zh": "今年九月，Meta 推出了名為 Muse 的人工智慧（AI）代理人。住在休士頓的退休父親鮑伯・林賽決定測試這個工具，讓它整理自己的收件匣。令他驚訝的是，Muse 發現了一則廣告，顯示他之前以七十美元購買的襯衫現在正在特價。雖然客服最初拒絕了他的退差價請求，但 Muse 寫了一封有禮貌的訊息，請求給予一次性的寬容例外。店家接受了這項請求，退給林賽五十四塊多美元。"
-    },
-    {
-     "en": "Beyond finding discounts, AI agents can also help users manage daily expenses and shopping. Lindsey later used Muse to make phone calls to cancel one subscription and lower the price of another, saving about five hundred dollars annually. Millions of users in the United States and Canada have created Muse agents. During Black Friday, retail web traffic generated by AI agents jumped forty-seven percent, compared to a twenty-eight percent increase in human shoppers.",
-     "zh": "除了尋找折扣外，AI 代理人還能協助使用者管理日常開銷與購物。林賽後來利用 Muse 打電話取消了一項訂閱，並降低了另一項訂閱的費用，每年節省約五百美元。美國與加拿大已有數百萬名使用者建立了 Muse 代理人。在黑色星期五期間，由 AI 代理人產生的零售網站流量激增了百分之四十七，相較之下，真人消費者的流量僅成長了百分之二十八。"
-    },
-    {
-     "en": "However, consumer confidence remains an issue. According to Caroline Adair from the National Retail Federation, people still hesitate at checkout because \"the consumer trust aspect is a huge hurdle.\" Most shoppers prefer completing the final payment themselves. Furthermore, tech firms promote these tools as personal assistants that can organize schedules or plan workouts, but these services require access to private records, such as calendars and bank accounts.",
-     "zh": "然而，消費者的信心仍是一大難題。根據全美零售聯合會的卡洛琳・阿戴爾所言，人們在結帳時依然會猶豫，因為「消費者信任層面是一大阻礙」。大多數購物者依然偏好自己完成最後的付款。此外，科技公司將這些工具宣傳為能安排行事曆或規劃健身計畫的私人助理，但這些服務需要取得日曆和銀行帳戶等私人紀錄的存取權。"
-    },
-    {
-     "en": "This requirement raises serious privacy concerns. Large tech firms have faced lawsuits regarding the mishandling of personal data, and banks like Wells Fargo have warned that customers are responsible for actions taken by their AI agents. Meta claims that Muse is secure and asks for confirmation before making purchases, yet one user reported that an agent shared his home address without permission. While AI agents can save money, users must decide whether the financial benefits are worth the privacy risks.",
-     "zh": "這項要求引發了嚴重的隱私擔憂。大型科技公司已因不當處理個人資料而面臨多起訴訟，而富國銀行等銀行也警告，客戶必須為其 AI 代理人所採取的任何行動承擔責任。Meta 聲稱 Muse 非常安全，並會在進行購物前徵求確認，但有一位使用者回報，某個代理人未經允許就分享了他的住家地址。雖然 AI 代理人能夠省錢，但使用者必須自行判斷這些經濟效益是否值得冒隱私上的風險。"
-    }
-   ],
-   "words": 301,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "initially",
-     "pos": "adv.",
-     "zh": "最初，起初"
-    },
-    {
-     "word": "exception",
-     "pos": "n.",
-     "zh": "例外"
-    },
-    {
-     "word": "annually",
-     "pos": "adv.",
-     "zh": "每年地"
-    },
-    {
-     "word": "hesitate",
-     "pos": "v.",
-     "zh": "猶豫"
-    },
-    {
-     "word": "hurdle",
-     "pos": "n.",
-     "zh": "障礙，難題"
-    },
-    {
-     "word": "requirement",
-     "pos": "n.",
-     "zh": "規定，要求"
-    },
-    {
-     "word": "confirmation",
-     "pos": "n.",
-     "zh": "確認"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "sort through",
-     "zh": "整理，仔細檢查"
-    },
-    {
-     "phrase": "on sale",
-     "zh": "特價拍賣中"
-    },
-    {
-     "phrase": "raise concerns",
-     "zh": "引發擔憂"
-    },
-    {
-     "phrase": "be worth",
-     "zh": "值得"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "使役動詞用法 (Causative Verb)",
-     "explain": "介系詞 by 後接動名詞 having 作為使役動詞，後方的受詞 it 接原形動詞 sort，表示「使／讓它去整理」。",
-     "example": "Bob Lindsey, a retired father living in Houston, decided to test the tool by having it sort through his inbox.",
-     "focus": "having it sort"
-    },
-    {
-     "point": "讓步副詞子句 (Adverbial Clause of Concession)",
-     "explain": "由從屬連接詞 Although 引導副詞子句，語意為「雖然……」，用來呈現與主要子句相反或對比的情境。",
-     "example": "Although customer service initially rejected his price-match request, Muse wrote a polite message asking for a courtesy exception.",
-     "focus": "Although customer service initially rejected his price-match request"
-    },
-    {
-     "point": "whether 引導的名詞子句 (Noun Clause with Whether)",
-     "explain": "whether 引導名詞子句放在動詞 decide 後面充當受詞，表示「是否……」。",
-     "example": "While AI agents can save money, users must decide whether the financial benefits are worth the privacy risks.",
-     "focus": "whether the financial benefits are worth the privacy risks"
     }
    ],
    "model": "gemini-flash-latest"
@@ -2933,93 +1412,6 @@
     }
    ],
    "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "source": "NPR",
-   "topic": "Education",
-   "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-   "title_zh": "川普政府提出新學校午餐規則與超加工食品定義",
-   "paragraphs": [
-    {
-     "en": "Top officials in the administration of President Donald Trump are proposing major updates to school meals and have introduced the government's first official description of ultraprocessed food. According to the updates announced on Wednesday, December 2, 2026, in Washington, schools across the United States will need to decrease sugar and increase protein on their menus to meet new federal rules. At the same time, Health and Human Services Secretary Robert F. Kennedy Jr. revealed a plan to define ultraprocessed food, which researchers connect to heart disease, diabetes, and other health issues.",
-     "zh": "美國總統唐納·川普政府的高階官員正在提議對學校餐點進行重大更新，並推出了政府對超加工食品的第一個官方描述。根據2026年12月2日星期三在華盛頓宣布的更新內容，全美國的學校將需要減少菜單上的糖分並增加蛋白質，以符合新的聯邦規則。同時，衛生與公眾服務部部長羅伯特·F·甘迺迪（Robert F. Kennedy Jr.）公布了一項定義超加工食品的計畫，研究人員將這類食品與心臟病、糖尿病及其他健康問題連結在一起。"
-    },
-    {
-     "en": "During a briefing at the Department of Agriculture, Kennedy explained that the scientific evidence drives the need to improve school meals immediately. The new guidelines for school lunches and breakfasts will mandate additional protein, more whole grains, and the complete removal of deep-fried items. Furthermore, artificial sweeteners will be banned, and sugar limits will be established. Agriculture Secretary Brooke Rollins noted that putting real food on trays is the most impactful action they can take.",
-     "zh": "甘迺迪在農業部舉行的簡報會上解釋，科學證據驅使人們必須立即改善學校膳食。學校午餐與早餐的新指導方針將強制要求增加蛋白質、更多全穀物，並完全移除油炸品。此外，人工甜味劑將被禁止，且將設立糖分限制。農業部長布魯克·羅利斯（Brooke Rollins）指出，將真正的食物放在餐盤上是他們能採取最具影響力的行動。"
-    },
-    {
-     "en": "However, school nutrition leaders warn that adjusting to these new standards will bring financial challenges. Rising labor and food expenses, along with recent reductions to the Supplemental Nutrition Assistance Program known as SNAP, are already putting programs under strain. Diane Pratt-Heavner of the School Nutrition Association stated that requiring extra protein could become expensive because items like meat and dairy demand proper refrigeration and preparation.",
-     "zh": "然而，學校營養主管們警告說，適應這些新標準將帶來財務挑戰。不斷上漲的人力與食品開支，加上最近對稱為SNAP的補充營養協助計畫的削減，已經讓各計畫承受壓力。學校營養協會的黛安·普拉特-海夫納（Diane Pratt-Heavner）表示，要求額外的蛋白質可能會變得昂貴，因為肉類和乳製品等品項需要適當的冷藏與準備。"
-    },
-    {
-     "en": "In addition, the Department of Health and Human Services, often called HHS, will accept public feedback on the ultraprocessed food definition for thirty days. Kennedy mentioned that this new government-backed description will provide scientists with a shared method to categorize foods and compare study results. Although it will not immediately change American diets, public health experts continue to debate the primary causes of negative health impacts linked to these products.",
-     "zh": "此外，通常稱為HHS的衛生與公眾服務部將就超加工食品的定義接受為期三十天的公眾意見回饋。甘迺迪提到，這個獲得政府支持的新描述將為科學家提供一種共同的方法來對食品進行分類並比較研究結果。儘管它不會立即改變美國人的飲食，但公共衛生專家仍持續辯論與這些產品相關的負面健康影響的主要原因。"
-    },
-    {
-     "en": "Supporters of Kennedy's movement have shown frustration regarding delays in releasing this definition, with some blaming industry lobbyists and corporate influence for the wait. Meanwhile, food industry representatives warn that strict definitions and regulations could increase grocery prices and create confusion among consumers. The new federal framework might also be utilized in future lawsuits filed against food manufacturers by cities seeking accountability for rising health crises.",
-     "zh": "甘迺迪運動的支持者對發布此一定義的延誤表示不滿，有些人將等待歸咎於產業遊說者與企業影響力。同時，食品產業代表警告說，嚴格的定義與法規可能會提高雜貨價格並在消費者中造成混亂。新的聯邦框架也可能被尋求為不斷上升的健康危機負責的城市，在針對食品製造商提起的未來訴訟中加以利用。"
-    }
-   ],
-   "words": 367,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "guideline",
-     "pos": "n.",
-     "zh": "指導方針、準則"
-    },
-    {
-     "word": "mandate",
-     "pos": "v.",
-     "zh": "強制執行、授權"
-    },
-    {
-     "word": "refrigeration",
-     "pos": "n.",
-     "zh": "冷凍、冷藏"
-    },
-    {
-     "word": "categorize",
-     "pos": "v.",
-     "zh": "將…分類、歸類"
-    },
-    {
-     "word": "accountability",
-     "pos": "n.",
-     "zh": "責難、責任歸屬"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "put under strain",
-     "zh": "使承受壓力、使緊繃"
-    },
-    {
-     "phrase": "at the same time",
-     "zh": "同時"
-    },
-    {
-     "phrase": "be utilized in",
-     "zh": "被利用於…"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "關係代名詞 (Relative Pronoun)",
-     "explain": "使用關代 which 引導子句，用來補充說明前面的先行詞 heart disease, diabetes, and other health issues。",
-     "example": "At the same time, Health and Human Services Secretary Robert F. Kennedy Jr. revealed a plan to define ultraprocessed food, which researchers connect to heart disease, diabetes, and other health issues.",
-     "focus": "which researchers connect to heart disease, diabetes, and other health issues"
-    },
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "使用「be + 過去分詞」結構，表達主詞受到動作影響的被動語意。",
-     "example": "Furthermore, artificial sweeteners will be banned, and sugar limits will be established.",
-     "focus": "will be banned"
-    }
-   ],
-   "model": "gemini-flash-lite-latest"
   }
  ],
  "lessonsDate": "2026-12-06"
