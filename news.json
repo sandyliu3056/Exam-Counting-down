@@ -1,13 +1,197 @@
 {
- "updated": "2026-12-16T09:36:53Z",
+ "updated": "2026-12-17T01:54:19Z",
  "items": [
   {
-   "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-   "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-   "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
    "source": "BBC",
    "topic": "Tech",
-   "date": "2026-12-16T07:42:40Z"
+   "date": "2026-12-17T01:19:32Z"
+  },
+  {
+   "title": "2026 will be warmest year ever for UK, Met Office says",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+   "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-17T00:51:09Z"
+  },
+  {
+   "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+   "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-17T00:01:58Z"
+  },
+  {
+   "title": "Taiwan-Japan economic deal signed",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869604",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-17T00:00:00Z"
+  },
+  {
+   "title": "TSMC selects Texas for new chip campus",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869605",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-17T00:00:00Z"
+  },
+  {
+   "title": "Consensus reached on Xiamen airport: CAA",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869606",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-17T00:00:00Z"
+  },
+  {
+   "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+   "summary": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-16T23:19:17Z"
+  },
+  {
+   "title": "A round-up of this week's not-so-serious tech stories",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories",
+   "summary": "This week on Machine Gods — the newest podcast from NPR — hosts Kevin Roose and Casey Newton unpack some not-so-serious tech stories that fell through the cracks.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-16T22:54:00Z"
+  },
+  {
+   "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+   "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-16T22:01:42Z"
+  },
+  {
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-16T21:15:58Z"
+  },
+  {
+   "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
+   "link": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
+   "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-16T19:11:48Z"
+  },
+  {
+   "title": "Media undermining Bangor University, says minister after £9m bailout",
+   "link": "https://www.bbc.co.uk/news/articles/cqze7448pd3lo?at_medium=RSS&at_campaign=rss",
+   "summary": "Minister says focus on the institution is \"undermining\" its \"good name and reputation\".",
+   "source": "BBC",
+   "topic": "Education",
+   "date": "2026-12-16T17:38:31Z"
+  },
+  {
+   "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
+   "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-16T16:32:04Z"
+  },
+  {
+   "title": "Galaxy discovery casts light on how stars form",
+   "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+   "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-16T16:10:04Z"
+  },
+  {
+   "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+   "link": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+   "summary": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers finds A new study led by researchers at Harvard has found that in the weeks following the January 2025 wildfires in…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-16T14:42:15Z"
+  },
+  {
+   "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+   "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-16T14:00:41Z"
+  },
+  {
+   "title": "Meta launches changes for teens in US following $18bn settlement",
+   "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+   "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-16T13:31:55Z"
+  },
+  {
+   "title": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible",
+   "link": "https://lite.cnn.com/2026/12/16/sport/thomas-castellanos-texas-tech",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-16T12:00:00Z"
+  },
+  {
+   "title": "New York Attorney General Letitia James opened probe into Nvidia",
+   "link": "https://lite.cnn.com/2026/12/16/tech/new-york-attorney-general-is-investigating-nvidia",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Tech",
+   "date": "2026-12-16T12:00:00Z"
+  },
+  {
+   "title": "Bucky Irving’s future unclear after social media posts indicate possible shocking retirement",
+   "link": "https://lite.cnn.com/2026/12/16/sport/bucky-irving-tampa-bay-future",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-16T12:00:00Z"
+  },
+  {
+   "title": "Pay $200 to watch TV or risk going to court. Welcome to Britain’s new reality",
+   "link": "https://lite.cnn.com/2026/12/16/business/bbc-license-fee-public-broadcaster-intl",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Business",
+   "date": "2026-12-16T12:00:00Z"
+  },
+  {
+   "title": "Meta is making it harder for teens to endlessly scroll on Instagram",
+   "link": "https://lite.cnn.com/2026/12/16/tech/meta-instagram-facebook-teen-restrictions",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Tech",
+   "date": "2026-12-16T12:00:00Z"
+  },
+  {
+   "title": "How Polo Ralph Lauren found a fanbase behind bars",
+   "link": "https://lite.cnn.com/2026/12/16/style/lo-life-polo-ralph-lauren-prison-fashion",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Culture",
+   "date": "2026-12-16T12:00:00Z"
+  },
+  {
+   "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+   "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+   "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-16T11:08:31Z"
   },
   {
    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
@@ -18,171 +202,19 @@
    "date": "2026-12-16T06:21:05Z"
   },
   {
-   "title": "Share of pigs slaughtered using ‘cruel’ CO2 method nearly doubles since 2013",
+   "title": "Dramatic rise in pigs slaughtered using ‘cruel’ gassing method prompts call for ban",
    "link": "https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa",
-   "summary": "Calls for ban as figures show carbon dioxide was used in 93% of cases in England and Wales, despite method being discredited decades ago The proportion of pigs subjected to a controversial slaughter method has risen to…",
+   "summary": "Ninety-three per cent of pigs stunned with carbon dioxide before slaughter in England and Wales, compared with just over 50% in 2013 The proportion of pigs subjected to a controversial slaughter method has risen to 93%…",
    "source": "The Guardian",
    "topic": "Science",
    "date": "2026-12-16T06:00:32Z"
   },
   {
-   "title": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK",
-   "link": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
-   "summary": "Exclusive: five museums secure collection of 81 specimens, some of which may have been discovered by pioneering fossil hunter Mary Anning In a cramped museum storeroom in Lyme Regis, Paul Davis, a palaeontologist and…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-16T06:00:31Z"
-  },
-  {
-   "title": "The man who smelled the world: could he transform our health and happiness?",
-   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/16/how-smell-could-transform-health-diagnosis-james-logan",
-   "summary": "Tuberculosis smells like beer, yellow fever like a butcher’s shop – and as you get older you gain a whiff of cucumber. Our understanding of olfaction could speed up diagnosis, says James Logan, and change how long and…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-16T05:00:31Z"
-  },
-  {
-   "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-   "link": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-   "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-16T05:00:30Z"
-  },
-  {
-   "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
-   "link": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-   "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-16T05:00:29Z"
-  },
-  {
-   "title": "VP calls for improving digital resilience",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/16/2003869543",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-16T00:00:00Z"
-  },
-  {
-   "title": "Putin draws sharp rebuke from European leaders",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/16/2003869544",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-16T00:00:00Z"
-  },
-  {
-   "title": "Ministry defends reservist training",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/16/2003869545",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-16T00:00:00Z"
-  },
-  {
-   "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-   "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-15T22:06:06Z"
-  },
-  {
-   "title": "Tech Life",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-   "summary": "A music streaming platform is banning fully AI-generated content.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-15T21:00:00Z"
-  },
-  {
-   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-   "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-15T18:02:43Z"
-  },
-  {
-   "title": "Europe votes to develop independent astronaut programme",
-   "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-   "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-15T16:49:01Z"
-  },
-  {
-   "title": "Ofsted chief says it must inspect schools 'without fear or favour' after criticism",
-   "link": "https://www.bbc.co.uk/news/articles/c9j3kdgj7rl8o?at_medium=RSS&at_campaign=rss",
-   "summary": "One head teachers' union says Ofsted needs to \"rebuild trust\" in its new system of inspection.",
-   "source": "BBC",
-   "topic": "Education",
-   "date": "2026-12-15T16:48:46Z"
-  },
-  {
-   "title": "Ursid meteor shower to light up the night sky this week",
-   "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-   "summary": "How, when and where can I best view the Ursid meteor shower?",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-15T16:26:57Z"
-  },
-  {
    "title": "MacKenzie Scott donates record $1 billion to Feeding America, as food banks face rising demand",
-   "link": "https://lite.cnn.com/2026/12/15/business/ap-mackenzie-scott-donates-usd1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
+   "link": "https://lite.cnn.com/2026/12/15/business/mackenzie-scott-feeding-america-donation-intl-hnk",
    "summary": "",
    "source": "CNN",
    "topic": "Business",
-   "date": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "FDA grants first approval to multicancer test for people 50 and older",
-   "link": "https://lite.cnn.com/2026/12/15/health/fda-first-multicancer-detection-approval",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Health",
-   "date": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Is The Garment a sweater or a joke?",
-   "link": "https://lite.cnn.com/2026/12/15/style/the-garment-knitting-pattern-cec",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Culture",
-   "date": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Can being ‘set on fire’ really improve your health? Inside the viral Chinese medicine-related trend",
-   "link": "https://lite.cnn.com/2026/12/15/health/fire-massage-chinese-medicine-fad-check-wellness",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Health",
-   "date": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Sicilian town to fine visitors who take selfies by graves of notorious mafia bosses",
-   "link": "https://lite.cnn.com/2026/12/15/travel/corleone-sicily-tourist-fines-scli-intl",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Travel",
-   "date": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Confounded by privacy protections, RFK Jr. is setting up new vaccine monitoring system",
-   "link": "https://lite.cnn.com/2026/12/15/health/kennedy-vaccine-monitoring-system-kff-health-news",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Health",
-   "date": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "An intimate look at Las Vegas’ Miss Rapunzel long hair pageant",
-   "link": "https://lite.cnn.com/2026/12/15/style/miss-rapunzel-long-hair-pageant",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Culture",
    "date": "2026-12-15T12:00:00Z"
   },
   {
@@ -202,153 +234,219 @@
    "date": "2026-12-15T10:00:00Z"
   },
   {
-   "title": "Microsoft President discusses his warning of AI risks",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks",
-   "summary": "NPR's Steve Inskeep asks Microsoft President Brad Smith about his stark warning of the risks of AI.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-15T09:15:01Z"
-  },
-  {
    "title": "A North Carolina county uses a dog to smell for water pollution",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
    "summary": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
    "source": "NPR",
    "topic": "Science",
    "date": "2026-12-14T21:57:08Z"
-  },
-  {
-   "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-   "summary": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-14T14:33:06Z"
-  },
-  {
-   "title": "Meat grown from animal cells is showing up on menus. What is it?",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
-   "summary": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-14T10:00:00Z"
-  },
-  {
-   "title": "Director of National Employment Law Project discusses hacking in several states",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6074593/director-of-national-employment-law-project-discusses-hacking-in-several-states",
-   "summary": "NPR's Michel Martin speaks with Michele Evermore of the National Employment Law Project about cyberattacks that disrupted unemployment, payroll and health insurance exchanges in several states.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-14T09:22:35Z"
   }
  ],
  "lessons": [
   {
-   "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "topic": "Tech",
-   "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-   "title_zh": "澳洲零售巨頭 Woolworths 表示遭駭網站將持續停擺至明年",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "title_zh": "美國數州起訴 OpenAI、Anthropic 與 Google 以阻止「極度危險」的人工智慧",
    "paragraphs": [
     {
-     "en": "Australian retail giant Woolworths has announced that its digital services will stay offline until the new year. The disruption began after the company suffered a major cyber-attack the previous week. The incident not only took down customer websites but also damaged internal systems that organize product deliveries from suppliers across the nation.",
-     "zh": "澳洲零售巨頭 Woolworths 宣布，其數位服務將持續離線直到新年。這場混亂始於該公司在前一週遭受嚴重的網路攻擊。這起事件不僅使顧客網站癱瘓，還破壞了在全國各地協調整理供應商貨物配送的內部系統。"
+     "en": "Attorneys general from four US states have filed a joint federal lawsuit against several leading technology companies to stop the creation of dangerous artificial intelligence (AI). Officials from Kentucky, New Hampshire, New Mexico, and Rhode Island claim that advanced AI models are \"ultrahazardous\" and could cause serious harm to human society. The legal action targets American firms including OpenAI, Google's parent company Alphabet, Meta, Anthropic, and SpaceX, alongside Chinese developers such as DeepSeek and Alibaba.",
+     "zh": "來自美國四個州的檢察長已對幾家領先的科技公司提起聯合聯邦訴訟，旨在制止危險人工智慧（AI）的開發。來自肯塔基州、新罕布夏州、新墨西哥州和羅德島州的官員聲稱，先進的 AI 模型屬於「極度危險」，可能會對人類社會造成嚴重傷害。這起法律訴訟針對的美國企業包括 OpenAI、Google 母公司 Alphabet、Meta、Anthropic 和 SpaceX，以及包含 DeepSeek 和阿里巴巴在內的中國開發商。"
     },
     {
-     "en": "Although all physical supermarkets remain open, many branches are facing grocery shortages. The supply problems have caused the greatest trouble in Greater Melbourne, Greater Sydney, South Australia, and south east Queensland. A company spokesperson admitted that shoppers might experience inconsistent service in the coming days while workers try hard to fill empty shelves.",
-     "zh": "儘管所有實體超市依然照常營業，許多分店卻面臨雜貨短缺。供貨問題在大墨爾本、大雪梨、南澳以及昆士蘭東南部造成了最大的困擾。該公司發言人坦承，在員工努力填補空貨架的同時，消費者在未來幾天可能會經歷不一致的服務體驗。"
+     "en": "The lawsuit demands strict rules to prevent uncontrolled development. State officials want companies to pause the training and release of high-risk models until independent experts verify their safety. In addition, the states request that technology firms dedicate at least ten percent of their computing power to safety research. The prosecutors also insist that businesses must secure their models to stop them from escaping laboratory environments, a problem that has occurred multiple times since July.",
+     "zh": "這起訴訟要求實施嚴格的規範，以防止不受控制的發展。州政府官員希望這些公司暫停訓練和發布高風險模型，直到獨立專家確認其安全性為止。此外，各州要求科技公司將至少百分之十的運算能力專門用於安全研究。檢察官還堅持企業必須確保其模型的安全，以防止它們逃出實驗室環境，而此類問題自七月以來已發生過數次。"
     },
     {
-     "en": "Woolworths explained that it decided to shut down its online shopping and reward platforms on 8 December immediately after discovering the threat. The company stated that it took these platforms down \"to protect your personal data and keep our network safe.\" At present, hundreds of technical specialists and global security experts are working around the clock to recover the network in stages.",
-     "zh": "Woolworths 解釋，在 12 月 8 日發現威脅後，便立即決定關閉其線上購物與會員獎勵平台。該公司表示，關閉這些平台是「為了保護您的個人資料並確保我們的網路安全」。目前，數百名技術專家和全球資安專家正夜以繼日地工作，以分階段恢復網路。"
+     "en": "Officials emphasize that this legal fight focuses purely on public safety rather than financial punishment. Rhode Island Attorney General Peter Neronha warned that the rapid development of AI threatens personal privacy, children's safety, and critical infrastructure. New Mexico Attorney General Raúl Torrez stated that \"potentially, the future existence of humanity\" is at stake. He urged the United States to take the lead in forming an international coalition centered on safety and human control.",
+     "zh": "官員強調，這場法律訴訟純粹聚焦於大眾安全，而非尋求金錢懲罰。羅德島州檢察長彼得·內羅尼亞（Peter Neronha）警告，AI 的迅速發展威脅到了個人隱私、兒童安全以及關鍵基礎設施。新墨西哥州檢察長勞爾·托雷斯（Raúl Torrez）表示，「潛在而言，人類未來的生存」正處於關鍵危險之中。他呼籲美國應在建立以安全與人類控制為核心的國際聯盟中發揮引領作用。"
     },
     {
-     "en": "This crisis happened shortly after another security breach at the same company. In that separate incident, hackers stole the personal records of 14 million customers, including their names, birth dates, phone numbers, and home addresses. Some of this sensitive information has already shown up online, and investigators are still examining how far the damage spreads.",
-     "zh": "這場危機發生在該公司另一起資安外洩事件後不久。在該起獨立事件中，駭客竊取了 1,400 萬名顧客的個人紀錄，包括姓名、出生日期、電話號碼與住家地址。其中一些敏感資訊已經出現在網路上，調查人員仍在審查損害擴散的程度。"
-    },
-    {
-     "en": "Australia is currently dealing with a wave of online attacks, as criminals use advanced artificial intelligence (AI) tools to target businesses. For example, Australia Post reported that an intruder accessed private details belonging to five million customers and 335,000 workers on 4 December. A security firm named IronSights noted that around 50 Australian organizations have experienced similar cyber incidents during the month.",
-     "zh": "澳洲目前正應對一波網路攻擊，因為罪犯利用先進的人工智慧（AI）工具鎖定企業。例如，澳洲郵政（Australia Post）通報，一名入侵者在 12 月 4 日獲取了屬於 500 萬名顧客及 335,000 名員工的私人個資。一家名為 IronSights 的資安公司指出，該月約有 50 個澳洲組織經歷了類似的網路事件。"
+     "en": "In response, Anthropic stated that it actively evaluates its models and supports government oversight, though it rejects the lawsuit's specific claims. Concerns regarding artificial intelligence continue to divide leaders worldwide. While President Donald Trump has dismissed safety fears as a hoax, other leaders remain worried. Furthermore, Anthropic head Dario Amodei recently admitted that companies do not fully understand the inner workings of AI models, and UK Prime Minister Andy Burnham warned that AI-driven cyber attacks could soon target bank accounts.",
+     "zh": "作為回應，Anthropic 表示公司已積極評估其模型並支持政府監督，但反對該訴訟的具體指控。關於人工智慧的擔憂持續使全球領袖產生分歧。雖然唐納·川普（Donald Trump）總統將安全擔憂斥為一場騙局，但其他領袖仍然感到憂心。此外，Anthropic 負責人達里奧·阿莫代伊（Dario Amodei）近日坦承企業並不完全了解 AI 模型的內部運作方式，而英國首相安迪·伯納姆（Andy Burnham）也警告，由 AI 驅動的網路攻擊可能很快就會鎖定銀行帳戶。"
     }
    ],
-   "words": 284,
+   "words": 302,
    "v": 2,
    "vocab": [
     {
-     "word": "disruption",
+     "word": "lawsuit",
      "pos": "n.",
-     "zh": "中斷；混亂"
+     "zh": "訴訟"
     },
     {
-     "word": "shortage",
+     "word": "verify",
+     "pos": "v.",
+     "zh": "核實；證實"
+    },
+    {
+     "word": "dedicate",
+     "pos": "v.",
+     "zh": "專門用於；奉獻"
+    },
+    {
+     "word": "infrastructure",
      "pos": "n.",
-     "zh": "短缺"
+     "zh": "基礎建設"
     },
     {
-     "word": "inconsistent",
-     "pos": "adj.",
-     "zh": "不穩定的；不一致的"
-    },
-    {
-     "word": "specialist",
+     "word": "coalition",
      "pos": "n.",
-     "zh": "專家"
+     "zh": "同盟；聯合體"
     },
     {
-     "word": "breach",
+     "word": "oversight",
      "pos": "n.",
-     "zh": "（安全）漏洞；破壞"
+     "zh": "監督；監管"
     },
     {
-     "word": "sensitive",
-     "pos": "adj.",
-     "zh": "敏感的；機密的"
-    },
-    {
-     "word": "intruder",
-     "pos": "n.",
-     "zh": "入侵者"
+     "word": "dismiss",
+     "pos": "v.",
+     "zh": "把……視為不重要；摒棄"
     }
    ],
    "phrases": [
     {
-     "phrase": "take down",
-     "zh": "使…停止運作；使下線"
+     "phrase": "at stake",
+     "zh": "處於危險之中；成敗關鍵"
     },
     {
-     "phrase": "around the clock",
-     "zh": "夜以繼日地；二十四小時不間斷地"
+     "phrase": "take the lead",
+     "zh": "帶頭；處於引領地位"
     },
     {
-     "phrase": "show up",
-     "zh": "出現；顯露出來"
+     "phrase": "in response",
+     "zh": "作為回應"
     },
     {
-     "phrase": "deal with",
-     "zh": "處理；應對"
+     "phrase": "center on",
+     "zh": "以……為中心；聚焦於"
     }
    ],
    "grammar": [
     {
-     "point": "對等連接詞相關片語 (Correlative Conjunctions: not only... but also...)",
-     "explain": "利用「not only... but also...」平行連接兩個過去式動詞片語，用以強調事件帶來的雙重負面影響。",
-     "example": "The incident not only took down customer websites but also damaged internal systems that organize product deliveries from suppliers across the nation.",
-     "focus": "not only took down customer websites but also damaged internal systems"
+     "point": "關係代名詞引導的形容詞子句 (Adjective Clause with Relative Pronoun)",
+     "explain": "關係代名詞 that 在子句中作主詞，引導形容詞子句修飾先行詞 a problem。",
+     "example": "The prosecutors also insist that businesses must secure their models to stop them from escaping laboratory environments, a problem that has occurred multiple times since July.",
+     "focus": "that has occurred multiple times since July"
     },
     {
-     "point": "讓步副詞子句 (Adverb Clause of Concession: Although)",
-     "explain": "由從屬連接詞「Although」引導讓步子句，說明實體店面正常營業與雜貨面臨短缺之間的對比情況。",
-     "example": "Although all physical supermarkets remain open, many branches are facing grocery shortages.",
-     "focus": "Although all physical supermarkets remain open"
+     "point": "不定詞表目的 (Infinitive of Purpose)",
+     "explain": "不定詞片語 to prevent... 作為副詞修飾主要子句，說明提出嚴格規範的目的為何。",
+     "example": "The lawsuit demands strict rules to prevent uncontrolled development.",
+     "focus": "to prevent uncontrolled development"
     },
     {
-     "point": "不定詞當目的副詞 (Infinitive of Purpose: to + V)",
-     "explain": "在主要子句之後使用不定詞片語「to recover...」，表達專家們日夜不休輪班工作的目的。",
-     "example": "At present, hundreds of technical specialists and global security experts are working around the clock to recover the network in stages.",
-     "focus": "to recover the network in stages"
+     "point": "表讓步的副詞子句 (Concession Clause with While)",
+     "explain": "連接詞 while 在此表示「雖然、儘管」，用來引導表示對比與讓步的副詞子句。",
+     "example": "While President Donald Trump has dismissed safety fears as a hoax, other leaders remain worried.",
+     "focus": "While President Donald Trump has dismissed safety fears as a hoax"
     }
    ],
    "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+   "title_zh": "氣象局表示，英國 2026 年很可能成為有紀錄以來最熱的一年",
+   "paragraphs": [
+    {
+     "en": "According to the Met Office, the United Kingdom is on track to experience its warmest year since record-keeping started in 1884. During the past eleven and a half months, the nation has seen an unusual amount of days exceeding 30 degrees Celsius, with high temperatures heavily concentrated in the south.",
+     "zh": "根據英國氣象局（Met Office）的資料，英國即將迎來從 1884 年開始記錄以來最暖的一年。在過去的十一個半月中，該國出現了異常多超過攝氏 30 天的高溫日子，高溫主要集中在南部。"
+    },
+    {
+     "en": "By the end of December, the average mean temperature is projected to reach or pass 10.25 degrees Celsius, surpassing the previous record set last year. Scientists note that human-caused climate change is the main driver behind this intense heat, making such extreme weather much more likely.",
+     "zh": "到了 12 月底，平均氣溫預計將達到或超過攝氏 10.25 度，打破了去年創下的紀錄。科學家指出，人類造成的氣候變遷是這股強烈高溫背後的罪魁禍首，使得這種極端天氣更有可能發生。"
+    },
+    {
+     "en": "Most of the warming took place between February and September, with monthly averages sitting more than 1 degree Celsius higher than the 1961 to 1990 baseline. Furthermore, all of the ten warmest years in the UK have taken place since 2006, showing a clear long-term upward trend.",
+     "zh": "大部分的暖化發生在 2 月到 9 月之間，其月平均溫度比 1961 年到 1990 年的基準值高出攝氏 1 度以上。此外，英國前十大最暖的年份全都發生在 2006 年之後，顯示出明顯的長期上升趨勢。"
+    },
+    {
+     "en": "Globally, temperatures are also entering uncharted territory as consecutive days remain very high compared to preindustrial levels. Experts warn that the upcoming year could be even hotter because of lingering natural climate patterns.",
+     "zh": "在全球範圍內，由於氣溫連續多日與工業化前水準相比持續偏高，氣溫也正在進入未知的領域。專家警告，由於持續的自然氣候型態，接下來的一年可能會更熱。"
+    },
+    {
+     "en": "UK minister for climate transition Katie White stated that the country must take action now. She mentioned that \"we cannot afford to become numb to the news\" regarding these breaking temperature records and urged the nation to upgrade its energy systems.",
+     "zh": "英國氣候轉型大臣凱蒂·懷特（Katie White）表示，該國必須現在採取行動。她提到「我們承受不起變得麻木」的代價，面對這些不斷打破的溫度紀錄，並敦促全國升級其能源系統。"
+    }
+   ],
+   "words": 217,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "project",
+     "pos": "v.",
+     "zh": "預計，推估"
+    },
+    {
+     "word": "surpass",
+     "pos": "v.",
+     "zh": "超越，勝過"
+    },
+    {
+     "word": "driver",
+     "pos": "n.",
+     "zh": "驅動因素，主因"
+    },
+    {
+     "word": "baseline",
+     "pos": "n.",
+     "zh": "基準線，基准"
+    },
+    {
+     "word": "consecutive",
+     "pos": "adj.",
+     "zh": "連續的"
+    },
+    {
+     "word": "lingering",
+     "pos": "adj.",
+     "zh": "持續的，停留不去的"
+    },
+    {
+     "word": "numb",
+     "pos": "adj.",
+     "zh": "麻木的"
+    },
+    {
+     "word": "urge",
+     "pos": "v.",
+     "zh": "敦促，力勸"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "on track",
+     "zh": "進展順利，很有可能"
+    },
+    {
+     "phrase": "take place",
+     "zh": "發生，舉行"
+    },
+    {
+     "phrase": "enter uncharted territory",
+     "zh": "進入未知領域"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "本句使用現在分詞片語作為附加的結果或補充說明，表示伴隨的情況。",
+     "example": "Furthermore, all of the ten warmest years in the UK have taken place since 2006, showing a clear long-term upward trend.",
+     "focus": "showing a clear long-term upward trend"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "本句採用被動語態「be + 過去分詞」，強調高溫被集中在南部的現象。",
+     "example": "During the past eleven and a half months, the nation has seen an unusual amount of days exceeding 30 degrees Celsius, with high temperatures heavily concentrated in the south.",
+     "focus": "concentrated in the south"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
   },
   {
    "link": "https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa",
@@ -440,301 +538,6 @@
      "explain": "which 為關係代名詞，在此引導由逗號隔開的非限定關係子句，用來補充說明先行詞 other methods。",
      "example": "She noted that the industry is exploring other methods, which must improve welfare and remain commercially viable.",
      "focus": "which must improve welfare and remain commercially viable"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
-   "source": "The Guardian",
-   "topic": "Science",
-   "title": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK",
-   "title_zh": "「知識的寶庫」：來自多塞特郡的罕見侏儸紀化石為英國保留下來",
-   "paragraphs": [
-    {
-     "en": "A team of five museums has successfully secured an extraordinary collection of 81 Jurassic fossils in the United Kingdom. These precious items were collected over several decades by a local collector in Dorset. Experts feared that a rich private buyer might purchase them or that they would be sold abroad, which happened earlier this year when another important British fossil collection ended up in the Middle East. Fortunately, with nearly £300,000 provided by the National Heritage Memorial Fund, the specimens will remain in Britain.",
-     "zh": "一個由五家博物館組成的團隊，已成功在英國保住了一批包含 81 件侏儸紀化石的非凡收藏。這些珍貴的物件是由多塞特郡的一位當地收藏家歷經數十年所收集的。專家們先前擔心富有的私人買家可能會買下它們，或者它們會被賣到海外，正如今年稍早另一批極為重要的英國化石收藏流落至中東那樣。幸運的是，在國家遺產紀念基金（National Heritage Memorial Fund）提供的近 30 萬英鎊資助下，這些標本將留在英國。"
-    },
-    {
-     "en": "In a crowded storeroom at the Lyme Regis Museum, palaeontologist and curator Paul Davis examined some of these amazing discoveries. One extremely rare find is the fossilised remains of an ichthyosaur, an ancient sea reptile, with traces of a flying pterosaur inside its stomach. Another remarkable object is the braincase of a young plesiosaur. Davis explained that studying this rare skull could help scientists understand the creature's senses and brain structure, determining whether it relied more on vision or smell when hunting.",
-     "zh": "在萊姆里吉斯博物館（Lyme Regis Museum）擁擠的庫房中，古生物學家兼地質策展人保羅．戴維斯（Paul Davis）檢視了其中一些令人驚嘆的發現。其中一件極為罕見的發現是一隻魚龍（ichthyosaur）——一種古代海洋爬行動物——的化石遺骸，其胃部還有翼龍（pterosaur）的痕跡。另一件非凡的物件是一隻幼年蛇頸龍（plesiosaur）的腦顱。戴維斯解釋說，研究這個罕見的頭骨有助於科學家了解該生物的感官和大腦結構，判斷它在狩獵時是更依賴視覺還是嗅覺。"
-    },
-    {
-     "en": "The collection also includes bones from a young scelidosaurus, an armoured plant-eating creature that lived on land. Scientists believe a small group of these heavy animals was likely caught in a sudden flood and washed out to sea. Moreover, researchers suspect that some of the 51 specimens stored at the museum might have been found by Mary Anning, the famous nineteenth-century fossil pioneer whose former home once stood where the museum is today.",
-     "zh": "該收藏還包括一隻幼年稜喙龍（scelidosaurus）的骨骼，這是一種生活在陸地上的裝甲草食性動物。科學家認為，一小群這種笨重的動物很可能是遇上了突發洪水而被沖入海中。此外，研究人員懷疑存放在該博物館的 51 件標本中，有一部分可能是由十九世紀著名化石先驅瑪麗．安寧（Mary Anning）所發現的，她昔日的故居就座落在今天這座博物館的位址上。"
-    },
-    {
-     "en": "Museum director Bridget Houseago praised the anonymous collector, who chose to keep the fossils in the UK despite the chance of earning three times as much money abroad. She warned that the fossil trade lacks proper regulation and called for stronger export controls to prevent valuable national heritage from leaving the country. Describing the collection, Houseago noted, “They’re like a repository for knowledge,” reminding people that these ancient bones help us understand evolution.",
-     "zh": "博物館館長布麗姬特．豪斯戈（Bridget Houseago）讚揚了這位未透露姓名的收藏家，儘管在海外出售有機會賺取三倍的金額，但該收藏家仍選擇將這些化石留在英國。她警告說，化石貿易缺乏適當的管理規範，並呼籲實施更嚴格的出口管制，以防止珍貴的國家遺產外流。在形容這批收藏時，豪斯戈指出：「它們就像知識的寶庫」，並提醒人們這些古老的骨骼能幫助我們理解演化。"
-    }
-   ],
-   "words": 312,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "extraordinary",
-     "pos": "adj.",
-     "zh": "非凡的；意想不到的"
-    },
-    {
-     "word": "specimen",
-     "pos": "n.",
-     "zh": "標本；樣本"
-    },
-    {
-     "word": "curator",
-     "pos": "n.",
-     "zh": "（博物館等的）館長；策展人"
-    },
-    {
-     "word": "ancient",
-     "pos": "adj.",
-     "zh": "古代的；遠古的"
-    },
-    {
-     "word": "regulation",
-     "pos": "n.",
-     "zh": "規定；管理"
-    },
-    {
-     "word": "evolution",
-     "pos": "n.",
-     "zh": "演化；進化"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "end up",
-     "zh": "最後處於；最終落入"
-    },
-    {
-     "phrase": "rely on",
-     "zh": "依靠；依賴"
-    },
-    {
-     "phrase": "wash out",
-     "zh": "沖走；洗刷出"
-    },
-    {
-     "phrase": "call for",
-     "zh": "呼籲；要求"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "名詞子句作受詞 (Noun Clause as Object)",
-     "explain": "連接詞 that 引導名詞子句，在及物動詞 explained 後面作為其受詞。",
-     "example": "Davis explained that studying this rare skull could help scientists understand the creature's senses and brain structure, determining whether it relied more on vision or smell when hunting.",
-     "focus": "that studying this rare skull could help scientists understand the creature's senses and brain structure"
-    },
-    {
-     "point": "關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)",
-     "explain": "關係代名詞 who 引導非限定形容詞子句，用來補充說明逗號前的先行詞 the anonymous collector。",
-     "example": "Museum director Bridget Houseago praised the anonymous collector, who chose to keep the fossils in the UK despite the chance of earning three times as much money abroad.",
-     "focus": "who chose to keep the fossils in the UK despite the chance of earning three times as much money abroad"
-    },
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "句首的現在分詞片語省略了連接詞與主詞，表示主詞 Houseago 做出的伴隨動作。",
-     "example": "Describing the collection, Houseago noted, “They’re like a repository for knowledge,” reminding people that these ancient bones help us understand evolution.",
-     "focus": "Describing the collection"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/16/2003869543",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "title": "VP calls for improving digital resilience",
-   "title_zh": "副總統呼籲提升數位韌性",
-   "paragraphs": [
-    {
-     "en": "Vice President Hsiao Bi-khim recently urged the public to strengthen digital resilience, calling it an ongoing effort in which everyone must play a role. Speaking at the Digital Nation Resilience Forum, she warned that cyberattackers are increasingly targeting essential areas, including energy, healthcare, transportation, and finance. She emphasized that national security cannot be separated from economic security, and that the government is focusing on cybersecurity, digital autonomy, and international cooperation.",
-     "zh": "副總統蕭美琴近日呼籲大眾加強數位韌性，並稱這是一項每個人都必須扮演角色的持續性努力。她在「數位國土韌性論壇」上發表演說時警告，網路攻擊者正日益鎖定能源、醫療保健、交通與金融等關鍵領域。她強調，國家安全與經濟安全密不可分，政府正聚焦於網路安全、數位自主與國際合作。"
-    },
-    {
-     "en": "According to Hsiao, Taiwan's critical infrastructure experienced an average of more than two million cyberintrusions every day last year. She mentioned major foreign incidents, such as the 2021 Colonial Pipeline attack in the United States and disruptions to French cold-chain facilities, to show how digital weaknesses can hurt daily life. To prevent similar problems, Taiwan is protecting its undersea cables and expanding satellite systems as a backup.",
-     "zh": "根據蕭副總統的說法，台灣的關鍵基礎設施去年平均每天面臨超過兩百萬次網路入侵。她提到重大的國外事件，例如2021年美國殖民管線公司的攻擊事件以及法國冷鏈設施的中斷，以說明數位弱點會如何傷害日常生活。為了防止類似問題，台灣正在保護其海底電纜，並擴大衛星系統作為備援。"
-    },
-    {
-     "en": "Premier Cho Jung-tai also addressed the forum, stating that artificial intelligence (AI) brings both opportunities and threats. He explained that digital resilience is crucial for social stability and promised to harden networks so that essential services can keep operating during major disasters. Cho added that the government and private firms plan to invest 100 billion US dollars over the next ten years to develop computing infrastructure.",
-     "zh": "行政院長卓榮泰也在論壇上致詞，表示人工智慧（AI）同時帶來了機會與威脅。他解釋數位韌性對社會穩定至關重要，並承諾強化網路，以確保基本服務在重大災害期間能持續運作。卓院長補充說，政府與民間企業計畫在未來十年內投資一千億美元來發展運算基礎設施。"
-    },
-    {
-     "en": "Experts at the event discussed the specific risks and uses of AI. Chris Hung, a director-general at the Market Intelligence and Consulting Institute (MIC), warned that automated AI tools might break out of security boundaries or help hackers discover software flaws more quickly. Meanwhile, transportation official Lu Wen-yu explained that movement data could help train sovereign AI to predict traffic conditions. Finally, Ting Pang-an from the Industrial Technology Research Institute (ITRI) suggested that the government should become a paying customer of domestic AI services to stimulate market growth.",
-     "zh": "與會專家討論了人工智慧的具體風險與應用。資策會產業情報研究所（MIC）所長洪春暉警告，自動化AI工具可能會掙脫安全防護界線，或協助駭客更快發現軟體漏洞。與此同時，交通部官員呂文玉解釋，移動資料有助於訓練主權AI來預測路況。最後，工研院資訊與通訊研究所所長丁邦安建議，政府應成為國內AI服務的付費用戶，以刺激市場成長。"
-    }
-   ],
-   "words": 291,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "resilience",
-     "pos": "n.",
-     "zh": "韌性；復原能力"
-    },
-    {
-     "word": "essential",
-     "pos": "adj.",
-     "zh": "必要的；不可或缺的"
-    },
-    {
-     "word": "infrastructure",
-     "pos": "n.",
-     "zh": "基礎設施；公共建設"
-    },
-    {
-     "word": "automated",
-     "pos": "adj.",
-     "zh": "自動化的"
-    },
-    {
-     "word": "flaw",
-     "pos": "n.",
-     "zh": "漏洞；缺點"
-    },
-    {
-     "word": "stimulate",
-     "pos": "v.",
-     "zh": "刺激；促進"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "play a role",
-     "zh": "扮演角色；發揮作用"
-    },
-    {
-     "phrase": "as a backup",
-     "zh": "作為備用；作為後援"
-    },
-    {
-     "phrase": "break out of",
-     "zh": "掙脫；逃離"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "由現在分詞 stating 引導的分詞構句，用來修飾主詞 Premier Cho Jung-tai 發言時的附帶說明。",
-     "example": "Premier Cho Jung-tai also addressed the forum, stating that artificial intelligence (AI) brings both opportunities and threats.",
-     "focus": "stating that artificial intelligence (AI) brings both opportunities and threats"
-    },
-    {
-     "point": "目的不定詞 (Infinitive of Purpose)",
-     "explain": "不定詞片語放在句首，用來說明後方主要子句動作的目的，表示「為了避免類似問題」。",
-     "example": "To prevent similar problems, Taiwan is protecting its undersea cables and expanding satellite systems as a backup.",
-     "focus": "To prevent similar problems"
-    },
-    {
-     "point": "名詞子句作受詞 (Noun Clause as Object)",
-     "explain": "由連接詞 that 引導名詞子句，在句中充當及物動詞 emphasized 的受詞。",
-     "example": "She emphasized that national security cannot be separated from economic security.",
-     "focus": "that national security cannot be separated from economic security"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://lite.cnn.com/2026/12/15/business/ap-mackenzie-scott-donates-usd1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
-   "source": "CNN",
-   "topic": "Business",
-   "title": "MacKenzie Scott donates record $1 billion to Feeding America, as food banks face rising demand",
-   "title_zh": "糧食銀行面臨需求上升之際，瑪肯西．史考特向「對抗飢餓美國」捐贈創紀錄的十億美元",
-   "paragraphs": [
-    {
-     "en": "Feeding America, the largest network of anti-hunger organizations in the United States, has announced a record one-billion-dollar donation from billionaire philanthropist MacKenzie Scott. This grant represents the largest single gift in the organization's history, as well as the biggest publicly disclosed donation Scott has ever made. The national organization also received an extra 75 million dollars.",
-     "zh": "美國最大的反飢餓組織網絡「對抗飢餓美國」（Feeding America）宣布，收到來自億萬富翁慈善家瑪肯西．史考特（MacKenzie Scott）創紀錄的十億美元捐款。這筆補助金代表該機構史上最大的一筆單一贈款，也是史考特公開披露過的最大筆捐款。該全國性組織還額外獲得了七千五百萬美元。"
-    },
-    {
-     "en": "The organization plans to distribute these unrestricted funds across more than 250 food banks, along with numerous local meal programs and pantries. Denis McDonough, the chief executive officer of Feeding America, said the gift helps \"our collective ability to meet neighbors’ needs today\" while supporting long-term solutions to end hunger.",
-     "zh": "該組織計畫將這些不受限制的資金分配給旗下超過兩百五十家食物銀行，以及眾多地方供餐計畫和食物發放站。「對抗飢餓美國」執行長丹尼斯．麥克多諾（Denis McDonough）表示，這份禮物有助於「我們如今滿足鄰里需求之集體能力」，同時支持消除飢餓的長遠解決方案。"
-    },
-    {
-     "en": "This massive contribution arrives at a critical moment. Anti-hunger organizations across the nation are facing higher demand because elevated food prices have forced families to cut back on spending. At the same time, the federal government has tightened the rules for the Supplemental Nutrition Assistance Program (SNAP), an assistance program that provides food aid to about one in ten Americans. Enrollment in SNAP has dropped by more than 13 percent over twelve months, and a proposed rule could remove around 6.3 million people by fiscal year 2029.",
-     "zh": "這筆巨額捐款來得正是關鍵時刻。全美各地的反飢餓組織正因高昂的糧食價格迫使家庭縮減開銷，而面臨更高的需求。與此同時，聯邦政府收緊了「補充營養援助計畫」（SNAP）的資格規定，這項援助計畫為大約十分之一的美國人提供糧食補助。在十二個月的時間裡，SNAP 的登記人數下降了百分之十三以上，而一項擬議的法規可能在二〇二九財政年度前取消約六百三十萬人的資格。"
-    },
-    {
-     "en": "In New York, the nonprofit organization City Harvest recorded over 45 million visits to soup kitchens and food pantries in 2025, compared to 25 million in 2019. City Harvest will receive 8.5 million dollars from Scott’s contribution to help deliver 50 million more pounds of food over four years.",
-     "zh": "在紐約，非營利組織「城市收成」（City Harvest）在二〇二五年記錄了超過四千五百萬人次造訪施粥所和食物發放站，高於二〇一九年的兩千五百萬人次。城市收成將從史考特的捐款中獲得八百五十萬美元，以協助在四年內多運送五千萬磅的食物。"
-    },
-    {
-     "en": "Scott has now given away more than 26 billion dollars since 2019, when she received Amazon shares after divorcing Jeff Bezos. She is widely recognized for offering immediate, unrestricted financial gifts that often surprise charitable recipients.",
-     "zh": "自二〇一九年與傑夫．貝佐斯（Jeff Bezos）離婚並獲得亞馬遜股份以來，史考特現已捐贈超過兩百六十億美元。她以提供即時且無附加條件的資助金而聞名，這些款項常常讓受贈的慈善機構感到驚喜。"
-    }
-   ],
-   "words": 278,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "philanthropist",
-     "pos": "n.",
-     "zh": "慈善家"
-    },
-    {
-     "word": "unrestricted",
-     "pos": "adj.",
-     "zh": "不受限制的"
-    },
-    {
-     "word": "critical",
-     "pos": "adj.",
-     "zh": "關鍵的；極重要的"
-    },
-    {
-     "word": "tighten",
-     "pos": "v.",
-     "zh": "使變緊；加強限制"
-    },
-    {
-     "word": "assistance",
-     "pos": "n.",
-     "zh": "援助；協助"
-    },
-    {
-     "word": "enrollment",
-     "pos": "n.",
-     "zh": "登記人數；入會"
-    },
-    {
-     "word": "recipient",
-     "pos": "n.",
-     "zh": "受贈者；領受者"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "cut back on",
-     "zh": "削減；縮減"
-    },
-    {
-     "phrase": "give away",
-     "zh": "捐贈；分送"
-    },
-    {
-     "phrase": "be recognized for",
-     "zh": "以……為人所知"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "同位語 (Appositive)",
-     "explain": "兩個逗號之間的名詞片語為同位語，用來補充說明主詞 Feeding America 的身分與性質。",
-     "example": "Feeding America, the largest network of anti-hunger organizations in the United States, has announced a record one-billion-dollar donation from billionaire philanthropist MacKenzie Scott.",
-     "focus": "the largest network of anti-hunger organizations in the United States"
-    },
-    {
-     "point": "現在完成式 (Present Perfect Tense)",
-     "explain": "由「has + 過去分詞 dropped」構成現在完成式，表示過去一段時間內累積至目前的數量變化。",
-     "example": "Enrollment in SNAP has dropped by more than 13 percent over twelve months, and a proposed rule could remove around 6.3 million people by fiscal year 2029.",
-     "focus": "has dropped"
-    },
-    {
-     "point": "關係副詞引導的非限定子句 (Non-defining Relative Clause)",
-     "explain": "關係副詞 when 引導非限定關係子句，補充修飾前方特定時間點 2019，說明當時發生的背景事實。",
-     "example": "Scott has now given away more than 26 billion dollars since 2019, when she received Amazon shares after divorcing Jeff Bezos.",
-     "focus": "when she received Amazon shares after divorcing Jeff Bezos"
     }
    ],
    "model": "gemini-flash-latest"
@@ -839,5 +642,5 @@
    "model": "gemini-flash-latest"
   }
  ],
- "lessonsDate": "2026-12-16"
+ "lessonsDate": "2026-12-17"
 }
