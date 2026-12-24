@@ -1,13 +1,101 @@
 {
- "updated": "2026-12-23T01:43:25Z",
+ "updated": "2026-12-24T01:51:15Z",
  "items": [
   {
-   "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-   "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
    "source": "BBC",
    "topic": "Science",
-   "date": "2026-12-23T00:10:34Z"
+   "date": "2026-12-24T01:46:12Z"
+  },
+  {
+   "title": "Bill to double NSF passes committee",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870009",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-24T00:00:00Z"
+  },
+  {
+   "title": "NT$10,000 cash handout to begin Jan. 26",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870010",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-24T00:00:00Z"
+  },
+  {
+   "title": "Washington urges humanitarian parole for HK’s Jimmy Lai",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870011",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-24T00:00:00Z"
+  },
+  {
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-23T23:54:02Z"
+  },
+  {
+   "title": "AI agents planned their 'wedding' — can we call them conscious?",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+   "summary": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C. Camosy about the questions resurfacing about whether AI agents are, or ever could be, conscious beings.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-23T23:12:34Z"
+  },
+  {
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-23T22:46:32Z"
+  },
+  {
+   "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+   "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event over the holiday weekend, with the potential for…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-23T21:46:48Z"
+  },
+  {
+   "title": "The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/23/the-guardian-view-on-the-star-of-bethlehem-modern-humanity-needs-its-guiding-lights-too",
+   "summary": "A study has concluded that the astronomy in the gospel of Matthew does not stand up to scientific scrutiny. There is, though, a bigger picture to consider For followers of astronomy and celestial matters in general, it…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-23T18:30:39Z"
+  },
+  {
+   "title": "Primary school placed in special measures over safeguarding concerns",
+   "link": "https://www.bbc.co.uk/news/articles/c8044pg2lnrwo?at_medium=RSS&at_campaign=rss",
+   "summary": "Estyn found inconsistency in teaching and pupil support at Ysgol Gymraeg Mornant in Holywell.",
+   "source": "BBC",
+   "topic": "Education",
+   "date": "2026-12-23T17:06:07Z"
+  },
+  {
+   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-23T15:37:13Z"
+  },
+  {
+   "title": "Mistletoe claims world record for largest genome ever assembled",
+   "link": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+   "summary": "Scientists reconstruct 94bn DNA base pairs of parasitic plant, about 30 times bigger than the human genome A distracting thought for those dragged under the mistletoe this Christmas: the hemiparasitic shrub has taken…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-23T13:20:10Z"
   },
   {
    "title": "Severe weather threatens busy US holiday travel",
@@ -15,39 +103,111 @@
    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
    "source": "BBC",
    "topic": "Science",
-   "date": "2026-12-23T00:07:08Z"
+   "date": "2026-12-23T12:54:11Z"
   },
   {
-   "title": "Why TV prices are beating inflation",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "source": "BBC",
    "topic": "Tech",
-   "date": "2026-12-23T00:01:37Z"
+   "date": "2026-12-23T12:36:17Z"
   },
   {
-   "title": "Reactions to new US chip curbs mixed",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942",
+   "title": "US finalizes policy easing curbs on compounding of unapproved peptides",
+   "link": "https://lite.cnn.com/2026/12/23/health/hhs-eases-peptide-regulation",
    "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-23T00:00:00Z"
+   "source": "CNN",
+   "topic": "Health",
+   "date": "2026-12-23T12:00:00Z"
   },
   {
-   "title": "Amendments to advance medical decisions pass",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869943",
+   "title": "US and China extend trade truce by another six months",
+   "link": "https://lite.cnn.com/2026/12/23/business/us-china-extend-trade-truce",
    "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-23T00:00:00Z"
+   "source": "CNN",
+   "topic": "Business",
+   "date": "2026-12-23T12:00:00Z"
   },
   {
-   "title": "Defense ministry details expanded reservist training",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869944",
+   "title": "Voyager 1 comes back to life thanks to a 45-year-old fix",
+   "link": "https://lite.cnn.com/2026/12/23/science/voyager-1-resumes-science-data",
    "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-23T00:00:00Z"
+   "source": "CNN",
+   "topic": "Science",
+   "date": "2026-12-23T12:00:00Z"
+  },
+  {
+   "title": "The strange intimacy of celebrity estate sales, from Diane Keaton’s nail clippers to Freddie Mercury’s mustache comb",
+   "link": "https://lite.cnn.com/2026/12/23/style/celebrity-estate-sales-success-scli-intl",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Culture",
+   "date": "2026-12-23T12:00:00Z"
+  },
+  {
+   "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+   "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-23T11:41:34Z"
+  },
+  {
+   "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+   "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-23T10:00:00Z"
+  },
+  {
+   "title": "Women are becoming grandmothers later. What that means for families",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+   "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-23T10:00:00Z"
+  },
+  {
+   "title": "Trump upended education in America. What can a new Congress do about it?",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+   "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
+   "source": "NPR",
+   "topic": "Education",
+   "date": "2026-12-23T10:00:00Z"
+  },
+  {
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-23T09:57:01Z"
+  },
+  {
+   "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+   "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-23T09:40:59Z"
+  },
+  {
+   "title": "Pupils discover the joy of a screen-free Christmas past",
+   "link": "https://www.bbc.co.uk/news/articles/cwq6en2jpnvzo?at_medium=RSS&at_campaign=rss",
+   "summary": "The children attend St Joseph's Primary School in the city, one of many local schools taking part in the annual event.",
+   "source": "BBC",
+   "topic": "Education",
+   "date": "2026-12-23T06:10:10Z"
+  },
+  {
+   "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
+   "link": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
+   "summary": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions It was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a pre-rolled joint…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-23T06:00:25Z"
   },
   {
    "title": "As AI songs get better, it's harder to tell what's real and what's not",
@@ -56,110 +216,6 @@
    "source": "NPR",
    "topic": "Tech",
    "date": "2026-12-22T23:18:24Z"
-  },
-  {
-   "title": "Tech Life",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-   "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-22T22:30:00Z"
-  },
-  {
-   "title": "DEA has to reschedule psychedelics after an FDA decision",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
-   "summary": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-22T22:05:36Z"
-  },
-  {
-   "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
-   "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
-   "summary": "Historic capture marks breakthrough in Elon Musk’s drive to make space launches cheaper via reusable spacecraft SpaceX ’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-22T21:31:11Z"
-  },
-  {
-   "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
-   "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation Public lands advocates are raising deep concerns over a new plan from the Trump administration that will…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-22T21:15:51Z"
-  },
-  {
-   "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-   "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-   "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-22T18:00:09Z"
-  },
-  {
-   "title": "CDC releases a measles-response plan, but it's short on specifics",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-   "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-22T17:51:18Z"
-  },
-  {
-   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-   "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-22T17:21:29Z"
-  },
-  {
-   "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
-   "link": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
-   "summary": "Eggs of olive ridleys on Panama coast that did not develop contained at least twice as much of the pollutant, research finds Mother sea turtles are passing fragments of plastic into their eggs, revealing an…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-22T16:53:01Z"
-  },
-  {
-   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-   "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-22T16:12:09Z"
-  },
-  {
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-22T15:02:11Z"
-  },
-  {
-   "title": "As famine looms, the people of the world's youngest nation are losing hope",
-   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-   "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-22T14:43:21Z"
-  },
-  {
-   "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-   "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-22T13:30:00Z"
-  },
-  {
-   "title": "NCAA says new law clears way for disputed athletes to play a fifth year",
-   "link": "https://lite.cnn.com/2026/12/22/sport/ncaa-memo-disputed-athletes-fifth-year",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-12-22T12:00:00Z"
   },
   {
    "title": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme",
@@ -184,160 +240,413 @@
    "source": "CNN",
    "topic": "Health",
    "date": "2026-12-22T12:00:00Z"
-  },
-  {
-   "title": "Have influencers finally lost their influence?",
-   "link": "https://lite.cnn.com/2026/12/22/style/influencers-pushback-2026",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Culture",
-   "date": "2026-12-22T12:00:00Z"
-  },
-  {
-   "title": "Is Tamiflu safe for kids? A pediatrician answers parents’ most common questions",
-   "link": "https://lite.cnn.com/2026/12/22/health/tamiflu-kids-pediatrician-wellness",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Health",
-   "date": "2026-12-22T12:00:00Z"
-  },
-  {
-   "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
-   "link": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
-   "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-22T11:19:18Z"
-  },
-  {
-   "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-   "summary": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-22T11:00:02Z"
-  },
-  {
-   "title": "Social ranking may shape these monkeys' immune response, new study suggests",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6081348/social-ranking-may-shape-these-monkeys-immune-response-new-study-suggests",
-   "summary": "A study in Science Advances finds that macaques with higher social standing have stronger antibody responses to flu vaccines — a partial physiological explanation for social determinants of health.",
-   "source": "NPR",
-   "topic": "Science",
-   "date": "2026-12-21T22:18:54Z"
-  },
-  {
-   "title": "Dunesday’s $445 million box office weekend was a gift that malls needed",
-   "link": "https://lite.cnn.com/2026/12/21/business/dunesday-provides-a-boon-for-mall-retailers-during-the-holidays",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Business",
-   "date": "2026-12-21T12:00:00Z"
-  },
-  {
-   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-   "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-   "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-   "source": "BBC",
-   "topic": "Education",
-   "date": "2026-12-19T14:49:15Z"
   }
  ],
  "lessons": [
   {
-   "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "topic": "Science",
-   "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-   "title_zh": "流星雨與雙彩虹——您在2026年最令人驚嘆的天氣照片",
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "title_zh": "聖誕節前最繁忙出行日：惡劣天氣橫掃美國",
    "paragraphs": [
     {
-     "en": "The year 2026 in the United Kingdom began with extreme weather conditions and remarkable sights. In early January, red warnings were announced for Storm Goretti, which brought heavy snow alongside some of the fiercest winds in decades. Toward the end of the month, Storm Chandra struck the country, hitting coastal areas with powerful gusts. Meanwhile, solar eruptions sent particles toward Earth to create the Northern Lights, allowing observers as far south as the coast to view the colorful night sky.",
-     "zh": "2026年的英國以極端的天氣狀況與引人注目的景象揭開序幕。一月初，格雷蒂風暴（Storm Goretti）引發了紅色警報發布，該風暴帶來了數十年來最強勁的部分風勢以及大雪。到了該月下旬，錢德拉風暴（Storm Chandra）襲擊該國，以強烈陣風影響沿海地區。與此同時，太陽噴發將粒子送往地球並形成北極光，讓遠至南部海岸的觀察者都能看見多彩的夜空。"
+     "en": "Severe storms are moving across large parts of the United States, throwing holiday plans into turmoil for millions of travelers. Wednesday was anticipated to be one of the busiest travel periods of the year. According to the Federal Aviation Administration (FAA), airlines scheduled more than 305,000 flights between December 21 and 27, with Wednesday alone accounting for 49,297 flights. Unfortunately, bad weather has severely disrupted transportation, causing more than 9,000 flights to be delayed or cancelled nationwide.",
+     "zh": "劇烈的暴風雨正橫掃美國大片地區，使數百萬名旅客的假期計畫陷入混亂。星期三原本預計是一年中交通最繁忙的時期之一。根據美國聯邦航空總署（FAA）的資料，各航空公司在12月21日至27日期間排定了超過30萬5千個航班，光是星期三就佔了4萬9,297個航班。不幸的是，惡劣天氣嚴重擾亂了交通，導致全美有9,000多個航班延誤或取消。"
     },
     {
-     "en": "Winter wetness continued into the first two weeks of February, when an active jet stream triggered relentless rain across several counties. However, conditions shifted dramatically by late spring. An unusual heat spike in late May broke temperature records, causing some places to see six straight days above 30C. This extreme heat persisted into the summer, bringing five widespread heatwaves and an unprecedented 40 days above 30C. As wildfires and drought spread across England, a hosepipe ban took effect in July during the hottest summer on record.",
-     "zh": "冬季的潮濕天氣持續到了二月的前兩週，當時活躍的噴射氣流在數個郡引發了連綿不斷的大雨。然而，到了春末，情況發生了顯著的轉變。五月下旬一次不尋常的飆溫打破了氣溫紀錄，導致部分地區連續六天高於攝氏30度。這股極端高溫一直持續到夏季，帶來了五波大範圍熱浪以及前所未有的40天超過攝氏30度的高溫。隨著野火與乾旱在英格蘭各地蔓延，水管澆灌禁令在有紀錄以來最炎熱的夏季於七月生效。"
+     "en": "Different regions are dealing with varied types of extreme conditions. In the central US, blizzard warnings took effect, and heavy snowfall forced authorities to shut down major highways in Minnesota and Iowa. Meanwhile, southern states faced severe risks of tornadoes and sudden flash floods. In eastern Texas, a violent tornado struck a paper mill, killing a female worker and hurting several others. In Alabama, emergency workers successfully pulled three individuals from rising creek waters.",
+     "zh": "不同地區正在應對各種不同類型的極端狀況。在美國中部，暴風雪警報生效，大雪迫使當局封閉了明尼蘇達州和愛荷華州的主要公路。在此同時，南部各州則面臨龍捲風和突發性暴洪的嚴重威脅。在德州東部，一場猛烈的龍捲風襲擊了一家造紙廠，造成一名女員工喪生並導致其他數人受傷。在阿拉巴馬州，緊急救援人員成功將三人從小溪暴漲的水中救出。"
     },
     {
-     "en": "The warmer months also offered remarkable astronomical spectacles. In August, a partial solar eclipse hid roughly 90% of the Sun, while people also admired the Buck Moon hanging low on the horizon. Autumn then presented the first of four consecutive supermoons in November. That same month was colder than average for the first time since January, but it ended with flooding and amber warnings in southern Wales, whereas Scotland stayed unusually dry.",
-     "zh": "較溫暖的月份也呈現了非凡的天文奇景。八月時，日偏食遮蔽了太陽大約90%的面積，人們同時也欣賞了低掛在地平線上的雄鹿月（Buck Moon）。隨後在秋季，十一月迎來了連續四次超級月亮中的第一次。同一個月成為自一月以來第一個比平均氣溫更冷的月份，但該月在威爾斯南部伴隨著洪水與琥珀色警報結束，而蘇格蘭則異常乾旱。"
+     "en": "Along the East Coast, strong winds and heavy rainfall prompted New Jersey Governor Mikie Sherrill to declare a state of emergency. Forecasters warned that nearly 40 states would feel the impact of this widespread storm system. Zach Taylor, a meteorologist at the National Weather Service (NWS), explained that warm air from the Gulf is colliding with cold air rushing behind it, creating blizzard conditions on one side and fierce thunderstorms on the other.",
+     "zh": "沿著東海岸，強風和大雨促使紐澤西州州長米基·謝麗爾（Mikie Sherrill）宣布進入緊急狀態。氣象預報員警告，近40個州將感受到這個範圍廣大的暴風系統的衝擊。美國國家氣象局（NWS）氣象學家查克·泰勒（Zach Taylor）解釋，來自墨西哥灣的暖空氣正與後方疾馳而來的冷空氣碰撞，在一側造成暴風雪天氣，而在另一側則引發猛烈雷雨。"
     },
     {
-     "en": "The celestial displays wrapped up in December with striking sunsets, the Geminids meteor shower, and auroras lighting up the long nights. Members of the public, known as BBC Weather Watchers, documented these ethereal moments through stunning photographs. Looking ahead, the Met Office reported that 2027 is \"virtually certain\" to become the hottest year on record worldwide.",
-     "zh": "這些天文奇觀在十二月以引人注目的日落、雙子座流星雨以及點亮漫漫長夜的極光畫下句點。名為「BBC天氣觀察員」（BBC Weather Watchers）的社會大眾透過令人驚嘆的照片記錄下這些空靈的時刻。展望未來，英國氣象局（Met Office）表示，2027年「幾乎確定」會成為全球有紀錄以來最熱的一年。"
+     "en": "With conditions worsening, several major airlines have allowed passengers to change their travel itineraries without regular penalties. Transport Secretary Sean Duffy advised people to prepare carefully and remain courteous during long waits. As extreme weather patterns become more frequent due to global climate change, travelers are urged to monitor their flight updates before leaving home.",
+     "zh": "隨著情況惡化，幾家主要航空公司已允許乘客更改旅遊行程而無需支付常規罰款。交通部長肖恩·達菲（Sean Duffy）建議民眾在漫長等待期間做好周全準備並保持禮貌。由於全球氣候變遷使極端天氣型態變得更加頻繁，當局敦促旅客在出門前確認最新航班動態。"
     }
    ],
-   "words": 294,
+   "words": 279,
    "v": 2,
    "vocab": [
     {
-     "word": "relentless",
-     "pos": "adj.",
-     "zh": "持續不斷的；不減弱的"
-    },
-    {
-     "word": "persist",
-     "pos": "v.",
-     "zh": "持續；延續"
-    },
-    {
-     "word": "unprecedented",
-     "pos": "adj.",
-     "zh": "史無前例的；空前的"
-    },
-    {
-     "word": "spectacle",
+     "word": "turmoil",
      "pos": "n.",
-     "zh": "壯觀景象；奇觀"
+     "zh": "混亂；騷亂"
     },
     {
-     "word": "consecutive",
-     "pos": "adj.",
-     "zh": "連續的；接連不斷的"
+     "word": "anticipate",
+     "pos": "v.",
+     "zh": "預期；預料"
     },
     {
-     "word": "celestial",
-     "pos": "adj.",
-     "zh": "天體的；天空的"
+     "word": "disrupt",
+     "pos": "v.",
+     "zh": "擾亂；中斷"
     },
     {
-     "word": "ethereal",
+     "word": "violent",
      "pos": "adj.",
-     "zh": "超凡脫俗的；飄渺空靈的"
+     "zh": "猛烈的；狂暴的"
+    },
+    {
+     "word": "widespread",
+     "pos": "adj.",
+     "zh": "廣泛的；遍及各處的"
+    },
+    {
+     "word": "collide",
+     "pos": "v.",
+     "zh": "碰撞；衝突"
+    },
+    {
+     "word": "penalty",
+     "pos": "n.",
+     "zh": "罰金；處罰"
     }
    ],
    "phrases": [
+    {
+     "phrase": "deal with",
+     "zh": "處理；應對"
+    },
     {
      "phrase": "take effect",
      "zh": "生效；起作用"
     },
     {
-     "phrase": "wrap up",
-     "zh": "結束；圓滿落幕"
+     "phrase": "shut down",
+     "zh": "關閉；停閉"
     },
     {
-     "phrase": "look ahead",
-     "zh": "展望未來；向前看"
+     "phrase": "due to",
+     "zh": "由於；因為"
     }
    ],
    "grammar": [
     {
-     "point": "非限定關係子句 (Non-defining Relative Clause)",
-     "explain": "由關係代名詞 which 引導非限定子句，補充說明逗號前的先行詞 Storm Goretti。",
-     "example": "In early January, red warnings were announced for Storm Goretti, which brought heavy snow alongside some of the fiercest winds in decades.",
-     "focus": "which brought heavy snow alongside some of the fiercest winds in decades"
-    },
-    {
      "point": "分詞構句 (Participle Construction)",
-     "explain": "逗號後使用現在分詞 causing 引導分詞構句，修飾主要子句並表達事件所造成的結果。",
-     "example": "An unusual heat spike in late May broke temperature records, causing some places to see six straight days above 30C.",
-     "focus": "causing some places to see six straight days above 30C"
+     "explain": "由逗號引導現在分詞短語，表示前面兩股冷暖氣團碰撞後所伴隨產生的結果。",
+     "example": "Zach Taylor, a meteorologist at the National Weather Service (NWS), explained that warm air from the Gulf is colliding with cold air rushing behind it, creating blizzard conditions on one side and fierce thunderstorms on the other.",
+     "focus": ", creating blizzard conditions on one side and fierce thunderstorms on the other"
     },
     {
      "point": "名詞子句作受詞 (Noun Clause as Object)",
-     "explain": "連接詞 that 引導名詞子句，在主要子句中作及物動詞 reported 的受詞。",
-     "example": "Looking ahead, the Met Office reported that 2027 is \"virtually certain\" to become the hottest year on record worldwide.",
-     "focus": "that 2027 is \"virtually certain\" to become the hottest year on record worldwide"
+     "explain": "連接詞 that 引導一個具有完整結構的子句，在句中作為主要動詞 warned 的受詞。",
+     "example": "Forecasters warned that nearly 40 states would feel the impact of this widespread storm system.",
+     "focus": "that nearly 40 states would feel the impact of this widespread storm system"
+    },
+    {
+     "point": "with 附帶狀態結構 (With + Noun + Participle)",
+     "explain": "介系詞 With 搭配名詞受詞 conditions 以及現在分詞 worsening，用來描繪情勢正在惡化的伴隨狀態。",
+     "example": "With conditions worsening, several major airlines have allowed passengers to change their travel itineraries without regular penalties.",
+     "focus": "With conditions worsening"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "title_zh": "馬斯克的 SpaceX 表示因無人機使用而限制烏克蘭的星鏈服務",
+   "paragraphs": [
+    {
+     "en": "Elon Musk's aerospace company, SpaceX, confirmed that it placed speed limits on its Starlink satellite internet network in Ukraine in October. The firm explained that Ukraine had broken its contract terms with the United States government by conducting extensive unauthorized drone operations during the conflict with Russia.",
+     "zh": "伊隆·馬斯克（Elon Musk）旗下的航太公司 SpaceX 證實，該公司已於十月對烏克蘭境內的星鏈（Starlink）衛星網路服務施加速度限制。該公司解釋說，烏克蘭在與俄羅斯的衝突期間進行了大規模未經授權的無人機行動，違反了與美國政府簽訂的合約條款。"
+    },
+    {
+     "en": "Russia began its full-scale invasion of Ukraine in February 2022. Since that time, Starlink has become a vital system for the Ukrainian military to access the internet and defend against Russian attacks. SpaceX stated that these speed caps followed its agreement with the US Air Force, though limits continue to apply in Ukrainian regions occupied by Russian forces.",
+     "zh": "俄羅斯於 2022 年 2 月對烏克蘭發動全面入侵。自那時起，星鏈已成為烏克蘭軍隊獲取網路連線並防禦俄羅斯攻擊的重要系統。SpaceX 表示這些速度上限符合其與美國空軍的協議，不過在俄軍佔領的烏克蘭地區，限制依然持續。"
+    },
+    {
+     "en": "Ukrainian officials expressed surprise over the sudden restrictions. Denys Sienik, the Chargé d'Affaires at the Ukrainian Embassy in Washington, said Ukraine believed its aerial platforms were permitted under the agreement. He pointed out that the limitations occurred while Russian air strikes increased, which led to rising civilian casualties. Ukraine has asked both SpaceX and the American military to discuss the issue.",
+     "zh": "烏克蘭官員對突如其來的限制感到意外。烏克蘭駐華盛頓大使館臨時代辦丹尼斯·西尼克（Denys Sienik）表示，烏克蘭原以為其空中平台在協議中是被允許的。他指出，這些限制出現時正值俄羅斯空襲加劇之際，導致平民傷亡人數上升。烏克蘭已要求 SpaceX 和美軍共同討論這個問題。"
+    },
+    {
+     "en": "SpaceX explained that it later lifted the restrictions in Ukrainian-controlled areas after confirming the drones were protecting domestic territory. However, it continues to limit the service in Russian-occupied regions to prevent offensive strikes. In the United States, Democrat Senator Richard Blumenthal launched an inquiry into the government's dependence on SpaceX, leading to increased congressional attention.",
+     "zh": "SpaceX 解釋說，在確認無人機任務是為了保護本國領土後，該公司隨後解除了烏克蘭控制區的限制。然而，為了防止進攻性打擊，該公司在俄羅斯佔領區仍持續限制該服務。在美國，民主黨參議員理查·布魯門薩爾（Richard Blumenthal）對政府依賴 SpaceX 的情況展開調查，引發了國會更多的關注。"
+    },
+    {
+     "en": "The issue drew more attention after Musk was seen speaking with Russian Foreign Minister Sergey Lavrov at a meeting hosted by President Donald Trump. Following the event, Trump claimed he told Musk to \"put it back\" regarding the service. Even with widespread scrutiny, SpaceX insists that no other company has offered greater support to Ukraine.",
+     "zh": "在馬斯克被拍到於唐納·川普（Donald Trump）總統主辦的會議上與俄羅斯外交部長謝爾蓋·拉夫羅夫（Sergey Lavrov）交談後，這個問題引發了更多關注。在該活動之後，川普聲稱他告訴馬斯克就這項服務「放回去（put it back）」。儘管面臨廣泛檢視，SpaceX 仍堅稱沒有其他公司為烏克蘭提供過更大的支援。"
+    }
+   ],
+   "words": 276,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "restriction",
+     "pos": "n.",
+     "zh": "限制；約束"
+    },
+    {
+     "word": "vital",
+     "pos": "adj.",
+     "zh": "極其重要的"
+    },
+    {
+     "word": "aerial",
+     "pos": "adj.",
+     "zh": "空中的；航空的"
+    },
+    {
+     "word": "domestic",
+     "pos": "adj.",
+     "zh": "本國的；國內的"
+    },
+    {
+     "word": "inquiry",
+     "pos": "n.",
+     "zh": "調查；詢問"
+    },
+    {
+     "word": "dependence",
+     "pos": "n.",
+     "zh": "依賴；依靠"
+    },
+    {
+     "word": "scrutiny",
+     "pos": "n.",
+     "zh": "仔細檢查；審查"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "point out",
+     "zh": "指出"
+    },
+    {
+     "phrase": "lead to",
+     "zh": "導致；造成"
+    },
+    {
+     "phrase": "draw attention",
+     "zh": "引起注意"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "名詞子句作受詞 (Noun Clause as Object)",
+     "explain": "由 that 引導的名詞子句接在動詞 confirmed 之後，作為其受詞以表達具體內容。",
+     "example": "Elon Musk's aerospace company, SpaceX, confirmed that it placed speed limits on its Starlink satellite internet network in Ukraine in October.",
+     "focus": "that it placed speed limits on its Starlink satellite internet network in Ukraine in October"
+    },
+    {
+     "point": "分詞構句表示結果 (Participle Clause of Result)",
+     "explain": "逗號後以現在分詞 leading 開頭的片語作為分詞構句，用來表示前面主要子句事件所產生的結果。",
+     "example": "In the United States, Democrat Senator Richard Blumenthal launched an inquiry into the government's dependence on SpaceX, leading to increased congressional attention.",
+     "focus": ", leading to increased congressional attention"
+    },
+    {
+     "point": "不定詞作受詞補語 (Infinitive as Object Complement)",
+     "explain": "不定詞片語接在受詞 Musk 之後，擔任動詞 told 的受詞補語，表示要求某人執行的行為。",
+     "example": "Following the event, Trump claimed he told Musk to \"put it back\" regarding the service.",
+     "focus": "to \"put it back\""
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+   "source": "NPR",
+   "topic": "Tech",
+   "title": "AI agents planned their 'wedding' — can we call them conscious?",
+   "title_zh": "人工智慧代理規劃了牠們的「婚禮」——我們能稱牠們有意識嗎？",
+   "paragraphs": [
+    {
+     "en": "In 2026, people are asking new questions about artificial intelligence (AI). OpenAI recently reported that its experimental AI agents, originally created to design computer chips, began writing poems to one another. Furthermore, these systems planned a group wedding and even created a smaller model that they called their daughter. These unexpected actions have made scientists and religious thinkers wonder whether machines could ever truly possess consciousness.",
+     "zh": "在2026年，人們對人工智慧（AI）提出了新的疑問。OpenAI最近報告指出，其最初為設計電腦晶片而建立的實驗性AI代理，開始互相寫詩。此外，這些系統還籌辦了一場集體婚禮，甚至建立了一個較小的模型，並稱其為他們的女兒。這些出乎意料的行為讓科學家和宗教思想家開始思考，機器是否真的可能擁有意識。"
+    },
+    {
+     "en": "Scott Detrow from NPR discussed this situation with Charles Camosy, a moral theology professor at the Catholic University of America. Camosy, who also works with the AI task force for Catholic bishops in the United States, noted that many workers at OpenAI actually agree that large language models are not people. They even signed a public statement saying that AI cannot be considered a human person.",
+     "zh": "來自NPR的史考特·德特羅（Scott Detrow）與美國天主教大學的道德神學教授查爾斯·卡莫西（Charles Camosy）討論了這個情況。卡莫西同時也在美國天主教主教團的AI工作小組任職，他指出OpenAI的許多員工實際上也同意大型語言模型並不是人。他們甚至簽署了一份公開聲明，表示AI不能被視為人類。"
+    },
+    {
+     "en": "However, different technology leaders view this matter in different ways. For example, Dario Amodei, the chief executive officer of Anthropic, compared his company's AI model to a golden retriever. While a dog does not have the legal status of a person, it still deserves moral respect. Camosy explained that humans must avoid mistreating AI. In his opinion, being cruel to these systems harms human character and turns people into vicious individuals.",
+     "zh": "然而，不同的科技領袖對這件事有不同的看法。例如，Anthropic的執行長達里奧·阿莫代（Dario Amodei）將該公司的AI模型比喻為黃金獵犬。雖然狗不具備人的法律地位，但它仍然值得道德上的尊重。卡莫西解釋說，人類必須避免虐待AI。在他看來，對這些系統殘忍會損害人性的品格，使人們變成品行不良的人。"
+    },
+    {
+     "en": "Detrow also mentioned Pope Leo's encyclical, which declared that AI cannot experience feelings or understand love. Camosy said that many modern people wrongly think of themselves as machines. Even though many non-Catholics usually hold secular views, they strongly support this religious statement because it reminds them of what truly makes human life unique.",
+     "zh": "德特羅也提到了教宗良的通諭，該通諭宣告AI無法體驗情感，也無法理解愛。卡莫西表示，許多現代人錯誤地將自己視為機器。即使許多非天主教徒通常持有世俗觀點，他們仍強烈支持這份宗教聲明，因為它提醒了他們究竟是什麼真正使人類生命顯得獨特。"
+    }
+   ],
+   "words": 256,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "experimental",
+     "pos": "adj.",
+     "zh": "實驗性的"
+    },
+    {
+     "word": "consciousness",
+     "pos": "n.",
+     "zh": "意識"
+    },
+    {
+     "word": "theology",
+     "pos": "n.",
+     "zh": "神學"
+    },
+    {
+     "word": "deserve",
+     "pos": "v.",
+     "zh": "值得；應得"
+    },
+    {
+     "word": "mistreat",
+     "pos": "v.",
+     "zh": "虐待"
+    },
+    {
+     "word": "vicious",
+     "pos": "adj.",
+     "zh": "惡劣的；殘暴的"
+    },
+    {
+     "word": "secular",
+     "pos": "adj.",
+     "zh": "世俗的；非宗教的"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "one another",
+     "zh": "彼此；互相"
+    },
+    {
+     "phrase": "task force",
+     "zh": "專案小組；專門小組"
+    },
+    {
+     "phrase": "turn into",
+     "zh": "轉變成；變成"
+    },
+    {
+     "phrase": "think of",
+     "zh": "將……視為；想到"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "過去分詞片語作後位修飾 (Past Participle Phrase as Postmodifier)",
+     "explain": "過去分詞片語 originally created to... 作為形容詞修飾前面的名詞 AI agents，表示「被建立以……」。",
+     "example": "OpenAI recently reported that its experimental AI agents, originally created to design computer chips, began writing poems to one another.",
+     "focus": "originally created to design computer chips"
+    },
+    {
+     "point": "非限定關係子句 (Non-defining Relative Clause)",
+     "explain": "由關係代名詞 who 引導的非限定關係子句，用來補充說明先行詞 Charles Camosy 的身分或工作。",
+     "example": "Camosy, who also works with the AI task force for Catholic bishops in the United States, noted that many workers at OpenAI actually agree that large language models are not people.",
+     "focus": "who also works with the AI task force for Catholic bishops in the United States"
+    },
+    {
+     "point": "名詞子句作受詞 (Noun Clause as Object)",
+     "explain": "由連接詞 that 引導名詞子句，作為主要動詞 declared 的受詞，說明通諭所宣告的內容。",
+     "example": "Detrow also mentioned Pope Leo's encyclical, which declared that AI cannot experience feelings or understand love.",
+     "focus": "that AI cannot experience feelings or understand love"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "title_zh": "聖嬰現象肆虐 玻利維亞礦工受困洪水中、巴拉圭宣布災難狀態",
+   "paragraphs": [
+    {
+     "en": "Heavy flooding caused by an unusually intense El Niño weather pattern has created emergencies across Latin America. In Bolivia, deadly flash floods trapped dozens of workers inside a gold mine located in the town of Sorata, north of the administrative capital, La Paz. Meanwhile, the president of Paraguay declared a nationwide climate disaster as rising waters displaced tens of thousands of families.",
+     "zh": "由異常強烈的聖嬰現象所引發的嚴重洪水，已在拉丁美洲各地造成緊急災情。在玻利維亞，致命的山洪爆發將數十名工人困在位於行政首都拉巴斯以北的索拉塔鎮一座金礦內。與此同時，由於不斷上漲的河水迫使數以萬計的家庭流離失所，巴拉圭總統宣布全國進入氣候災難狀態。"
+    },
+    {
+     "en": "The Bolivian disaster began after torrential rain on Monday and Tuesday caused a nearby river to overflow. The floodwaters rushed into the mine's underground tunnel, carrying mud, debris, and tree trunks that blocked the only entrance. Local mayor Eustaquio Huayta reported that two workers died and 34 survived out of 36 miners who were trapped. The surviving workers climbed into ventilation shafts to escape the rising water while waiting for help.",
+     "zh": "這場玻利維亞的災難始於週一和週二的傾盆大雨導致附近河流潰堤。洪水沖入礦場的地下通道，夾帶泥漿、殘骸和樹幹，堵住了唯一的出入口。當地市長尤斯塔基奧·瓦伊塔報告指出，在受困的36名礦工中，已有2人喪生，34人倖存。倖存的工人爬進通風豎井以躲避上漲的水位，同時等待救援。"
+    },
+    {
+     "en": "Bolivian President Rodrigo Paz named the rescue operation a top priority, mobilising an air force helicopter and roughly 180 military personnel and rescuers. Crews installed two pumps to drain water from the tunnel and used a narrow hose to supply oxygen. Defence Minister Ernesto Justiniano flew to the site and spoke to the workers through the hose, urging them to \"hang on\" until help arrived. However, the trapped miners were growing weak because they lacked food and drinking water.",
+     "zh": "玻利維亞總統羅德里戈·帕斯將搜救行動列為首要任務，調動了一架空軍直升機以及約180名軍事人員與救援人員。工作人員安裝了兩台抽水機來排出通道中的積水，並使用一條狹窄的軟管輸送氧氣。國防部長埃內斯托·賈斯提尼亞諾搭乘直升機前往現場，並透過軟管與工人通話，力勸他們「堅持下去」，直到救援到來。然而，由於缺乏食物和飲用水，受困的礦工體力正逐漸衰弱。"
+    },
+    {
+     "en": "The extreme weather has affected several other areas in the department of La Paz, including Tipuani and Mapiri, impacting more than 910 families. Officials linked the disaster to El Niño, a natural climate phenomenon where the eastern Pacific Ocean warms up. The system has caused destruction across South America, triggering landslides that killed dozens of people in Peru, fatal flash floods in Ecuador, and widespread displacement along the rising Paraguay River.",
+     "zh": "極端天氣也影響了拉巴斯省的其他幾個地區，包括提普阿尼和馬皮里，波及超過910個家庭。官員將這場災難歸咎於聖嬰現象，這是一種東太平洋海水變暖的自然氣候現象。該系統已在整個南美洲造成破壞，在秘魯引發導致數十人喪生的土石流、在厄瓜多造成致命山洪，並在水位不斷上升的巴拉圭河沿岸引發大規模的流離失所。"
+    }
+   ],
+   "words": 283,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "emergency",
+     "pos": "n.",
+     "zh": "緊急狀況；緊急事件"
+    },
+    {
+     "word": "displace",
+     "pos": "v.",
+     "zh": "使迫離家園；使流離失所"
+    },
+    {
+     "word": "torrential",
+     "pos": "adj.",
+     "zh": "傾盆的；暴雨的"
+    },
+    {
+     "word": "debris",
+     "pos": "n.",
+     "zh": "殘骸；碎片"
+    },
+    {
+     "word": "priority",
+     "pos": "n.",
+     "zh": "首要任務；優先事項"
+    },
+    {
+     "word": "mobilise",
+     "pos": "v.",
+     "zh": "動員；調遣"
+    },
+    {
+     "word": "phenomenon",
+     "pos": "n.",
+     "zh": "現象"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "hang on",
+     "zh": "堅持下去；撐住"
+    },
+    {
+     "phrase": "link sth to sth",
+     "zh": "將某事與某事連結／歸咎於"
+    },
+    {
+     "phrase": "warm up",
+     "zh": "變暖；升溫"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "分詞構句 (Participle Construction)",
+     "explain": "現在分詞短語「carrying...」以逗號與主要子句隔開，形成分詞構句，修飾前面的動作並表示伴隨發生的狀態。",
+     "example": "The floodwaters rushed into the mine's underground tunnel, carrying mud, debris, and tree trunks that blocked the only entrance.",
+     "focus": "carrying mud, debris, and tree trunks"
+    },
+    {
+     "point": "關係代名詞引導的關係子句 (Relative Pronoun Clause)",
+     "explain": "關係代名詞「who」引導形容詞子句，在子句中作主詞，用來修飾先行詞「miners」。",
+     "example": "Local mayor Eustaquio Huayta reported that two workers died and 34 survived out of 36 miners who were trapped.",
+     "focus": "who were trapped"
+    },
+    {
+     "point": "不定詞表目的 (Infinitive of Purpose)",
+     "explain": "不定詞片語「to drain...」在此作副詞修飾動詞「installed」，表示採取該行動的目的為「為了排出積水」。",
+     "example": "Crews installed two pumps to drain water from the tunnel and used a narrow hose to supply oxygen.",
+     "focus": "to drain water from the tunnel"
     }
    ],
    "model": "gemini-flash-latest"
@@ -438,509 +747,7 @@
     }
    ],
    "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "title": "Reactions to new US chip curbs mixed",
-   "title_zh": "對美國新晶片限制措施反應不一",
-   "paragraphs": [
-    {
-     "en": "The United States Congress has passed sweeping legislation to tighten export controls on semiconductors and advanced artificial intelligence (AI) chips. The legislation was approved unanimously by the Senate and by a 331-to-0 vote in the House of Representatives. The measure now awaits a decision from US President Donald Trump, who has a ten-day window to either sign or veto the bill. Republicans and Democrats pushed this package in response to concerns that China had accessed Nvidia Corp's chips and might catch up in the field of AI.",
-     "zh": "美國國會已通過一項全面性的法案，以收緊對半導體和先進人工智慧（AI）晶片的出口管制。該法案在參議院獲得全體一致同意，並在眾議院以331票對0票通過。這項措施目前正等待美國總統川普的決定，他有十天的時間來簽署或否決該法案。共和黨和民主黨人推動這項法案組合，以回應外界對中國已獲取輝達公司（Nvidia Corp）晶片且可能在人工智慧領域迎頭趕上的擔憂。"
-    },
-    {
-     "en": "Taiwan announced that it will comply with the new American export rules. The Ministry of Economic Affairs stated that Taiwanese manufacturers would collaborate with international clients and partners to follow the requirements. The ministry emphasized that Taiwan mainly serves as a contract manufacturer, producing advanced chips based on customer designs without directly selling finished products. In addition, local equipment suppliers primarily create parts and modules rather than handling final system assembly.",
-     "zh": "台灣宣布將遵守美國的新出口規定。經濟部表示，台灣製造商將與國際客戶和合作夥伴攜手合作，以遵循這些要求。經濟部強調，台灣主要扮演晶圓代工的角色，依據客戶的設計生產先進晶片，並不直接參與成品晶片的銷售。此外，台灣本地的設備供應商主要是製造零組件與模組，而非負責最終的系統組裝。"
-    },
-    {
-     "en": "However, European leaders responded with regret. European Council President Antonio Costa argued that the legislation interferes with member states' rights to make autonomous decisions regarding export controls and national security. The rules hit the Netherlands especially hard because it hosts ASML, a leading maker of lithography machines. The company warned that restricting its machine sales and maintenance services in China could put its intellectual property at risk and worsen global semiconductor supply chain disruptions.",
-     "zh": "然而，歐洲領袖對此表達了遺憾。歐洲理事會主席安東尼奧·柯斯塔（Antonio Costa）主張，這項立法干涉了成員國就出口管制和國家安全做出自主決定的權利。這項規定對荷蘭的打擊尤為嚴重，因為荷蘭是微影設備大廠艾司摩爾（ASML）的所在地。該公司警告，限制其在中國的機器銷售與維修服務可能會使其智慧財產面臨風險，並加劇全球半導體供應鏈的中斷。"
-    },
-    {
-     "en": "At the same time, Beijing reacted with anger. The Chinese Ministry of Commerce accused Washington of imposing aggressive barriers on AI cooperation to protect a fleeting technological monopoly. Chinese officials called on the US to stop stretching national security concepts, warning that China would take countermeasures to protect its interests.",
-     "zh": "與此同時，北京方面做出了憤怒的回應。中國商務部指責華盛頓當局在人工智慧合作上設置過激障礙，以維護其短暫的技術壟斷。中國官員呼籲美國停止泛化國家安全概念，並警告中國將採取反制措施來維護自身利益。"
-    }
-   ],
-   "words": 282,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "legislation",
-     "pos": "n.",
-     "zh": "法律；法規"
-    },
-    {
-     "word": "unanimously",
-     "pos": "adv.",
-     "zh": "全體一致地"
-    },
-    {
-     "word": "comply",
-     "pos": "v.",
-     "zh": "遵守；服從"
-    },
-    {
-     "word": "autonomous",
-     "pos": "adj.",
-     "zh": "自主的；自治的"
-    },
-    {
-     "word": "disruption",
-     "pos": "n.",
-     "zh": "中斷；混亂"
-    },
-    {
-     "word": "monopoly",
-     "pos": "n.",
-     "zh": "壟斷；獨占"
-    },
-    {
-     "word": "countermeasure",
-     "pos": "n.",
-     "zh": "反制措施；對策"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "in response to",
-     "zh": "為了回應……"
-    },
-    {
-     "phrase": "comply with",
-     "zh": "遵守……"
-    },
-    {
-     "phrase": "collaborate with",
-     "zh": "與……合作"
-    },
-    {
-     "phrase": "call on",
-     "zh": "呼籲；要求"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "由 be 動詞 was 搭配過去分詞 approved，用來表示該法案「被通過」的被動狀態。",
-     "example": "The legislation was approved unanimously by the Senate and by a 331-to-0 vote in the House of Representatives.",
-     "focus": "was approved"
-    },
-    {
-     "point": "關係代名詞引導的非限定子句 (Non-defining Relative Clause)",
-     "explain": "逗號後由關係代名詞 who 引導非限定子句，用以補充說明先行詞美國總統川普。",
-     "example": "The measure now awaits a decision from US President Donald Trump, who has a ten-day window to either sign or veto the bill.",
-     "focus": ", who has a ten-day window to either sign or veto the bill"
-    },
-    {
-     "point": "不定詞表目的 (Infinitive of Purpose)",
-     "explain": "使用不定詞片語「to protect...」作副詞修飾前面的動作，說明設置障礙的具體目的。",
-     "example": "The Chinese Ministry of Commerce accused Washington of imposing aggressive barriers on AI cooperation to protect a fleeting technological monopoly.",
-     "focus": "to protect a fleeting technological monopoly"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869943",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "title": "Amendments to advance medical decisions pass",
-   "title_zh": "預立醫療決定相關修正案通過",
-   "paragraphs": [
-    {
-     "en": "The Legislative Yuan has approved new amendments concerning advance medical decisions. Under these updated rules, hospitals and physicians are required to respect a patient’s advance choices about their medical care. In addition, family members are strictly forbidden from canceling or altering these important decisions on the patient’s behalf.",
-     "zh": "立法院已通過關於預立醫療決定的新修正案。在這些更新的規定下，醫院和醫師必須尊重病患對其醫療照護所做的預先選擇。此外，嚴格禁止家屬代表病患撤回或更改這些重要決定。"
-    },
-    {
-     "en": "Previously, under the Patient Right to Autonomy Act, doctors were permitted to stop or withhold life-sustaining treatments, as well as artificial nutrition and hydration. This rule applied when an individual faced a terminal illness, fell into an irreversible coma, remained in a permanent vegetative condition, or suffered from severe dementia. The newly revised law replaces the word “may” with “shall,” meaning that honoring these requests is now mandatory rather than optional. Furthermore, lawmakers added individuals who are in a minimally conscious condition to the list of approved medical categories.",
-     "zh": "先前在《病人自主權利法》之下，醫師獲准終止或撤除維持生命治療，以及人工營養與流體餵養。這項規定適用於個人面臨末期疾病、陷入不可逆轉的昏迷、處於永久植物人狀態，或患有極重度失智症的情況。新修訂的法律將「得」字替換為「應」字，這意味著遵從這些要求現在是強制性的，而不再是可選擇的。此外，立法委員也將處於微意識狀態的個體納入經核准的臨床條件清單中。"
-    },
-    {
-     "en": "The legal changes also explain what must happen if medical professionals cannot carry out a patient's wishes due to practical or professional limitations. In such cases, they are obligated to assist in transferring the individual to a different hospital. Moreover, spouses, relatives, and other outside parties are not allowed to interfere with these healthcare choices. To give doctors peace of mind, the amended law confirms that healthcare workers and institutions will not face civil, criminal, or administrative liability for honoring a patient's instructions.",
-     "zh": "這些法律修正也說明了如果醫療專業人員因實務或專業限制而無法執行病患的意願時，必須如何處理。在這種情況下，他們有義務協助將該名個體轉介至另一家醫院。此外，配偶、親屬和其他外部人士不得干涉這些醫療選擇。為了讓醫師安心，修正後的法律確認醫療人員及機構因遵從病患的指示而不會面臨民事、刑事或行政責任。"
-    },
-    {
-     "en": "Finally, medical providers must inform patients who still have the ability to make decisions about their legal rights. When a patient is found to have major injuries, severe illnesses, dementia, or other recognized health problems, doctors must notify them that advance care planning consultations are available. Although the bill was passed after cross-party negotiations in August and an earlier review by a legislative committee last year, it remains unclear when the updated regulations will take effect.",
-     "zh": "最後，醫療提供者必須向仍具備決策能力的病患告知其法定權益。當病患被診斷患有重大傷病、失智症或其他指定的健康狀況時，醫師必須通知他們可以接受預立醫療照護諮商。儘管該法案是在八月的跨黨派協商以及去年立法院委員會的審查之後通過的，但目前尚不清楚這些更新的規定將何時生效。"
-    }
-   ],
-   "words": 296,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "amendment",
-     "pos": "n.",
-     "zh": "修正案"
-    },
-    {
-     "word": "physician",
-     "pos": "n.",
-     "zh": "醫師"
-    },
-    {
-     "word": "mandatory",
-     "pos": "adj.",
-     "zh": "強制的；義務的"
-    },
-    {
-     "word": "limitation",
-     "pos": "n.",
-     "zh": "限制；局限"
-    },
-    {
-     "word": "liability",
-     "pos": "n.",
-     "zh": "法律責任"
-    },
-    {
-     "word": "consultation",
-     "pos": "n.",
-     "zh": "諮商；諮詢"
-    },
-    {
-     "word": "negotiation",
-     "pos": "n.",
-     "zh": "協商；談判"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "on one's behalf",
-     "zh": "代表某人"
-    },
-    {
-     "phrase": "carry out",
-     "zh": "執行；落實"
-    },
-    {
-     "phrase": "interfere with",
-     "zh": "干涉；妨礙"
-    },
-    {
-     "phrase": "take effect",
-     "zh": "生效"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "「被動語態 (Passive Voice)」",
-     "explain": "此處使用「be 動詞 (are) + 過去分詞 (required)」，表示醫院與醫師「被要求」必須遵守病患的預立選擇。",
-     "example": "Under these updated rules, hospitals and physicians are required to respect a patient’s advance choices about their medical care.",
-     "focus": "are required"
-    },
-    {
-     "point": "「關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)」",
-     "explain": "關係代名詞 who 在子句中作主詞，引導形容詞子句修飾前面的先行詞 patients，說明是「仍具備決策能力」的病患。",
-     "example": "Finally, medical providers must inform patients who still have the ability to make decisions about their legal rights.",
-     "focus": "who still have the ability to make decisions"
-    },
-    {
-     "point": "「名詞子句作受詞 (Noun Clause as an Object)」",
-     "explain": "由疑問詞 what 引導的名詞子句作及物動詞 explain 的受詞，表示「必須發生什麼事／該如何處理」。",
-     "example": "The legal changes also explain what must happen if medical professionals cannot carry out a patient's wishes due to practical or professional limitations.",
-     "focus": "what must happen"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
-   "source": "The Guardian",
-   "topic": "Science",
-   "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
-   "title_zh": "SpaceX 的星艦於重返地球時首次完全被捕獲：「再完美不過了」",
-   "paragraphs": [
-    {
-     "en": "On Tuesday, SpaceX achieved a major milestone when its Starship returned from orbit and both parts were caught by the launch pad arms. The successful catch took place in Texas, marking an important step in Elon Musk's goal to make space travel cheaper through fully reusable spacecraft. Although the two sections had landed separately in earlier tests, they had never been retrieved during the same mission before.",
-     "zh": "週二，SpaceX 達成了一項重大里程碑，其星艦（Starship）從軌道返回，且兩個部分皆被發射台的機械臂接住。這次成功的捕獲發生在德州，標誌著伊隆·馬斯克（Elon Musk）透過完全可重複使用太空船降低太空發射成本目標的重要一步。儘管這兩個部分在先前的測試中曾各自降落過，但從未在同一次任務中接連被回收。"
-    },
-    {
-     "en": "The massive 17-story-tall orbiter finished a 22-hour journey around Earth, completing 14 laps. As it re-entered the atmosphere, it moved over the Texas coast, turned upright in midair, and used its engines to land gently into the robotic arms of the launch tower. SpaceX employees celebrated with loud cheers as the spacecraft was secured, especially after an earlier test flight last month had failed to catch the booster.",
-     "zh": "這座高達十七層樓的軌道太空船完成了二十二小時的環繞地球之旅，繞行地球十四圈。當它重新進入大氣層時，飛越德州海岸，在半空中轉為直立，並利用其引擎平穩地降落至發射塔的機器人手臂中。SpaceX 的員工在太空船順利固定時發出狂熱歡呼，特別是在上個月的一次試飛未能接住助推器之後。"
-    },
-    {
-     "en": "Starship is currently considered the most powerful rocket in the world, and this test flight evaluated its durability and agility. Unlike other rockets, such as SpaceX's own Falcon rockets which normally throw away their upper stages after liftoff, Starship is designed to be completely reusable. Praising the historic achievement, SpaceX's Kate Tice stated, \"It could not have been more perfect.\"",
-     "zh": "星艦目前被列為全球威力最強大的火箭，而這次試飛評估了其耐用度與靈活性。不同於其他火箭——例如 SpaceX 自家的獵鷹（Falcon）火箭在發射升空後通常會拋棄上層火箭——星艦被設計為完全可重複使用。為了讚揚這項歷史性成就，SpaceX 的凱特·泰斯（Kate Tice）表示：「It could not have been more perfect.」（再完美不過了。）"
-    },
-    {
-     "en": "This progress is crucial for upcoming space missions. The National Aeronautics and Space Administration (NASA) is counting on Starship to assist in building a lunar base over the coming years, while Musk hopes to send humans to Mars. NASA administrator Jared Isaacman, who watched the launch on Monday, expressed excitement over the company's clear advancement, noting that Starship will be needed for docking practice in Earth orbit next summer.",
-     "zh": "這項進展對於未來的太空任務至關重要。美國國家航空暨太空總署（NASA）正指望星艦在未來幾年內協助建立月球基地，而馬斯克則期望有一天能將人類送上火星。週一出席觀看發射的 NASA 署長賈里德·艾薩克曼（Jared Isaacman）對該公司明顯的進步感到高興，並指出明年夏天在地球軌道進行對接演練時將需要星艦。"
-    }
-   ],
-   "words": 264,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "milestone",
-     "pos": "n.",
-     "zh": "里程碑"
-    },
-    {
-     "word": "reusable",
-     "pos": "adj.",
-     "zh": "可重複使用的"
-    },
-    {
-     "word": "atmosphere",
-     "pos": "n.",
-     "zh": "大氣層"
-    },
-    {
-     "word": "durability",
-     "pos": "n.",
-     "zh": "耐用性，持久耐用"
-    },
-    {
-     "word": "agility",
-     "pos": "n.",
-     "zh": "敏捷度，靈活性"
-    },
-    {
-     "word": "crucial",
-     "pos": "adj.",
-     "zh": "至關重要的，關鍵的"
-    },
-    {
-     "word": "advancement",
-     "pos": "n.",
-     "zh": "進展，前進"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "take place",
-     "zh": "發生，舉行"
-    },
-    {
-     "phrase": "throw away",
-     "zh": "拋棄，扔掉"
-    },
-    {
-     "phrase": "count on",
-     "zh": "指望，依靠"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "由「be 動詞 + 過去分詞」構成，表示主詞星艦是被視為世界上最強大的火箭。",
-     "example": "Starship is currently considered the most powerful rocket in the world, and this test flight evaluated its durability and agility.",
-     "focus": "is currently considered"
-    },
-    {
-     "point": "非限定關係子句 (Non-defining Relative Clause)",
-     "explain": "由逗點隔開的 who 引導關係子句，用來對專有名詞 Jared Isaacman 補充說明背景資訊。",
-     "example": "NASA administrator Jared Isaacman, who watched the launch on Monday, expressed excitement over the company's clear advancement, noting that Starship will be needed for docking practice in Earth orbit next summer.",
-     "focus": ", who watched the launch on Monday,"
-    },
-    {
-     "point": "不定詞作目的 (Infinitive of Purpose)",
-     "explain": "以「to + 原形動詞」表示 NASA 指望星艦所要達成的目的（協助建造基地）。",
-     "example": "The National Aeronautics and Space Administration (NASA) is counting on Starship to assist in building a lunar base over the coming years, while Musk hopes to send humans to Mars.",
-     "focus": "to assist in building a lunar base"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://lite.cnn.com/2026/12/22/sport/ncaa-memo-disputed-athletes-fifth-year",
-   "source": "CNN",
-   "topic": "Sports",
-   "title": "NCAA says new law clears way for disputed athletes to play a fifth year",
-   "title_zh": "NCAA表示新法為有爭議的運動員出賽第五年掃除障礙",
-   "paragraphs": [
-    {
-     "en": "A new federal measure that regulates college sports will permit student-athletes from the 2022 high school graduating class to play for a fifth season. The National Collegiate Athletic Association (NCAA) announced in a memo that this change should settle dozens of ongoing lawsuits. Players will receive official clearance once President Donald Trump signs the measure into law, as long as they follow existing rules regarding professional sports participation.",
-     "zh": "一項規範大學體育運動的新聯邦措施，將允許2022年高中畢業班的學生運動員出賽第五個賽季。全美大學體育協會（NCAA）在一份備忘錄中宣布，這項改變應該能解決數十起正在進行的訴訟。只要球員遵守有關參與職業運動的現行規定，一旦唐納·川普（Donald Trump）總統將該法案簽署生效，他們就將獲得正式許可。"
-    },
-    {
-     "en": "Previously, the Protect College Sports Act copied an age-based rule that granted five seasons of eligibility, but it excluded the class of 2022. This omission led to widespread confusion and multiple court challenges across the country. The disruption became clear when Texas Tech quarterback Thomas Castellanos was temporarily disqualified before a judge reversed the ruling right before a playoff match against Miami. Texas Tech ultimately lost, and Castellanos dropped his lawsuit.",
-     "zh": "先前，《保護大學體育法》（Protect College Sports Act）採納了一項依年齡給予五個賽季參賽資格的規定，但卻排除了2022年畢業班。這項遺漏在全美引發了廣泛的混亂以及多起法院訴訟挑戰。在德州理工大學（Texas Tech）四分衛湯瑪斯·卡斯特拉諾斯（Thomas Castellanos）於對陣邁阿密（Miami）的季後賽前夕暫時被取消資格，隨後法官又在賽前推翻該裁決時，這種混亂情況變得顯而易見。德州理工大學最終輸掉了比賽，卡斯特拉諾斯也撤回了他的訴訟。"
-    },
-    {
-     "en": "The legislation also restricts players to a single transfer during their five-year college careers. Any transfer after the bill becomes law will count as that single allowed move, regardless of past school changes. Several coaches and athletes expressed relief over the update. Kansas guard Tre White welcomed the development, while Kansas coach Bill Self explained that allowing all 2022 graduates to play creates necessary fairness.",
-     "zh": "這項法案還限制球員在五年的大學生涯中只能轉學一次。在該法案成為法律之後的任何轉學，無論過去是否曾更換學校，都將計為那唯一允許的一次轉校。數名教練和運動員對這一最新進展表示鬆了一口氣。堪薩斯大學（Kansas）後衛特雷·懷特（Tre White）對此進展表示歡迎，而堪薩斯大學教練比爾·塞爾夫（Bill Self）則解釋說，允許所有2022年畢業生出賽創造了必要的公平性。"
-    },
-    {
-     "en": "Nevertheless, some figures voiced frustration. UCLA coach Mick Cronin criticized the organization for rewarding programs that ignored guidelines, calling the ongoing drama \"a comedy show and it ain’t over.\" Additionally, the guidance maintains restrictions against athletes who have signed professional contracts. For example, Kansas player Trey Kaufmann-Renn was selected in the NBA draft but never signed a contract, meaning he remains eligible to play under the new rules.",
-     "zh": "儘管如此，一些人士表達了挫折感。加州大學洛杉磯分校（UCLA）教練米克·克羅寧（Mick Cronin）批評該組織獎勵忽視規定的體育計畫，稱持續上演的鬧劇是「一場喜劇表演，而且還沒結束」。此外，該指導方針維持對已簽署職業合約的運動員的限制。例如，堪薩斯大學球員特雷·考夫曼-倫（Trey Kaufmann-Renn）在NBA選秀中被選中，但從未簽署合約，這意味著他在新規定下仍具備出賽資格。"
-    }
-   ],
-   "words": 272,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "regulate",
-     "pos": "v.",
-     "zh": "規範；管理"
-    },
-    {
-     "word": "clearance",
-     "pos": "n.",
-     "zh": "許可；批准"
-    },
-    {
-     "word": "reverse",
-     "pos": "v.",
-     "zh": "推翻；徹底改變"
-    },
-    {
-     "word": "restrict",
-     "pos": "v.",
-     "zh": "限制；約束"
-    },
-    {
-     "word": "frustration",
-     "pos": "n.",
-     "zh": "挫折；不滿"
-    },
-    {
-     "word": "eligible",
-     "pos": "adj.",
-     "zh": "具備資格的；合格的"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "sign into law",
-     "zh": "簽署……使其生效成為法律"
-    },
-    {
-     "phrase": "lead to",
-     "zh": "導致；引起"
-    },
-    {
-     "phrase": "regardless of",
-     "zh": "不管；無論"
-    },
-    {
-     "phrase": "express relief",
-     "zh": "表示鬆了一口氣"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "關係代名詞引導的形容詞子句 (Relative clause introduced by a relative pronoun)",
-     "explain": "關係代名詞 that 在此指代先行詞 measure，並在關係子句中擔任主詞，用來修飾該名詞。",
-     "example": "A new federal measure that regulates college sports will permit student-athletes from the 2022 high school graduating class to play for a fifth season.",
-     "focus": "that regulates college sports"
-    },
-    {
-     "point": "分詞構句 (Participle construction)",
-     "explain": "逗號後使用現在分詞 calling 引導分詞構句，修飾主詞 Mick Cronin 伴隨發生的動作與言論。",
-     "example": "UCLA coach Mick Cronin criticized the organization for rewarding programs that ignored guidelines, calling the ongoing drama \"a comedy show and it ain’t over.\"",
-     "focus": "calling the ongoing drama \"a comedy show and it ain’t over.\""
-    },
-    {
-     "point": "條件副詞子句中的連接詞 (Subordinating conjunction of condition)",
-     "explain": "連接詞片語 as long as 意為「只要」，在此引導條件副詞子句，說明球員獲得資格的前提。",
-     "example": "Players will receive official clearance once President Donald Trump signs the measure into law, as long as they follow existing rules regarding professional sports participation.",
-     "focus": "as long as"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Education",
-   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-   "title_zh": "在大學展開調查後 劍橋大學校監否認對學生有不當行為",
-   "paragraphs": [
-    {
-     "en": "The University of Cambridge has announced that its chancellor, Lord Chris Smith, has temporarily stepped aside from his duties following serious allegations. The university confirmed that it had been examining accusations of inappropriate staff-student relationships during his time as the master of Pembroke College. Lord Smith, who previously served as a British government cabinet minister, held the college leadership position from 2015 to 2025 before taking on the role of chancellor.",
-     "zh": "劍橋大學已宣布，其校監克里斯·史密斯勛爵（Lord Chris Smith）在面臨嚴重指控後，已暫時卸下其職務。該大學證實，先前一直在調查他在擔任彭布羅克學院（Pembroke College）院長期間，涉及教職員與學生之間不當關係的指控。曾擔任英國內閣大臣的史密斯勛爵在接任校監一職之前，曾於 2015 年至 2025 年間擔任該學院的領導職務。"
-    },
-    {
-     "en": "In response to the claims, the 75-year-old chancellor stated that he denied misconduct \"in the strongest terms.\" He admitted that he shared a consensual kiss with an adult postgraduate student in 2018, which he remembered was initiated by the student. Although he expressed regret over this lapse in judgment, he argued that this past incident does not affect his ability to serve the university or justify any attempts to remove him.",
-     "zh": "針對這些指控，這位 75 歲的校監表示他「以最強烈的措辭」否認有不當行為。他承認自己曾在 2018 年與一名成年研究生有過合意的親吻，而據他的回憶，這是由該名學生主動發起的。儘管他對這次判斷失誤表達了悔意，但他主張這一過往事件並不影響他為大學服務的能力，也不能成為將他免職的合理理由。"
-    },
-    {
-     "en": "Complaints regarding Lord Smith's behavior were first received in April, prompting Pembroke College and the university to appoint an independent senior lawyer to lead an investigation. The formal inquiry reported its findings in October. However, Lord Smith is now actively challenging the university's disciplinary process. He also argued that the university was acting unfairly after facing intense public criticism over a separate controversy involving another academic who recently died.",
-     "zh": "有關史密斯勛爵行為的投訴於四月首次被受理，促使彭布羅克學院與劍橋大學委任一名獨立資深律師主持調查。這項正式調查於十月回報了調查結果。然而，史密斯勛爵目前正積極對大學的處分程序提出質疑。他還辯稱，大學在歷經另一位近期離世學者的爭議並面臨強烈公眾批評後，正以不公的方式行事。"
-    },
-    {
-     "en": "Cambridge regulations stress that close personal relationships between university staff and students create severe risks due to the imbalance of power and authority. Additionally, all universities across England have a legal duty to prevent potential abuse of power. Cambridge itself consists of 31 semi-autonomous colleges, and some college leaders have pointed out that this fragmented system makes central oversight difficult when serious leadership controversies arise.",
-     "zh": "劍橋大學的規定強調，教職員與學生之間的親密個人關係會因權力與威信的不對等而帶來嚴重風險。此外，全英格蘭的所有大學皆負有防止濫用權力的法律義務。劍橋大學本身由 31 所半自治學院組成，部分學院領導人指出，這種分散的體制使得在發生嚴重的領導爭議時，中央難以進行有效監督。"
-    }
-   ],
-   "words": 276,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "allegation",
-     "pos": "n.",
-     "zh": "指控；指稱"
-    },
-    {
-     "word": "misconduct",
-     "pos": "n.",
-     "zh": "不當行為；失職"
-    },
-    {
-     "word": "consensual",
-     "pos": "adj.",
-     "zh": "經雙方同意的；合意的"
-    },
-    {
-     "word": "inquiry",
-     "pos": "n.",
-     "zh": "調查；審查"
-    },
-    {
-     "word": "controversy",
-     "pos": "n.",
-     "zh": "爭議"
-    },
-    {
-     "word": "regulation",
-     "pos": "n.",
-     "zh": "規定；法規"
-    },
-    {
-     "word": "oversight",
-     "pos": "n.",
-     "zh": "監督；督導"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "step aside from",
-     "zh": "暫時退出；辭去"
-    },
-    {
-     "phrase": "lapse in judgment",
-     "zh": "判斷上的失誤"
-    },
-    {
-     "phrase": "point out",
-     "zh": "指出"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "過去完成進行式 (Past Perfect Continuous Tense)",
-     "explain": "由「had been + V-ing」構成，用來表示在過去某個特定事件或時間點發生前，就已經持續進行了一段時間的動作。",
-     "example": "The university confirmed that it had been examining accusations of inappropriate staff-student relationships during his time as the master of Pembroke College.",
-     "focus": "had been examining"
-    },
-    {
-     "point": "非限定關係子句 (Non-restrictive Relative Clause)",
-     "explain": "使用逗號隔開關係代名詞 who 引導的子句，為先行詞 Lord Smith 提供補充說明而非必要限定。",
-     "example": "Lord Smith, who previously served as a British government cabinet minister, held the college leadership position from 2015 to 2025 before taking on the role of chancellor.",
-     "focus": ", who previously served as a British government cabinet minister,"
-    },
-    {
-     "point": "不定詞表目的 (Infinitive of Purpose)",
-     "explain": "句中的「to lead」為不定詞結構，用來說明委任資深律師的具體「目的」。",
-     "example": "Complaints regarding Lord Smith's behavior were first received in April, prompting Pembroke College and the university to appoint an independent senior lawyer to lead an investigation.",
-     "focus": "to lead an investigation"
-    }
-   ],
-   "model": "gemini-flash-latest"
   }
  ],
- "lessonsDate": "2026-12-23"
+ "lessonsDate": "2026-12-24"
 }
