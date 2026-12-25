@@ -1,45 +1,189 @@
 {
- "updated": "2026-12-24T01:51:15Z",
+ "updated": "2026-12-25T01:45:22Z",
  "items": [
   {
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "source": "BBC",
    "topic": "Science",
-   "date": "2026-12-24T01:46:12Z"
+   "date": "2026-12-25T01:21:15Z"
   },
   {
-   "title": "Bill to double NSF passes committee",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870009",
+   "title": "Lai calls for ‘peace through strength’",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870059",
    "summary": "",
    "source": "Taipei Times",
    "topic": "Taiwan",
-   "date": "2026-12-24T00:00:00Z"
+   "date": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "NT$10,000 cash handout to begin Jan. 26",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870010",
+   "title": "US House panel touts Taiwan’s strategic role",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870060",
    "summary": "",
    "source": "Taipei Times",
    "topic": "Taiwan",
-   "date": "2026-12-24T00:00:00Z"
+   "date": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Washington urges humanitarian parole for HK’s Jimmy Lai",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870011",
+   "title": "US, China agree to extend trade truce, despite tensions",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870061",
    "summary": "",
    "source": "Taipei Times",
    "topic": "Taiwan",
-   "date": "2026-12-24T00:00:00Z"
+   "date": "2026-12-25T00:00:00Z"
   },
   {
-   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+   "summary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-24T22:41:50Z"
+  },
+  {
+   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
+   "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-24T22:02:12Z"
+  },
+  {
+   "title": "A new dinosaur discovery adds a piece to the evolutionary puzzle",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6083885/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle",
+   "summary": "Researchers at Johns Hopkins University have found a new dinosaur that sheds new light on the link between the prehistoric creatures and birds.",
+   "source": "NPR",
+   "topic": "Science",
+   "date": "2026-12-24T21:58:10Z"
+  },
+  {
+   "title": "BBC Inside Science",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
+   "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-24T21:00:00Z"
+  },
+  {
+   "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+   "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+   "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-24T19:00:31Z"
+  },
+  {
+   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+   "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+   "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-24T17:00:28Z"
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-24T16:40:54Z"
+  },
+  {
+   "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+   "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-24T15:00:27Z"
+  },
+  {
+   "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+   "link": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+   "summary": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawful The UK government is facing legal action over a decision to remove almost all brownfield housing sites from…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-24T14:00:26Z"
+  },
+  {
+   "title": "Time travel is possible. Here’s how – podcast",
+   "link": "https://www.theguardian.com/australia-news/audio/2026/dec/25/time-travel-is-possible-heres-how-full-story-podcast",
+   "summary": "Jim Al-Khalili is a professor of theoretical physics, author and broadcaster. This year he will give the prestigious Royal Institution Christmas lectures, in which he will be investigating the awe-inspiring science of…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-24T14:00:25Z"
+  },
+  {
+   "title": "Trump administration to scrap rules around preventing methane emissions",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+   "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane,…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-24T13:00:25Z"
+  },
+  {
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-24T12:52:12Z"
+  },
+  {
+   "title": "Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure",
+   "link": "https://lite.cnn.com/2026/12/24/science/spacewalk-iss-cooling-loop-repair",
+   "summary": "",
+   "source": "CNN",
    "topic": "Science",
-   "date": "2026-12-23T23:54:02Z"
+   "date": "2026-12-24T12:00:00Z"
+  },
+  {
+   "title": "A new restriction on international athletes is sending shock waves through college sports. Its effects could crush some teams",
+   "link": "https://lite.cnn.com/2026/12/24/sport/international-athletes-college-sports",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-24T12:00:00Z"
+  },
+  {
+   "title": "AI helped discover a hidden world in our solar system. It may be just the beginning",
+   "link": "https://lite.cnn.com/2026/12/24/science/ai-astronomy-dwarf-planet-discovery",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Science",
+   "date": "2026-12-24T12:00:00Z"
+  },
+  {
+   "title": "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary",
+   "link": "https://lite.cnn.com/2026/12/24/health/rfk-calendar-kff-health-news",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Health",
+   "date": "2026-12-24T12:00:00Z"
+  },
+  {
+   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+   "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the…",
+   "source": "NPR",
+   "topic": "Science",
+   "date": "2026-12-24T10:01:00Z"
+  },
+  {
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-24T10:00:00Z"
+  },
+  {
+   "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
+   "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-24T09:47:59Z"
   },
   {
    "title": "AI agents planned their 'wedding' — can we call them conscious?",
@@ -50,60 +194,12 @@
    "date": "2026-12-23T23:12:34Z"
   },
   {
-   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-23T22:46:32Z"
-  },
-  {
-   "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-   "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event over the holiday weekend, with the potential for…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-23T21:46:48Z"
-  },
-  {
-   "title": "The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/23/the-guardian-view-on-the-star-of-bethlehem-modern-humanity-needs-its-guiding-lights-too",
-   "summary": "A study has concluded that the astronomy in the gospel of Matthew does not stand up to scientific scrutiny. There is, though, a bigger picture to consider For followers of astronomy and celestial matters in general, it…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-23T18:30:39Z"
-  },
-  {
    "title": "Primary school placed in special measures over safeguarding concerns",
    "link": "https://www.bbc.co.uk/news/articles/c8044pg2lnrwo?at_medium=RSS&at_campaign=rss",
    "summary": "Estyn found inconsistency in teaching and pupil support at Ysgol Gymraeg Mornant in Holywell.",
    "source": "BBC",
    "topic": "Education",
    "date": "2026-12-23T17:06:07Z"
-  },
-  {
-   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-23T15:37:13Z"
-  },
-  {
-   "title": "Mistletoe claims world record for largest genome ever assembled",
-   "link": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
-   "summary": "Scientists reconstruct 94bn DNA base pairs of parasitic plant, about 30 times bigger than the human genome A distracting thought for those dragged under the mistletoe this Christmas: the hemiparasitic shrub has taken…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-23T13:20:10Z"
-  },
-  {
-   "title": "Severe weather threatens busy US holiday travel",
-   "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-   "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-23T12:54:11Z"
   },
   {
    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -114,19 +210,19 @@
    "date": "2026-12-23T12:36:17Z"
   },
   {
-   "title": "US finalizes policy easing curbs on compounding of unapproved peptides",
-   "link": "https://lite.cnn.com/2026/12/23/health/hhs-eases-peptide-regulation",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Health",
-   "date": "2026-12-23T12:00:00Z"
-  },
-  {
    "title": "US and China extend trade truce by another six months",
    "link": "https://lite.cnn.com/2026/12/23/business/us-china-extend-trade-truce",
    "summary": "",
    "source": "CNN",
    "topic": "Business",
+   "date": "2026-12-23T12:00:00Z"
+  },
+  {
+   "title": "US finalizes policy easing curbs on compounding of unapproved peptides",
+   "link": "https://lite.cnn.com/2026/12/23/health/hhs-eases-peptide-regulation",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Health",
    "date": "2026-12-23T12:00:00Z"
   },
   {
@@ -138,210 +234,312 @@
    "date": "2026-12-23T12:00:00Z"
   },
   {
-   "title": "The strange intimacy of celebrity estate sales, from Diane Keaton’s nail clippers to Freddie Mercury’s mustache comb",
-   "link": "https://lite.cnn.com/2026/12/23/style/celebrity-estate-sales-success-scli-intl",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Culture",
-   "date": "2026-12-23T12:00:00Z"
-  },
-  {
    "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
    "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
    "source": "NPR",
    "topic": "Health",
    "date": "2026-12-23T11:41:34Z"
-  },
-  {
-   "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-   "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-23T10:00:00Z"
-  },
-  {
-   "title": "Women are becoming grandmothers later. What that means for families",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
-   "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-23T10:00:00Z"
-  },
-  {
-   "title": "Trump upended education in America. What can a new Congress do about it?",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
-   "source": "NPR",
-   "topic": "Education",
-   "date": "2026-12-23T10:00:00Z"
-  },
-  {
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-23T09:57:01Z"
-  },
-  {
-   "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-   "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-23T09:40:59Z"
-  },
-  {
-   "title": "Pupils discover the joy of a screen-free Christmas past",
-   "link": "https://www.bbc.co.uk/news/articles/cwq6en2jpnvzo?at_medium=RSS&at_campaign=rss",
-   "summary": "The children attend St Joseph's Primary School in the city, one of many local schools taking part in the annual event.",
-   "source": "BBC",
-   "topic": "Education",
-   "date": "2026-12-23T06:10:10Z"
-  },
-  {
-   "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
-   "link": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-   "summary": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions It was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a pre-rolled joint…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-23T06:00:25Z"
-  },
-  {
-   "title": "As AI songs get better, it's harder to tell what's real and what's not",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
-   "summary": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-22T23:18:24Z"
-  },
-  {
-   "title": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme",
-   "link": "https://lite.cnn.com/2026/12/22/sport/bucks-fire-jon-horst",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-12-22T12:00:00Z"
-  },
-  {
-   "title": "NBA awards expansion franchise to Las Vegas",
-   "link": "https://lite.cnn.com/2026/12/22/sport/las-vegas-awarded-nba-franchise",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-12-22T12:00:00Z"
-  },
-  {
-   "title": "CDC estimates it will take three to seven years for US to regain measles elimination status",
-   "link": "https://lite.cnn.com/2026/12/22/health/measles-elimination-plan",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Health",
-   "date": "2026-12-22T12:00:00Z"
   }
  ],
  "lessons": [
   {
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "topic": "Science",
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "title_zh": "聖誕節前最繁忙出行日：惡劣天氣橫掃美國",
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "title_zh": "平安夜風暴為全美帶來航班混亂與洪水警報",
    "paragraphs": [
     {
-     "en": "Severe storms are moving across large parts of the United States, throwing holiday plans into turmoil for millions of travelers. Wednesday was anticipated to be one of the busiest travel periods of the year. According to the Federal Aviation Administration (FAA), airlines scheduled more than 305,000 flights between December 21 and 27, with Wednesday alone accounting for 49,297 flights. Unfortunately, bad weather has severely disrupted transportation, causing more than 9,000 flights to be delayed or cancelled nationwide.",
-     "zh": "劇烈的暴風雨正橫掃美國大片地區，使數百萬名旅客的假期計畫陷入混亂。星期三原本預計是一年中交通最繁忙的時期之一。根據美國聯邦航空總署（FAA）的資料，各航空公司在12月21日至27日期間排定了超過30萬5千個航班，光是星期三就佔了4萬9,297個航班。不幸的是，惡劣天氣嚴重擾亂了交通，導致全美有9,000多個航班延誤或取消。"
+     "en": "Severe winter storms hit the United States right before Christmas, creating massive disruptions for holiday travellers. More than 1,200 flights across the nation were cancelled on Thursday, while over 6,800 experienced delays according to FlightAware. High winds forced major East Coast transportation hubs, such as John F Kennedy International Airport and Newark Liberty International, to halt departing flights.",
+     "zh": "聖誕節前夕，嚴重的冬季風暴重創美國，為假期旅客帶來巨大混亂。根據航況追蹤網站 FlightAware 的資料，週四全美有超過 1,200 架次航班遭到取消，超過 6,800 架次延誤。強風迫使美東的主要交通樞紐暫停起飛航班，例如紐約的甘迺迪國際機場與紐澤西州的紐華克自由國際機場。"
     },
     {
-     "en": "Different regions are dealing with varied types of extreme conditions. In the central US, blizzard warnings took effect, and heavy snowfall forced authorities to shut down major highways in Minnesota and Iowa. Meanwhile, southern states faced severe risks of tornadoes and sudden flash floods. In eastern Texas, a violent tornado struck a paper mill, killing a female worker and hurting several others. In Alabama, emergency workers successfully pulled three individuals from rising creek waters.",
-     "zh": "不同地區正在應對各種不同類型的極端狀況。在美國中部，暴風雪警報生效，大雪迫使當局封閉了明尼蘇達州和愛荷華州的主要公路。在此同時，南部各州則面臨龍捲風和突發性暴洪的嚴重威脅。在德州東部，一場猛烈的龍捲風襲擊了一家造紙廠，造成一名女員工喪生並導致其他數人受傷。在阿拉巴馬州，緊急救援人員成功將三人從小溪暴漲的水中救出。"
+     "en": "Meanwhile, the National Weather Service (NWS) issued flood advisories for parts of the eastern US, including flash flood alerts in Connecticut. The severe weather cut electricity to roughly 185,000 homes and businesses, with Connecticut, Maine, and New York suffering the most outages. New York Governor Kathy Hochul urged residents to keep flashlights handy and phones charged as emergency crews worked through the night. In New York City, heavy rain flooded coastal streets in Queens, prompting officials to warn basement residents to move to higher ground.",
+     "zh": "與此同時，美國國家氣象局（NWS）對美國東部部分地區發布了洪水警報，包括康乃狄克州的暴洪警報。惡劣的天氣切斷了約 18 萬 5,000 戶家庭和商家的電力，其中康乃狄克州、緬因州和紐約州的停電災情最為嚴重。紐約州長凱西‧霍楚（Kathy Hochul）呼籲居民備妥手電筒並將手機充飽電，因為緊急應變人員正徹夜工作。在紐約市，大雨淹沒了皇后區的沿海街道，促使官員警告地下室住戶搬移到較高的樓層。"
     },
     {
-     "en": "Along the East Coast, strong winds and heavy rainfall prompted New Jersey Governor Mikie Sherrill to declare a state of emergency. Forecasters warned that nearly 40 states would feel the impact of this widespread storm system. Zach Taylor, a meteorologist at the National Weather Service (NWS), explained that warm air from the Gulf is colliding with cold air rushing behind it, creating blizzard conditions on one side and fierce thunderstorms on the other.",
-     "zh": "沿著東海岸，強風和大雨促使紐澤西州州長米基·謝麗爾（Mikie Sherrill）宣布進入緊急狀態。氣象預報員警告，近40個州將感受到這個範圍廣大的暴風系統的衝擊。美國國家氣象局（NWS）氣象學家查克·泰勒（Zach Taylor）解釋，來自墨西哥灣的暖空氣正與後方疾馳而來的冷空氣碰撞，在一側造成暴風雪天氣，而在另一側則引發猛烈雷雨。"
+     "en": "According to NWS meteorologist Zach Taylor, the country was hit by an unusual two-sided storm system. Warm, moist air moving up from the Gulf of Mexico collided with freezing air behind it. Taylor explained that \"competing air masses are causing all this weather,\" which triggered snowstorms in some regions and heavy downpours in others.",
+     "zh": "根據國家氣象局氣象學家柴克‧泰勒（Zach Taylor）的說法，美國遭受了一場罕見的雙面風暴系統襲擊。從墨西哥灣北上的溫暖潮濕空氣與尾隨其後的酷寒冷空氣相撞。泰勒解釋說，「相互競爭的氣團引發了所有這些天氣」，這導致某些地區出現暴風雪，而其他地區則降下豪雨。"
     },
     {
-     "en": "With conditions worsening, several major airlines have allowed passengers to change their travel itineraries without regular penalties. Transport Secretary Sean Duffy advised people to prepare carefully and remain courteous during long waits. As extreme weather patterns become more frequent due to global climate change, travelers are urged to monitor their flight updates before leaving home.",
-     "zh": "隨著情況惡化，幾家主要航空公司已允許乘客更改旅遊行程而無需支付常規罰款。交通部長肖恩·達菲（Sean Duffy）建議民眾在漫長等待期間做好周全準備並保持禮貌。由於全球氣候變遷使極端天氣型態變得更加頻繁，當局敦促旅客在出門前確認最新航班動態。"
+     "en": "Ground travel and airport operations elsewhere also faced icy conditions. At Minneapolis-St Paul Airport, a Delta Air Lines flight carrying 190 passengers slid off an icy taxiway, though airport spokesperson John Welbes confirmed that no one was injured. Despite the dangerous conditions, the American Automobile Association (AAA) estimated that over 121 million Americans planned to journey at least 50 miles away from home during the holiday season.",
+     "zh": "其他地區的陸地交通和機場營運也面臨結冰路況。在明尼亞波利斯-聖保羅國際機場，一架載有 190 名乘客的達美航空（Delta Air Lines）班機滑出結冰的滑行道，不過機場發言人約翰‧威爾比斯（John Welbes）證實無人受傷。儘管路況危險，美國汽車協會（AAA）仍估計在假期期間，將有超過 1.21 億美國人計畫離家旅行至少 50 英里（約 80 公里）。"
+    },
+    {
+     "en": "The harsh weather system also moved into Canada. Environment Canada issued orange-level storm warnings for multiple provinces, including Ontario, British Columbia, and Quebec. These severe warnings meant the weather could cause serious destruction, bringing heavy snow, coastal flooding, and strong wind gusts of up to 90 kilometres per hour near the Great Lakes.",
+     "zh": "這場嚴峻的天氣系統也延伸進入加拿大。加拿大環境部（Environment Canada）對包括安大略省、卑詩省和魁北克省在內的多個省份發布了橘色等級的風暴警報。這些嚴重的警報意味著天氣可能造成重大破壞，在五大湖附近帶來大雪、沿海洪水以及時速高達 90 公里的強勁陣風。"
     }
    ],
-   "words": 279,
+   "words": 317,
    "v": 2,
    "vocab": [
     {
-     "word": "turmoil",
+     "word": "disruption",
      "pos": "n.",
-     "zh": "混亂；騷亂"
+     "zh": "中斷；混亂"
     },
     {
-     "word": "anticipate",
-     "pos": "v.",
-     "zh": "預期；預料"
+     "word": "advisory",
+     "pos": "n.",
+     "zh": "警報；公告"
     },
     {
-     "word": "disrupt",
-     "pos": "v.",
-     "zh": "擾亂；中斷"
-    },
-    {
-     "word": "violent",
-     "pos": "adj.",
-     "zh": "猛烈的；狂暴的"
-    },
-    {
-     "word": "widespread",
-     "pos": "adj.",
-     "zh": "廣泛的；遍及各處的"
+     "word": "outage",
+     "pos": "n.",
+     "zh": "斷電；停電"
     },
     {
      "word": "collide",
      "pos": "v.",
-     "zh": "碰撞；衝突"
+     "zh": "碰撞；牴觸"
     },
     {
-     "word": "penalty",
+     "word": "meteorologist",
      "pos": "n.",
-     "zh": "罰金；處罰"
+     "zh": "氣象學家"
+    },
+    {
+     "word": "destruction",
+     "pos": "n.",
+     "zh": "破壞；毀壞"
+    },
+    {
+     "word": "passenger",
+     "pos": "n.",
+     "zh": "乘客"
     }
    ],
    "phrases": [
     {
-     "phrase": "deal with",
-     "zh": "處理；應對"
+     "phrase": "keep sth handy",
+     "zh": "將某物備在手邊（隨手可得處）"
     },
     {
-     "phrase": "take effect",
-     "zh": "生效；起作用"
-    },
-    {
-     "phrase": "shut down",
-     "zh": "關閉；停閉"
-    },
-    {
-     "phrase": "due to",
-     "zh": "由於；因為"
+     "phrase": "work through the night",
+     "zh": "徹夜工作"
     }
    ],
    "grammar": [
     {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "由「be 動詞 were + 過去分詞 cancelled」構成，表示全美超過一千架次的航班「被取消」。",
+     "example": "More than 1,200 flights across the nation were cancelled on Thursday, while over 6,800 experienced delays according to FlightAware.",
+     "focus": "were cancelled"
+    },
+    {
      "point": "分詞構句 (Participle Construction)",
-     "explain": "由逗號引導現在分詞短語，表示前面兩股冷暖氣團碰撞後所伴隨產生的結果。",
-     "example": "Zach Taylor, a meteorologist at the National Weather Service (NWS), explained that warm air from the Gulf is colliding with cold air rushing behind it, creating blizzard conditions on one side and fierce thunderstorms on the other.",
-     "focus": ", creating blizzard conditions on one side and fierce thunderstorms on the other"
+     "explain": "逗號後使用現在分詞片語 prompting...，省略了連接詞與主詞，表示前面豪雨淹水所伴隨帶來的結果。",
+     "example": "In New York City, heavy rain flooded coastal streets in Queens, prompting officials to warn basement residents to move to higher ground.",
+     "focus": "prompting officials to warn"
     },
     {
-     "point": "名詞子句作受詞 (Noun Clause as Object)",
-     "explain": "連接詞 that 引導一個具有完整結構的子句，在句中作為主要動詞 warned 的受詞。",
-     "example": "Forecasters warned that nearly 40 states would feel the impact of this widespread storm system.",
-     "focus": "that nearly 40 states would feel the impact of this widespread storm system"
+     "point": "非限定關係子句 (Non-defining Relative Clause)",
+     "explain": "逗號後使用關係代名詞 which 代替前方整句所提到的氣團競爭現象，補充說明其引發的氣候影響。",
+     "example": "Taylor explained that \"competing air masses are causing all this weather,\" which triggered snowstorms in some regions and heavy downpours in others.",
+     "focus": "which triggered"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870059",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "title": "Lai calls for ‘peace through strength’",
+   "title_zh": "賴清德呼籲「靠實力達成和平」",
+   "paragraphs": [
+    {
+     "en": "President William Lai visited an army base in southern Taiwan to observe a joint military exercise. During his trip to Pingtung County, he emphasized the idea of \"peace through strength.\" The live-fire assessment brought together the army, navy, and air force as part of the Lien Yung exercises, which lasted for over a week.",
+     "zh": "賴清德總統視察了台灣南部的一處陸軍基地，以校閱一場聯合軍事演習。在前往屏東縣的行程中，他強調了「靠實力達成和平」的理念。這場實彈測考集結了陸海空三軍，為期超過一週，是聯勇操演的一部分。"
     },
     {
-     "point": "with 附帶狀態結構 (With + Noun + Participle)",
-     "explain": "介系詞 With 搭配名詞受詞 conditions 以及現在分詞 worsening，用來描繪情勢正在惡化的伴隨狀態。",
-     "example": "With conditions worsening, several major airlines have allowed passengers to change their travel itineraries without regular penalties.",
-     "focus": "With conditions worsening"
+     "en": "Lai’s visit happened while Chinese military aircraft were conducting patrols near Taiwan. Officials detected dozens of Chinese warplanes flying around the island over two days, with many crossing the median line of the Taiwan Strait. In response to these regional pressures, Lai stated that continuous training is necessary to safeguard the nation's sovereignty. He also stressed that repeated drills help different military branches cooperate smoothly during emergency situations.",
+     "zh": "賴總統的視察正值中國軍機在台灣周邊進行巡邏之際。官員在兩天內偵獲數十架中國戰機在台灣周邊飛行，其中有多架越過台灣海峽中線。為了應對這些區域壓力，賴總統表示，持續的訓練對於捍衛國家主權是必要的。他亦強調，反覆的演練有助於不同軍種在緊急時刻順利協同作戰。"
+    },
+    {
+     "en": "The assessment featured advanced military equipment and simulated realistic combat conditions. Taiwan’s newly acquired M1A2T tanks fired 118 rounds and hit their targets with high precision. In addition, uncrewed aerial vehicles performed battlefield reconnaissance before fighter jets dropped bombs and a naval ship provided simulated support. Mechanized infantry also deployed Clouded Leopard armored vehicles to fight enemy targets while another unit offered cover fire.",
+     "zh": "此項測考展現了先進的軍事裝備，並模擬了逼真的作戰情境。台灣新獲得的M1A2T戰車射擊了118發砲彈，並精準擊中目標。此外，無人飛行載具先進行了戰場偵察，隨後戰鬥機投擲炸彈，海軍艦艇則提供模擬火力支援。機械化步兵亦出動雲豹裝甲車攻擊敵方目標，同時另一支分隊則提供掩護火力。"
+    },
+    {
+     "en": "In the final stage of the drill, fighter jets and attack helicopters carried out simulated strikes while ground troops crossed a river. Military officials plan to complete training for the 584th Combined Arms Brigade by the second quarter of next year. By that time, another brigade will also finish its preparation, allowing all 108 newly purchased American tanks to reach full operational capability.",
+     "zh": "在演習的最後階段，戰鬥機與攻擊直升機實施模擬空襲，同時地面部隊進行渡河。軍方官員計畫在明年第二季完成裝甲584旅的整合訓練。屆時，另一支旅級部隊也將完成準備，讓這批共108輛新購的美製戰車具備完全作戰能力。"
+    }
+   ],
+   "words": 249,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "assessment",
+     "pos": "n.",
+     "zh": "評估；測考"
+    },
+    {
+     "word": "patrol",
+     "pos": "n.",
+     "zh": "巡邏"
+    },
+    {
+     "word": "safeguard",
+     "pos": "v.",
+     "zh": "捍衛；維護"
+    },
+    {
+     "word": "sovereignty",
+     "pos": "n.",
+     "zh": "主權"
+    },
+    {
+     "word": "precision",
+     "pos": "n.",
+     "zh": "精準；精確"
+    },
+    {
+     "word": "reconnaissance",
+     "pos": "n.",
+     "zh": "偵察"
+    },
+    {
+     "word": "infantry",
+     "pos": "n.",
+     "zh": "步兵"
+    },
+    {
+     "word": "capability",
+     "pos": "n.",
+     "zh": "能力；戰力"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "bring together",
+     "zh": "集結；召集"
+    },
+    {
+     "phrase": "in response to",
+     "zh": "為了因應……；作為對……的回應"
+    },
+    {
+     "phrase": "carry out",
+     "zh": "執行；進行"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "不定詞當目的副詞 (Infinitive of Purpose)",
+     "explain": "動詞不定詞片語「to observe...」在句中修飾主要子句，用來說明賴總統造訪基地的目的。",
+     "example": "President William Lai visited an army base in southern Taiwan to observe a joint military exercise.",
+     "focus": "to observe a joint military exercise"
+    },
+    {
+     "point": "非限定關係子句 (Non-defining Relative Clause)",
+     "explain": "逗號後由關係代名詞「which」引導非限定關係子句，補充說明前面的聯勇操演。",
+     "example": "The live-fire assessment brought together the army, navy, and air force as part of the Lien Yung exercises, which lasted for over a week.",
+     "focus": ", which lasted for over a week"
+    },
+    {
+     "point": "現在分詞當受詞補語 (Present Participle as Object Complement)",
+     "explain": "感官動詞「detected」後接受詞「warplanes」，並用現在分詞「flying」表示該受詞正在進行的主動動作。",
+     "example": "Officials detected dozens of Chinese warplanes flying around the island over two days, with many crossing the median line of the Taiwan Strait.",
+     "focus": "flying around the island"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "title_zh": "我在聖誕島與一億隻螃蟹一起度過聖誕節",
+   "paragraphs": [
+    {
+     "en": "While many people celebrate Christmas at home with family, Charlotte Wilson is having a very different holiday. The 28-year-old British researcher from Colchester in Essex has travelled about 7,000 miles away to Christmas Island, a remote island located in the Indian Ocean. Instead of opening presents around a decorated tree, she plans to wake up as early as 4:00 a.m. surrounded by as many as 100 million crabs.",
+     "zh": "當許多人與家人在家慶祝聖誕節時，夏綠蒂·威爾森（Charlotte Wilson）卻度過了一個截然不同的假期。這位來自艾塞克斯郡科徹斯特的二十八歲英國研究人員，前往約七千英里外的聖誕島，這是一座位於印度洋的偏遠島嶼。她沒有在裝飾過的聖誕樹旁拆禮物，而是打算早在清晨四點就起床，身邊有多達一億隻螃蟹陪伴。"
+    },
+    {
+     "en": "Charlotte works as a researcher for the Scottish Association for Marine Science (SAMS). She completed her preparatory tasks in Scotland before heading to the island. She is studying the unique red crabs, which live nowhere else in the world. Although these creatures have adapted to life on land, their offspring still need ocean water to survive. Consequently, every year they undertake a long journey of several kilometres from the island's interior to the coast to complete their breeding cycle.",
+     "zh": "夏綠蒂在蘇格蘭海洋科學協會（SAMS）擔任研究員。在前往該島之前，她在蘇格蘭完成了預備工作。她正在研究這些獨特的紅蟹，牠們在世界上其他任何地方都找不到。雖然這些生物已經適應了陸地生活，但牠們的幼體仍然需要海水才能生存。因此，牠們每年都會從島嶼中部到海岸進行幾公里長途跋涉，以完成牠們的繁殖週期。"
+    },
+    {
+     "en": "This annual mass movement is triggered by the arrival of the rainy season. However, the migration was delayed this year, potentially due to an unusually powerful El Niño weather pattern. Charlotte's research focuses on how climate change affects these animals. Specifically, she is investigating how rising temperatures might influence the development and vulnerability of the island's baby crabs.",
+     "zh": "這場每年一度的大規模遷徙是由雨季的到來所引發的。然而，今年的遷徙延遲了，可能是由於特別強烈的聖嬰現象氣候模式所致。夏綠蒂的研究重點是氣候變遷如何影響這些動物。具體而言，她正在調查氣溫上升可能如何影響島上幼蟹的發育與脆弱性。"
+    },
+    {
+     "en": "Although being away from loved ones during Christmas feels strange, Charlotte is thankful for the encouragement from her family and friends. She intends to stay on the island until spring 2027, though she looks forward to returning in March for a delayed celebration. As she remarked, \"Rather than a white Christmas, we're hoping for a wet Christmas.\" She is eager to embrace this rare scientific opportunity.",
+     "zh": "雖然在聖誕節遠離摯愛的人感覺很奇特，但夏綠蒂很感謝家人和朋友的支持。她打算留在島上直到2027年春季，不過她期待著在三月返回時補過聖誕節。正如她所說的：「我們不希望有白色聖誕節，而是期盼著一個潮濕的聖誕節。」她渴望把握這次難得的科學機會。"
+    }
+   ],
+   "words": 271,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "remote",
+     "pos": "adj.",
+     "zh": "偏遠的；偏僻的"
+    },
+    {
+     "word": "preparatory",
+     "pos": "adj.",
+     "zh": "預備的；籌備的"
+    },
+    {
+     "word": "undertake",
+     "pos": "v.",
+     "zh": "從事；進行"
+    },
+    {
+     "word": "migration",
+     "pos": "n.",
+     "zh": "（動物的）遷徙"
+    },
+    {
+     "word": "vulnerability",
+     "pos": "n.",
+     "zh": "脆弱性；易受傷害"
+    },
+    {
+     "word": "embrace",
+     "pos": "v.",
+     "zh": "欣然接受；把握（機會）"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "as early as",
+     "zh": "早在……"
+    },
+    {
+     "phrase": "adapt to",
+     "zh": "適應……"
+    },
+    {
+     "phrase": "due to",
+     "zh": "由於；因為"
+    },
+    {
+     "phrase": "look forward to",
+     "zh": "期待；盼望"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞非限定子句 (Non-restrictive Relative Clause)",
+     "explain": "逗號後面的「, which」引導非限定關係子句，用來對先行詞「the unique red crabs」補充說明額外資訊。",
+     "example": "She is studying the unique red crabs, which live nowhere else in the world.",
+     "focus": ", which live nowhere else in the world"
+    },
+    {
+     "point": "不定詞表目的 (Infinitive of Purpose)",
+     "explain": "「to」加上原形動詞「complete」構成不定詞片語，在句中作副詞修飾動詞，表示進行這項長途遷徙的目的。",
+     "example": "Consequently, every year they undertake a long journey of several kilometres from the island's interior to the coast to complete their breeding cycle.",
+     "focus": "to complete their breeding cycle"
+    },
+    {
+     "point": "介系詞後接動名詞 (Gerund after a Preposition)",
+     "explain": "介系詞片語「Instead of」後面須接名詞或動名詞，因此使用動詞加上 -ing 的形式「opening」。",
+     "example": "Instead of opening presents around a decorated tree, she plans to wake up as early as 4:00 a.m. surrounded by as many as 100 million crabs.",
+     "focus": "Instead of opening presents"
     }
    ],
    "model": "gemini-flash-latest"
@@ -450,6 +648,108 @@
    "model": "gemini-flash-latest"
   },
   {
+   "link": "https://lite.cnn.com/2026/12/24/science/spacewalk-iss-cooling-loop-repair",
+   "source": "CNN",
+   "topic": "Science",
+   "title": "Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure",
+   "title_zh": "太空人於太空漫步時奮力處理卡住的軟管 以修復太空站冷卻系統故障",
+   "paragraphs": [
+    {
+     "en": "On Christmas Eve, two astronauts performed an urgent spacewalk outside the International Space Station to fix a broken cooling system. The orbiting outpost, which is about the size of a football field, is currently relying on just one cooling loop after Loop B stopped working on Monday. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk stepped outside to begin replacing the failed equipment.",
+     "zh": "在平安夜，兩名太空人於國際太空站（International Space Station）外進行了一次緊急的太空漫步，以修復損壞的冷卻系統。這座大約有一個美式足球場大小的軌道前哨基地，在B迴路（Loop B）於週一停止運作後，目前僅依賴單一冷卻迴路。美國國家航空暨太空總署（NASA）太空人阿尼爾・梅農（Anil Menon）與加拿大太空總署（Canadian Space Agency）太空人約書亞・庫特里克（Joshua Kutryk）走到艙外，開始更換故障的設備。"
+    },
+    {
+     "en": "During the repair mission, the duo ran into unexpected complications. Although the astronauts successfully detached three electrical connectors and two coolant hoses, a third hose refused to budge. NASA explained that the issue was caused by a specialized clamp that became stuck in place, which slowed down the removal process.",
+     "zh": "在維修任務期間，這兩人遇到了意料之外的難題。儘管太空人們成功拆開了三個電子接頭與兩條冷卻劑軟管，但第三條軟管卻完全紋絲不動。NASA解釋說，這個問題是由於一個固定在原處卡住的特殊夾具所引起的，這減緩了拆卸過程。"
+    },
+    {
+     "en": "From the beginning, space officials expected the repair to take several outings. A second spacewalk is slated for Saturday, and a third excursion might happen on Tuesday if needed. In the meantime, the crew is safe, and the remaining system, Loop A, continues to operate normally. To balance the load, astronauts switched jumper cables and shut down nonessential equipment, such as extra heaters and inactive payloads.",
+     "zh": "從一開始，太空官員就預計這項維修需要進行多次艙外活動。第二次太空漫步預計於週六進行，若有需要，第三次漫步可能會在週二進行。與此同時，全體組員均很安全，而剩餘的A迴路（Loop A）系統也持續正常運作。為了平衡負荷，太空人更換了跳接線並關閉了非必要設備，例如多餘的加熱器和未運作的酬載。"
+    },
+    {
+     "en": "The single active loop is currently prioritizing life-support systems, key electrical units, and freezers that store valuable research samples. Space agency officials confirmed that temperatures inside the station should remain steady at around 72 degrees Fahrenheit (22 degrees Celsius). Although past reports warned of serious risks if both loops failed, former NASA astronaut Leroy Chiao explained that the station can operate indefinitely on one loop as long as power is carefully managed.",
+     "zh": "目前運作中的單一迴路優先支援維持生命系統、關鍵電力單元以及存放寶貴研究樣本的冷凍庫。太空總署官員證實，太空站內部的溫度應會維持穩定在華氏72度（攝氏22度）左右。儘管過去的報告曾警告若兩個迴路同時故障會面臨嚴重風險，但前NASA太空人焦立中（Leroy Chiao）解釋說，只要妥善管理用電，太空站就能僅靠一個迴路無限期運作。"
+    },
+    {
+     "en": "NASA administrator Jared Isaacman expressed deep gratitude to the astronauts, employees, and contractors working through the holiday. He praised their dedication to tackling difficult challenges as more spacewalks lie ahead to complete the critical repairs.",
+     "zh": "NASA署長賈里德・艾薩克曼（Jared Isaacman）對在假期期間工作的太空人、員工和承包商表達了由衷的感謝。他讚揚他們致力於解決困難挑戰的精神，因為在未來的日子裡還有更多太空漫步要進行，以完成這些關鍵的修復工作。"
+    }
+   ],
+   "words": 289,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "complication",
+     "pos": "n.",
+     "zh": "困難，難題"
+    },
+    {
+     "word": "budge",
+     "pos": "v.",
+     "zh": "挪動，微微移動"
+    },
+    {
+     "word": "excursion",
+     "pos": "n.",
+     "zh": "遠足；（此處指）艙外任務"
+    },
+    {
+     "word": "nonessential",
+     "pos": "adj.",
+     "zh": "非必要的，非必需的"
+    },
+    {
+     "word": "indefinitely",
+     "pos": "adv.",
+     "zh": "無限期地"
+    },
+    {
+     "word": "dedication",
+     "pos": "n.",
+     "zh": "奉獻，專注投入"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "rely on",
+     "zh": "依賴，依靠"
+    },
+    {
+     "phrase": "run into",
+     "zh": "遭遇，碰上"
+    },
+    {
+     "phrase": "shut down",
+     "zh": "關閉，停止運作"
+    },
+    {
+     "phrase": "lie ahead",
+     "zh": "在前方，即將來臨"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)",
+     "explain": "關係代名詞「which」引導非限定關係子句修飾先行詞「The orbiting outpost」，補充說明太空站的大小。",
+     "example": "The orbiting outpost, which is about the size of a football field, is currently relying on just one cooling loop after Loop B stopped working on Monday.",
+     "focus": "which is about the size of a football field"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "以「was caused by」（be動詞 + 過去分詞 + by）表示問題「是由……所造成的」被動語態。",
+     "example": "NASA explained that the issue was caused by a specialized clamp that became stuck in place, which slowed down the removal process.",
+     "focus": "was caused by"
+    },
+    {
+     "point": "不定詞表目的 (Infinitive of Purpose)",
+     "explain": "句首的不定詞片語「To balance the load」表示後方主句動作的目的，意為「為了平衡負荷」。",
+     "example": "To balance the load, astronauts switched jumper cables and shut down nonessential equipment, such as extra heaters and inactive payloads.",
+     "focus": "To balance the load"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
    "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
    "source": "NPR",
    "topic": "Tech",
@@ -551,203 +851,7 @@
     }
    ],
    "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "title_zh": "聖嬰現象肆虐 玻利維亞礦工受困洪水中、巴拉圭宣布災難狀態",
-   "paragraphs": [
-    {
-     "en": "Heavy flooding caused by an unusually intense El Niño weather pattern has created emergencies across Latin America. In Bolivia, deadly flash floods trapped dozens of workers inside a gold mine located in the town of Sorata, north of the administrative capital, La Paz. Meanwhile, the president of Paraguay declared a nationwide climate disaster as rising waters displaced tens of thousands of families.",
-     "zh": "由異常強烈的聖嬰現象所引發的嚴重洪水，已在拉丁美洲各地造成緊急災情。在玻利維亞，致命的山洪爆發將數十名工人困在位於行政首都拉巴斯以北的索拉塔鎮一座金礦內。與此同時，由於不斷上漲的河水迫使數以萬計的家庭流離失所，巴拉圭總統宣布全國進入氣候災難狀態。"
-    },
-    {
-     "en": "The Bolivian disaster began after torrential rain on Monday and Tuesday caused a nearby river to overflow. The floodwaters rushed into the mine's underground tunnel, carrying mud, debris, and tree trunks that blocked the only entrance. Local mayor Eustaquio Huayta reported that two workers died and 34 survived out of 36 miners who were trapped. The surviving workers climbed into ventilation shafts to escape the rising water while waiting for help.",
-     "zh": "這場玻利維亞的災難始於週一和週二的傾盆大雨導致附近河流潰堤。洪水沖入礦場的地下通道，夾帶泥漿、殘骸和樹幹，堵住了唯一的出入口。當地市長尤斯塔基奧·瓦伊塔報告指出，在受困的36名礦工中，已有2人喪生，34人倖存。倖存的工人爬進通風豎井以躲避上漲的水位，同時等待救援。"
-    },
-    {
-     "en": "Bolivian President Rodrigo Paz named the rescue operation a top priority, mobilising an air force helicopter and roughly 180 military personnel and rescuers. Crews installed two pumps to drain water from the tunnel and used a narrow hose to supply oxygen. Defence Minister Ernesto Justiniano flew to the site and spoke to the workers through the hose, urging them to \"hang on\" until help arrived. However, the trapped miners were growing weak because they lacked food and drinking water.",
-     "zh": "玻利維亞總統羅德里戈·帕斯將搜救行動列為首要任務，調動了一架空軍直升機以及約180名軍事人員與救援人員。工作人員安裝了兩台抽水機來排出通道中的積水，並使用一條狹窄的軟管輸送氧氣。國防部長埃內斯托·賈斯提尼亞諾搭乘直升機前往現場，並透過軟管與工人通話，力勸他們「堅持下去」，直到救援到來。然而，由於缺乏食物和飲用水，受困的礦工體力正逐漸衰弱。"
-    },
-    {
-     "en": "The extreme weather has affected several other areas in the department of La Paz, including Tipuani and Mapiri, impacting more than 910 families. Officials linked the disaster to El Niño, a natural climate phenomenon where the eastern Pacific Ocean warms up. The system has caused destruction across South America, triggering landslides that killed dozens of people in Peru, fatal flash floods in Ecuador, and widespread displacement along the rising Paraguay River.",
-     "zh": "極端天氣也影響了拉巴斯省的其他幾個地區，包括提普阿尼和馬皮里，波及超過910個家庭。官員將這場災難歸咎於聖嬰現象，這是一種東太平洋海水變暖的自然氣候現象。該系統已在整個南美洲造成破壞，在秘魯引發導致數十人喪生的土石流、在厄瓜多造成致命山洪，並在水位不斷上升的巴拉圭河沿岸引發大規模的流離失所。"
-    }
-   ],
-   "words": 283,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "emergency",
-     "pos": "n.",
-     "zh": "緊急狀況；緊急事件"
-    },
-    {
-     "word": "displace",
-     "pos": "v.",
-     "zh": "使迫離家園；使流離失所"
-    },
-    {
-     "word": "torrential",
-     "pos": "adj.",
-     "zh": "傾盆的；暴雨的"
-    },
-    {
-     "word": "debris",
-     "pos": "n.",
-     "zh": "殘骸；碎片"
-    },
-    {
-     "word": "priority",
-     "pos": "n.",
-     "zh": "首要任務；優先事項"
-    },
-    {
-     "word": "mobilise",
-     "pos": "v.",
-     "zh": "動員；調遣"
-    },
-    {
-     "word": "phenomenon",
-     "pos": "n.",
-     "zh": "現象"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "hang on",
-     "zh": "堅持下去；撐住"
-    },
-    {
-     "phrase": "link sth to sth",
-     "zh": "將某事與某事連結／歸咎於"
-    },
-    {
-     "phrase": "warm up",
-     "zh": "變暖；升溫"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "現在分詞短語「carrying...」以逗號與主要子句隔開，形成分詞構句，修飾前面的動作並表示伴隨發生的狀態。",
-     "example": "The floodwaters rushed into the mine's underground tunnel, carrying mud, debris, and tree trunks that blocked the only entrance.",
-     "focus": "carrying mud, debris, and tree trunks"
-    },
-    {
-     "point": "關係代名詞引導的關係子句 (Relative Pronoun Clause)",
-     "explain": "關係代名詞「who」引導形容詞子句，在子句中作主詞，用來修飾先行詞「miners」。",
-     "example": "Local mayor Eustaquio Huayta reported that two workers died and 34 survived out of 36 miners who were trapped.",
-     "focus": "who were trapped"
-    },
-    {
-     "point": "不定詞表目的 (Infinitive of Purpose)",
-     "explain": "不定詞片語「to drain...」在此作副詞修飾動詞「installed」，表示採取該行動的目的為「為了排出積水」。",
-     "example": "Crews installed two pumps to drain water from the tunnel and used a narrow hose to supply oxygen.",
-     "focus": "to drain water from the tunnel"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "title": "Severe weather threatens busy US holiday travel",
-   "title_zh": "惡劣天氣威脅美國繁忙的假期交通",
-   "paragraphs": [
-    {
-     "en": "Powerful winter storms are moving across the United States this week, threatening to disrupt holiday trips for millions of travelers before Christmas. Heavy rain and snow have already left hundreds of thousands of people without electricity along the West Coast. According to weather forecasters from the National Weather Service (NWS), the harsh system will push eastward through the Midwest on Tuesday and reach the East Coast by Thursday.",
-     "zh": "強大的冬季風暴本週正席捲全美，威脅要在聖誕節前打亂數百萬名旅客的假期行程。大雨和大雪已經使西海岸數十萬人失去電力。根據美國國家氣象局（NWS）氣象預報員的說法，這股惡劣的氣候系統預計將於週二向東穿過中西部，並在週四抵達東海岸。"
-    },
-    {
-     "en": "Significant snowfall is predicted from the Central Plains into the Midwest. Parts of Kansas and Oklahoma could receive up to thirty centimeters of snow, while temperatures might plunge below minus eighteen degrees Celsius. NWS meteorologist Zack Taylor warned that strong winds and heavy snow produce dangerous conditions, stating, \"that can really make the travel very dangerous\" in many places.",
-     "zh": "預報顯示從中央平原到中西部將出現顯著降雪。堪薩斯州和奧克拉荷馬州的部分地區降雪量可能高達三十公分，而氣溫則可能驟降至攝氏零下十八度以下。美國國家氣象局氣象學家查克・泰勒（Zack Taylor）警告強風和大雪會造成危險條件，並表示在許多地方「這確實會讓交通變得非常危險」。"
-    },
-    {
-     "en": "In addition to snow, excessive rainfall is expected to trigger flood watches in several southern states, including Alabama, Florida, and Georgia, before reaching the Northeast. The stormy conditions coincide with peak holiday travel. Transportation Secretary Sean Duffy noted that Wednesday would be the busiest day for air travel in twenty years, with the Transportation Security Administration (TSA) preparing to screen eighteen million passengers.",
-     "zh": "除了降雪之外，過量的降雨預計將在阿拉巴馬州、佛羅里達州和喬治亞州等數個南部各州引發洪水警戒，隨後再向東北部蔓延。暴風雨的天氣剛好碰上假期旅行的高峰期。美國運輸部長肖恩・達菲（Sean Duffy）指出，週三將是二十年來最繁忙的航空旅行日，美國運輸安全管理局（TSA）正準備對一千八百萬名旅客進行安檢。"
-    },
-    {
-     "en": "Flight schedules have already suffered major disruptions. On Tuesday, more than 5,000 flights within, into, or out of the United States were cancelled or delayed, prompting several major airlines to offer free rebooking options. On the ground, severe weather has caused serious damage. Seattle recorded thirteen centimeters of snow on Sunday, which grounded planes and caused major blackouts. Across the country, more than 200,000 customers were left without power on Tuesday morning.",
-     "zh": "航班時刻表已經受到嚴重干擾。週二，美國境內、入境或離境的航班中有超過五千架次被取消或延誤，促使數家主要航空公司提供重新預訂的選擇。地面上，惡劣天氣也造成了嚴重損害。西雅圖在週日記錄到十三公分的降雪，導致飛機停飛並引發大規模停電。在全美各地，週二上午有超過二十萬戶用戶陷入停電。"
-    }
-   ],
-   "words": 262,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "disrupt",
-     "pos": "v.",
-     "zh": "打亂；中斷"
-    },
-    {
-     "word": "severe",
-     "pos": "adj.",
-     "zh": "嚴重的；惡劣的"
-    },
-    {
-     "word": "plunge",
-     "pos": "v.",
-     "zh": "驟降；暴跌"
-    },
-    {
-     "word": "excessive",
-     "pos": "adj.",
-     "zh": "過度的；過量的"
-    },
-    {
-     "word": "coincide",
-     "pos": "v.",
-     "zh": "同時發生；巧合"
-    },
-    {
-     "word": "disruption",
-     "pos": "n.",
-     "zh": "混亂；干擾"
-    },
-    {
-     "word": "blackout",
-     "pos": "n.",
-     "zh": "大停電；斷電"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "push eastward",
-     "zh": "向東推進；向東移動"
-    },
-    {
-     "phrase": "in addition to",
-     "zh": "除了……之外"
-    },
-    {
-     "phrase": "on the ground",
-     "zh": "在地面上；在現場"
-    },
-    {
-     "phrase": "be left without",
-     "zh": "處於缺乏……的狀態"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "現在分詞片語「threatening...」在此作分詞構句，修飾前面的主要子句，表示伴隨發生的狀況或結果。",
-     "example": "Powerful winter storms are moving across the United States this week, threatening to disrupt holiday trips for millions of travelers before Christmas.",
-     "focus": "threatening to disrupt"
-    },
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "由「were + 過去分詞 (cancelled / delayed)」構成過去簡單式的被動語態，表示航班「被取消或延誤」。",
-     "example": "On Tuesday, more than 5,000 flights within, into, or out of the United States were cancelled or delayed, prompting several major airlines to offer free rebooking options.",
-     "focus": "were cancelled or delayed"
-    }
-   ],
-   "model": "gemini-flash-latest"
   }
  ],
- "lessonsDate": "2026-12-24"
+ "lessonsDate": "2026-12-25"
 }
