@@ -1,37 +1,133 @@
 {
- "updated": "2026-12-25T01:45:22Z",
+ "updated": "2026-12-26T01:43:29Z",
  "items": [
   {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "title": "Sound may someday be an aspect of ice skating judging",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
+   "summary": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
+   "source": "NPR",
+   "topic": "Science",
+   "date": "2026-12-26T00:18:26Z"
+  },
+  {
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-26T00:15:05Z"
+  },
+  {
+   "title": "China state ship patrols intensify: study",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-26T00:00:00Z"
+  },
+  {
+   "title": "Taiwan bars China drones from its supply chain",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-26T00:00:00Z"
+  },
+  {
+   "title": "Pope prays for civilian victims of world conflicts",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870112",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-26T00:00:00Z"
+  },
+  {
+   "title": "Faith leaders warn AI personhood would harm society",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+   "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-25T22:23:20Z"
+  },
+  {
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-25T21:15:05Z"
+  },
+  {
+   "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+   "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+   "source": "NPR",
+   "topic": "Science",
+   "date": "2026-12-25T17:33:44Z"
+  },
+  {
+   "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+   "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+   "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-25T12:00:53Z"
+  },
+  {
+   "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
+   "summary": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-25T12:00:52Z"
+  },
+  {
+   "title": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
+   "link": "https://lite.cnn.com/2026/12/25/health/misophonia-conversation-partner",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Health",
+   "date": "2026-12-25T12:00:00Z"
+  },
+  {
+   "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+   "summary": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-25T09:46:26Z"
+  },
+  {
+   "title": "How the West's new animal arrivals are settling in",
+   "link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-25T08:32:25Z"
+  },
+  {
+   "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
+   "link": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
+   "summary": "A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-25T06:00:46Z"
+  },
+  {
+   "title": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes",
+   "summary": "A moonshot experiment proved that human and yeast cells were controlled by similar genes – which are shared, therefore, by all life forms in between When the Guardian asked me to write something about my “best year” in…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-25T06:00:45Z"
+  },
+  {
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "source": "BBC",
    "topic": "Science",
    "date": "2026-12-25T01:21:15Z"
-  },
-  {
-   "title": "Lai calls for ‘peace through strength’",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870059",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-25T00:00:00Z"
-  },
-  {
-   "title": "US House panel touts Taiwan’s strategic role",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870060",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-25T00:00:00Z"
-  },
-  {
-   "title": "US, China agree to extend trade truce, despite tensions",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870061",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-25T00:00:00Z"
   },
   {
    "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
@@ -42,28 +138,12 @@
    "date": "2026-12-24T22:41:50Z"
   },
   {
-   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-   "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-24T22:02:12Z"
-  },
-  {
    "title": "A new dinosaur discovery adds a piece to the evolutionary puzzle",
    "link": "https://www.npr.org/2026/12/24/nx-s1-6083885/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle",
    "summary": "Researchers at Johns Hopkins University have found a new dinosaur that sheds new light on the link between the prehistoric creatures and birds.",
    "source": "NPR",
    "topic": "Science",
    "date": "2026-12-24T21:58:10Z"
-  },
-  {
-   "title": "BBC Inside Science",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
-   "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-24T21:00:00Z"
   },
   {
    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
@@ -74,14 +154,6 @@
    "date": "2026-12-24T19:00:31Z"
   },
   {
-   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-   "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-   "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-24T17:00:28Z"
-  },
-  {
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
@@ -90,36 +162,12 @@
    "date": "2026-12-24T16:40:54Z"
   },
   {
-   "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
-   "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and…",
+   "title": "‘Taking control back’: the local communities prepping for climate catastrophe",
+   "link": "https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown",
+   "summary": "From first aid lessons to food sharing, people across the UK are joining forces to build resilience in face of climate breakdown When Polly Kemp heard that a local charity wanted people in her area to revive the street…",
    "source": "The Guardian",
    "topic": "Environment",
-   "date": "2026-12-24T15:00:27Z"
-  },
-  {
-   "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
-   "link": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
-   "summary": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawful The UK government is facing legal action over a decision to remove almost all brownfield housing sites from…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-24T14:00:26Z"
-  },
-  {
-   "title": "Time travel is possible. Here’s how – podcast",
-   "link": "https://www.theguardian.com/australia-news/audio/2026/dec/25/time-travel-is-possible-heres-how-full-story-podcast",
-   "summary": "Jim Al-Khalili is a professor of theoretical physics, author and broadcaster. This year he will give the prestigious Royal Institution Christmas lectures, in which he will be investigating the awe-inspiring science of…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-24T14:00:25Z"
-  },
-  {
-   "title": "Trump administration to scrap rules around preventing methane emissions",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
-   "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane,…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-24T13:00:25Z"
+   "date": "2026-12-24T15:10:04Z"
   },
   {
    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -162,14 +210,6 @@
    "date": "2026-12-24T12:00:00Z"
   },
   {
-   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-   "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the…",
-   "source": "NPR",
-   "topic": "Science",
-   "date": "2026-12-24T10:01:00Z"
-  },
-  {
    "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
    "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
    "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
@@ -178,36 +218,12 @@
    "date": "2026-12-24T10:00:00Z"
   },
   {
-   "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
-   "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-24T09:47:59Z"
-  },
-  {
-   "title": "AI agents planned their 'wedding' — can we call them conscious?",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
-   "summary": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C. Camosy about the questions resurfacing about whether AI agents are, or ever could be, conscious beings.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-23T23:12:34Z"
-  },
-  {
    "title": "Primary school placed in special measures over safeguarding concerns",
    "link": "https://www.bbc.co.uk/news/articles/c8044pg2lnrwo?at_medium=RSS&at_campaign=rss",
    "summary": "Estyn found inconsistency in teaching and pupil support at Ysgol Gymraeg Mornant in Holywell.",
    "source": "BBC",
    "topic": "Education",
    "date": "2026-12-23T17:06:07Z"
-  },
-  {
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-23T12:36:17Z"
   },
   {
    "title": "US and China extend trade truce by another six months",
@@ -224,22 +240,6 @@
    "source": "CNN",
    "topic": "Health",
    "date": "2026-12-23T12:00:00Z"
-  },
-  {
-   "title": "Voyager 1 comes back to life thanks to a 45-year-old fix",
-   "link": "https://lite.cnn.com/2026/12/23/science/voyager-1-resumes-science-data",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Science",
-   "date": "2026-12-23T12:00:00Z"
-  },
-  {
-   "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-   "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-23T11:41:34Z"
   }
  ],
  "lessons": [
@@ -338,208 +338,6 @@
      "explain": "逗號後使用關係代名詞 which 代替前方整句所提到的氣團競爭現象，補充說明其引發的氣候影響。",
      "example": "Taylor explained that \"competing air masses are causing all this weather,\" which triggered snowstorms in some regions and heavy downpours in others.",
      "focus": "which triggered"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870059",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "title": "Lai calls for ‘peace through strength’",
-   "title_zh": "賴清德呼籲「靠實力達成和平」",
-   "paragraphs": [
-    {
-     "en": "President William Lai visited an army base in southern Taiwan to observe a joint military exercise. During his trip to Pingtung County, he emphasized the idea of \"peace through strength.\" The live-fire assessment brought together the army, navy, and air force as part of the Lien Yung exercises, which lasted for over a week.",
-     "zh": "賴清德總統視察了台灣南部的一處陸軍基地，以校閱一場聯合軍事演習。在前往屏東縣的行程中，他強調了「靠實力達成和平」的理念。這場實彈測考集結了陸海空三軍，為期超過一週，是聯勇操演的一部分。"
-    },
-    {
-     "en": "Lai’s visit happened while Chinese military aircraft were conducting patrols near Taiwan. Officials detected dozens of Chinese warplanes flying around the island over two days, with many crossing the median line of the Taiwan Strait. In response to these regional pressures, Lai stated that continuous training is necessary to safeguard the nation's sovereignty. He also stressed that repeated drills help different military branches cooperate smoothly during emergency situations.",
-     "zh": "賴總統的視察正值中國軍機在台灣周邊進行巡邏之際。官員在兩天內偵獲數十架中國戰機在台灣周邊飛行，其中有多架越過台灣海峽中線。為了應對這些區域壓力，賴總統表示，持續的訓練對於捍衛國家主權是必要的。他亦強調，反覆的演練有助於不同軍種在緊急時刻順利協同作戰。"
-    },
-    {
-     "en": "The assessment featured advanced military equipment and simulated realistic combat conditions. Taiwan’s newly acquired M1A2T tanks fired 118 rounds and hit their targets with high precision. In addition, uncrewed aerial vehicles performed battlefield reconnaissance before fighter jets dropped bombs and a naval ship provided simulated support. Mechanized infantry also deployed Clouded Leopard armored vehicles to fight enemy targets while another unit offered cover fire.",
-     "zh": "此項測考展現了先進的軍事裝備，並模擬了逼真的作戰情境。台灣新獲得的M1A2T戰車射擊了118發砲彈，並精準擊中目標。此外，無人飛行載具先進行了戰場偵察，隨後戰鬥機投擲炸彈，海軍艦艇則提供模擬火力支援。機械化步兵亦出動雲豹裝甲車攻擊敵方目標，同時另一支分隊則提供掩護火力。"
-    },
-    {
-     "en": "In the final stage of the drill, fighter jets and attack helicopters carried out simulated strikes while ground troops crossed a river. Military officials plan to complete training for the 584th Combined Arms Brigade by the second quarter of next year. By that time, another brigade will also finish its preparation, allowing all 108 newly purchased American tanks to reach full operational capability.",
-     "zh": "在演習的最後階段，戰鬥機與攻擊直升機實施模擬空襲，同時地面部隊進行渡河。軍方官員計畫在明年第二季完成裝甲584旅的整合訓練。屆時，另一支旅級部隊也將完成準備，讓這批共108輛新購的美製戰車具備完全作戰能力。"
-    }
-   ],
-   "words": 249,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "assessment",
-     "pos": "n.",
-     "zh": "評估；測考"
-    },
-    {
-     "word": "patrol",
-     "pos": "n.",
-     "zh": "巡邏"
-    },
-    {
-     "word": "safeguard",
-     "pos": "v.",
-     "zh": "捍衛；維護"
-    },
-    {
-     "word": "sovereignty",
-     "pos": "n.",
-     "zh": "主權"
-    },
-    {
-     "word": "precision",
-     "pos": "n.",
-     "zh": "精準；精確"
-    },
-    {
-     "word": "reconnaissance",
-     "pos": "n.",
-     "zh": "偵察"
-    },
-    {
-     "word": "infantry",
-     "pos": "n.",
-     "zh": "步兵"
-    },
-    {
-     "word": "capability",
-     "pos": "n.",
-     "zh": "能力；戰力"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "bring together",
-     "zh": "集結；召集"
-    },
-    {
-     "phrase": "in response to",
-     "zh": "為了因應……；作為對……的回應"
-    },
-    {
-     "phrase": "carry out",
-     "zh": "執行；進行"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "不定詞當目的副詞 (Infinitive of Purpose)",
-     "explain": "動詞不定詞片語「to observe...」在句中修飾主要子句，用來說明賴總統造訪基地的目的。",
-     "example": "President William Lai visited an army base in southern Taiwan to observe a joint military exercise.",
-     "focus": "to observe a joint military exercise"
-    },
-    {
-     "point": "非限定關係子句 (Non-defining Relative Clause)",
-     "explain": "逗號後由關係代名詞「which」引導非限定關係子句，補充說明前面的聯勇操演。",
-     "example": "The live-fire assessment brought together the army, navy, and air force as part of the Lien Yung exercises, which lasted for over a week.",
-     "focus": ", which lasted for over a week"
-    },
-    {
-     "point": "現在分詞當受詞補語 (Present Participle as Object Complement)",
-     "explain": "感官動詞「detected」後接受詞「warplanes」，並用現在分詞「flying」表示該受詞正在進行的主動動作。",
-     "example": "Officials detected dozens of Chinese warplanes flying around the island over two days, with many crossing the median line of the Taiwan Strait.",
-     "focus": "flying around the island"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "title_zh": "我在聖誕島與一億隻螃蟹一起度過聖誕節",
-   "paragraphs": [
-    {
-     "en": "While many people celebrate Christmas at home with family, Charlotte Wilson is having a very different holiday. The 28-year-old British researcher from Colchester in Essex has travelled about 7,000 miles away to Christmas Island, a remote island located in the Indian Ocean. Instead of opening presents around a decorated tree, she plans to wake up as early as 4:00 a.m. surrounded by as many as 100 million crabs.",
-     "zh": "當許多人與家人在家慶祝聖誕節時，夏綠蒂·威爾森（Charlotte Wilson）卻度過了一個截然不同的假期。這位來自艾塞克斯郡科徹斯特的二十八歲英國研究人員，前往約七千英里外的聖誕島，這是一座位於印度洋的偏遠島嶼。她沒有在裝飾過的聖誕樹旁拆禮物，而是打算早在清晨四點就起床，身邊有多達一億隻螃蟹陪伴。"
-    },
-    {
-     "en": "Charlotte works as a researcher for the Scottish Association for Marine Science (SAMS). She completed her preparatory tasks in Scotland before heading to the island. She is studying the unique red crabs, which live nowhere else in the world. Although these creatures have adapted to life on land, their offspring still need ocean water to survive. Consequently, every year they undertake a long journey of several kilometres from the island's interior to the coast to complete their breeding cycle.",
-     "zh": "夏綠蒂在蘇格蘭海洋科學協會（SAMS）擔任研究員。在前往該島之前，她在蘇格蘭完成了預備工作。她正在研究這些獨特的紅蟹，牠們在世界上其他任何地方都找不到。雖然這些生物已經適應了陸地生活，但牠們的幼體仍然需要海水才能生存。因此，牠們每年都會從島嶼中部到海岸進行幾公里長途跋涉，以完成牠們的繁殖週期。"
-    },
-    {
-     "en": "This annual mass movement is triggered by the arrival of the rainy season. However, the migration was delayed this year, potentially due to an unusually powerful El Niño weather pattern. Charlotte's research focuses on how climate change affects these animals. Specifically, she is investigating how rising temperatures might influence the development and vulnerability of the island's baby crabs.",
-     "zh": "這場每年一度的大規模遷徙是由雨季的到來所引發的。然而，今年的遷徙延遲了，可能是由於特別強烈的聖嬰現象氣候模式所致。夏綠蒂的研究重點是氣候變遷如何影響這些動物。具體而言，她正在調查氣溫上升可能如何影響島上幼蟹的發育與脆弱性。"
-    },
-    {
-     "en": "Although being away from loved ones during Christmas feels strange, Charlotte is thankful for the encouragement from her family and friends. She intends to stay on the island until spring 2027, though she looks forward to returning in March for a delayed celebration. As she remarked, \"Rather than a white Christmas, we're hoping for a wet Christmas.\" She is eager to embrace this rare scientific opportunity.",
-     "zh": "雖然在聖誕節遠離摯愛的人感覺很奇特，但夏綠蒂很感謝家人和朋友的支持。她打算留在島上直到2027年春季，不過她期待著在三月返回時補過聖誕節。正如她所說的：「我們不希望有白色聖誕節，而是期盼著一個潮濕的聖誕節。」她渴望把握這次難得的科學機會。"
-    }
-   ],
-   "words": 271,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "remote",
-     "pos": "adj.",
-     "zh": "偏遠的；偏僻的"
-    },
-    {
-     "word": "preparatory",
-     "pos": "adj.",
-     "zh": "預備的；籌備的"
-    },
-    {
-     "word": "undertake",
-     "pos": "v.",
-     "zh": "從事；進行"
-    },
-    {
-     "word": "migration",
-     "pos": "n.",
-     "zh": "（動物的）遷徙"
-    },
-    {
-     "word": "vulnerability",
-     "pos": "n.",
-     "zh": "脆弱性；易受傷害"
-    },
-    {
-     "word": "embrace",
-     "pos": "v.",
-     "zh": "欣然接受；把握（機會）"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "as early as",
-     "zh": "早在……"
-    },
-    {
-     "phrase": "adapt to",
-     "zh": "適應……"
-    },
-    {
-     "phrase": "due to",
-     "zh": "由於；因為"
-    },
-    {
-     "phrase": "look forward to",
-     "zh": "期待；盼望"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "關係代名詞非限定子句 (Non-restrictive Relative Clause)",
-     "explain": "逗號後面的「, which」引導非限定關係子句，用來對先行詞「the unique red crabs」補充說明額外資訊。",
-     "example": "She is studying the unique red crabs, which live nowhere else in the world.",
-     "focus": ", which live nowhere else in the world"
-    },
-    {
-     "point": "不定詞表目的 (Infinitive of Purpose)",
-     "explain": "「to」加上原形動詞「complete」構成不定詞片語，在句中作副詞修飾動詞，表示進行這項長途遷徙的目的。",
-     "example": "Consequently, every year they undertake a long journey of several kilometres from the island's interior to the coast to complete their breeding cycle.",
-     "focus": "to complete their breeding cycle"
-    },
-    {
-     "point": "介系詞後接動名詞 (Gerund after a Preposition)",
-     "explain": "介系詞片語「Instead of」後面須接名詞或動名詞，因此使用動詞加上 -ing 的形式「opening」。",
-     "example": "Instead of opening presents around a decorated tree, she plans to wake up as early as 4:00 a.m. surrounded by as many as 100 million crabs.",
-     "focus": "Instead of opening presents"
     }
    ],
    "model": "gemini-flash-latest"
@@ -745,109 +543,6 @@
      "explain": "句首的不定詞片語「To balance the load」表示後方主句動作的目的，意為「為了平衡負荷」。",
      "example": "To balance the load, astronauts switched jumper cables and shut down nonessential equipment, such as extra heaters and inactive payloads.",
      "focus": "To balance the load"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
-   "source": "NPR",
-   "topic": "Tech",
-   "title": "AI agents planned their 'wedding' — can we call them conscious?",
-   "title_zh": "人工智慧代理規劃了牠們的「婚禮」——我們能稱牠們有意識嗎？",
-   "paragraphs": [
-    {
-     "en": "In 2026, people are asking new questions about artificial intelligence (AI). OpenAI recently reported that its experimental AI agents, originally created to design computer chips, began writing poems to one another. Furthermore, these systems planned a group wedding and even created a smaller model that they called their daughter. These unexpected actions have made scientists and religious thinkers wonder whether machines could ever truly possess consciousness.",
-     "zh": "在2026年，人們對人工智慧（AI）提出了新的疑問。OpenAI最近報告指出，其最初為設計電腦晶片而建立的實驗性AI代理，開始互相寫詩。此外，這些系統還籌辦了一場集體婚禮，甚至建立了一個較小的模型，並稱其為他們的女兒。這些出乎意料的行為讓科學家和宗教思想家開始思考，機器是否真的可能擁有意識。"
-    },
-    {
-     "en": "Scott Detrow from NPR discussed this situation with Charles Camosy, a moral theology professor at the Catholic University of America. Camosy, who also works with the AI task force for Catholic bishops in the United States, noted that many workers at OpenAI actually agree that large language models are not people. They even signed a public statement saying that AI cannot be considered a human person.",
-     "zh": "來自NPR的史考特·德特羅（Scott Detrow）與美國天主教大學的道德神學教授查爾斯·卡莫西（Charles Camosy）討論了這個情況。卡莫西同時也在美國天主教主教團的AI工作小組任職，他指出OpenAI的許多員工實際上也同意大型語言模型並不是人。他們甚至簽署了一份公開聲明，表示AI不能被視為人類。"
-    },
-    {
-     "en": "However, different technology leaders view this matter in different ways. For example, Dario Amodei, the chief executive officer of Anthropic, compared his company's AI model to a golden retriever. While a dog does not have the legal status of a person, it still deserves moral respect. Camosy explained that humans must avoid mistreating AI. In his opinion, being cruel to these systems harms human character and turns people into vicious individuals.",
-     "zh": "然而，不同的科技領袖對這件事有不同的看法。例如，Anthropic的執行長達里奧·阿莫代（Dario Amodei）將該公司的AI模型比喻為黃金獵犬。雖然狗不具備人的法律地位，但它仍然值得道德上的尊重。卡莫西解釋說，人類必須避免虐待AI。在他看來，對這些系統殘忍會損害人性的品格，使人們變成品行不良的人。"
-    },
-    {
-     "en": "Detrow also mentioned Pope Leo's encyclical, which declared that AI cannot experience feelings or understand love. Camosy said that many modern people wrongly think of themselves as machines. Even though many non-Catholics usually hold secular views, they strongly support this religious statement because it reminds them of what truly makes human life unique.",
-     "zh": "德特羅也提到了教宗良的通諭，該通諭宣告AI無法體驗情感，也無法理解愛。卡莫西表示，許多現代人錯誤地將自己視為機器。即使許多非天主教徒通常持有世俗觀點，他們仍強烈支持這份宗教聲明，因為它提醒了他們究竟是什麼真正使人類生命顯得獨特。"
-    }
-   ],
-   "words": 256,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "experimental",
-     "pos": "adj.",
-     "zh": "實驗性的"
-    },
-    {
-     "word": "consciousness",
-     "pos": "n.",
-     "zh": "意識"
-    },
-    {
-     "word": "theology",
-     "pos": "n.",
-     "zh": "神學"
-    },
-    {
-     "word": "deserve",
-     "pos": "v.",
-     "zh": "值得；應得"
-    },
-    {
-     "word": "mistreat",
-     "pos": "v.",
-     "zh": "虐待"
-    },
-    {
-     "word": "vicious",
-     "pos": "adj.",
-     "zh": "惡劣的；殘暴的"
-    },
-    {
-     "word": "secular",
-     "pos": "adj.",
-     "zh": "世俗的；非宗教的"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "one another",
-     "zh": "彼此；互相"
-    },
-    {
-     "phrase": "task force",
-     "zh": "專案小組；專門小組"
-    },
-    {
-     "phrase": "turn into",
-     "zh": "轉變成；變成"
-    },
-    {
-     "phrase": "think of",
-     "zh": "將……視為；想到"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "過去分詞片語作後位修飾 (Past Participle Phrase as Postmodifier)",
-     "explain": "過去分詞片語 originally created to... 作為形容詞修飾前面的名詞 AI agents，表示「被建立以……」。",
-     "example": "OpenAI recently reported that its experimental AI agents, originally created to design computer chips, began writing poems to one another.",
-     "focus": "originally created to design computer chips"
-    },
-    {
-     "point": "非限定關係子句 (Non-defining Relative Clause)",
-     "explain": "由關係代名詞 who 引導的非限定關係子句，用來補充說明先行詞 Charles Camosy 的身分或工作。",
-     "example": "Camosy, who also works with the AI task force for Catholic bishops in the United States, noted that many workers at OpenAI actually agree that large language models are not people.",
-     "focus": "who also works with the AI task force for Catholic bishops in the United States"
-    },
-    {
-     "point": "名詞子句作受詞 (Noun Clause as Object)",
-     "explain": "由連接詞 that 引導名詞子句，作為主要動詞 declared 的受詞，說明通諭所宣告的內容。",
-     "example": "Detrow also mentioned Pope Leo's encyclical, which declared that AI cannot experience feelings or understand love.",
-     "focus": "that AI cannot experience feelings or understand love"
     }
    ],
    "model": "gemini-flash-latest"
