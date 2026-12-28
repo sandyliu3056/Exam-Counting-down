@@ -1,37 +1,93 @@
 {
- "updated": "2026-12-27T01:00:32Z",
+ "updated": "2026-12-28T01:40:01Z",
  "items": [
   {
-   "title": "Arms deliveries to peak in 2027: sources",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870150",
+   "title": "Indian courts have more than 50 million pending cases - can AI help?",
+   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+   "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-28T00:20:31Z"
+  },
+  {
+   "title": "Act to fight long-arm tactics: officials",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870194",
    "summary": "",
    "source": "Taipei Times",
    "topic": "Taiwan",
-   "date": "2026-12-27T00:00:00Z"
+   "date": "2026-12-28T00:00:00Z"
   },
   {
-   "title": "Snow pellets on Taipingshan as cold surge stays",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870151",
+   "title": "All Chinese navigation devices removed, NSB says",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870195",
    "summary": "",
    "source": "Taipei Times",
    "topic": "Taiwan",
-   "date": "2026-12-27T00:00:00Z"
+   "date": "2026-12-28T00:00:00Z"
   },
   {
-   "title": "Finland reports new suspected Russian plane violation",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870152",
+   "title": "US imports from Taiwan top China’s decades later",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196",
    "summary": "",
    "source": "Taipei Times",
    "topic": "Taiwan",
-   "date": "2026-12-27T00:00:00Z"
+   "date": "2026-12-28T00:00:00Z"
   },
   {
-   "title": "US storm continues to disrupt holiday travel",
-   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+   "title": "US northeast braces for another powerful winter storm",
+   "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+   "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
    "source": "BBC",
    "topic": "Science",
-   "date": "2026-12-26T15:12:08Z"
+   "date": "2026-12-27T22:04:40Z"
+  },
+  {
+   "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+   "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-27T12:00:00Z"
+  },
+  {
+   "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+   "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+   "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-27T10:01:00Z"
+  },
+  {
+   "title": "The president is now in charge of picking the head of the Copyright Office",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+   "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-27T10:00:00Z"
+  },
+  {
+   "title": "The sky's the limit - what can you do with a school that cost £1?",
+   "link": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+   "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-27T09:22:35Z"
+  },
+  {
+   "title": "New Manx scheme could pay landowners to help nature",
+   "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+   "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-27T07:17:44Z"
+  },
+  {
+   "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+   "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-27T06:21:25Z"
   },
   {
    "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
@@ -48,14 +104,6 @@
    "source": "NPR",
    "topic": "Education",
    "date": "2026-12-26T12:38:09Z"
-  },
-  {
-   "title": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
-   "link": "https://lite.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Weather",
-   "date": "2026-12-26T12:00:00Z"
   },
   {
    "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
@@ -98,14 +146,6 @@
    "date": "2026-12-26T08:00:17Z"
   },
   {
-   "title": "Year in wildlife – in pictures",
-   "link": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
-   "summary": "We look back over the year’s wildlife photographs, and hand out some much-deserved gongs to brilliant and beautiful creatures around the world Continue reading...",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-26T08:00:16Z"
-  },
-  {
    "title": "Cockroaches, memes and cricket: What got India talking in 2026",
    "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
    "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
@@ -138,14 +178,6 @@
    "date": "2026-12-25T22:23:20Z"
   },
   {
-   "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-   "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
-   "source": "NPR",
-   "topic": "Science",
-   "date": "2026-12-25T17:33:44Z"
-  },
-  {
    "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
    "link": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
    "summary": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected…",
@@ -162,22 +194,6 @@
    "date": "2026-12-25T12:00:00Z"
   },
   {
-   "title": "Cases of flu, COVID and RSV are rising. What you need to know",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
-   "summary": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-25T09:46:26Z"
-  },
-  {
-   "title": "How the West's new animal arrivals are settling in",
-   "link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-25T08:32:25Z"
-  },
-  {
    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
    "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
    "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
@@ -192,30 +208,6 @@
    "source": "The Guardian",
    "topic": "Science",
    "date": "2026-12-25T06:00:45Z"
-  },
-  {
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-25T01:21:15Z"
-  },
-  {
-   "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
-   "summary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-24T22:41:50Z"
-  },
-  {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-24T16:40:54Z"
   },
   {
    "title": "Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure",
@@ -240,108 +232,17 @@
    "source": "CNN",
    "topic": "Science",
    "date": "2026-12-24T12:00:00Z"
+  },
+  {
+   "title": "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary",
+   "link": "https://lite.cnn.com/2026/12/24/health/rfk-calendar-kff-health-news",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Health",
+   "date": "2026-12-24T12:00:00Z"
   }
  ],
  "lessons": [
-  {
-   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Science",
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "title_zh": "平安夜風暴為全美帶來航班混亂與洪水警報",
-   "paragraphs": [
-    {
-     "en": "Severe winter storms hit the United States right before Christmas, creating massive disruptions for holiday travellers. More than 1,200 flights across the nation were cancelled on Thursday, while over 6,800 experienced delays according to FlightAware. High winds forced major East Coast transportation hubs, such as John F Kennedy International Airport and Newark Liberty International, to halt departing flights.",
-     "zh": "聖誕節前夕，嚴重的冬季風暴重創美國，為假期旅客帶來巨大混亂。根據航況追蹤網站 FlightAware 的資料，週四全美有超過 1,200 架次航班遭到取消，超過 6,800 架次延誤。強風迫使美東的主要交通樞紐暫停起飛航班，例如紐約的甘迺迪國際機場與紐澤西州的紐華克自由國際機場。"
-    },
-    {
-     "en": "Meanwhile, the National Weather Service (NWS) issued flood advisories for parts of the eastern US, including flash flood alerts in Connecticut. The severe weather cut electricity to roughly 185,000 homes and businesses, with Connecticut, Maine, and New York suffering the most outages. New York Governor Kathy Hochul urged residents to keep flashlights handy and phones charged as emergency crews worked through the night. In New York City, heavy rain flooded coastal streets in Queens, prompting officials to warn basement residents to move to higher ground.",
-     "zh": "與此同時，美國國家氣象局（NWS）對美國東部部分地區發布了洪水警報，包括康乃狄克州的暴洪警報。惡劣的天氣切斷了約 18 萬 5,000 戶家庭和商家的電力，其中康乃狄克州、緬因州和紐約州的停電災情最為嚴重。紐約州長凱西‧霍楚（Kathy Hochul）呼籲居民備妥手電筒並將手機充飽電，因為緊急應變人員正徹夜工作。在紐約市，大雨淹沒了皇后區的沿海街道，促使官員警告地下室住戶搬移到較高的樓層。"
-    },
-    {
-     "en": "According to NWS meteorologist Zach Taylor, the country was hit by an unusual two-sided storm system. Warm, moist air moving up from the Gulf of Mexico collided with freezing air behind it. Taylor explained that \"competing air masses are causing all this weather,\" which triggered snowstorms in some regions and heavy downpours in others.",
-     "zh": "根據國家氣象局氣象學家柴克‧泰勒（Zach Taylor）的說法，美國遭受了一場罕見的雙面風暴系統襲擊。從墨西哥灣北上的溫暖潮濕空氣與尾隨其後的酷寒冷空氣相撞。泰勒解釋說，「相互競爭的氣團引發了所有這些天氣」，這導致某些地區出現暴風雪，而其他地區則降下豪雨。"
-    },
-    {
-     "en": "Ground travel and airport operations elsewhere also faced icy conditions. At Minneapolis-St Paul Airport, a Delta Air Lines flight carrying 190 passengers slid off an icy taxiway, though airport spokesperson John Welbes confirmed that no one was injured. Despite the dangerous conditions, the American Automobile Association (AAA) estimated that over 121 million Americans planned to journey at least 50 miles away from home during the holiday season.",
-     "zh": "其他地區的陸地交通和機場營運也面臨結冰路況。在明尼亞波利斯-聖保羅國際機場，一架載有 190 名乘客的達美航空（Delta Air Lines）班機滑出結冰的滑行道，不過機場發言人約翰‧威爾比斯（John Welbes）證實無人受傷。儘管路況危險，美國汽車協會（AAA）仍估計在假期期間，將有超過 1.21 億美國人計畫離家旅行至少 50 英里（約 80 公里）。"
-    },
-    {
-     "en": "The harsh weather system also moved into Canada. Environment Canada issued orange-level storm warnings for multiple provinces, including Ontario, British Columbia, and Quebec. These severe warnings meant the weather could cause serious destruction, bringing heavy snow, coastal flooding, and strong wind gusts of up to 90 kilometres per hour near the Great Lakes.",
-     "zh": "這場嚴峻的天氣系統也延伸進入加拿大。加拿大環境部（Environment Canada）對包括安大略省、卑詩省和魁北克省在內的多個省份發布了橘色等級的風暴警報。這些嚴重的警報意味著天氣可能造成重大破壞，在五大湖附近帶來大雪、沿海洪水以及時速高達 90 公里的強勁陣風。"
-    }
-   ],
-   "words": 317,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "disruption",
-     "pos": "n.",
-     "zh": "中斷；混亂"
-    },
-    {
-     "word": "advisory",
-     "pos": "n.",
-     "zh": "警報；公告"
-    },
-    {
-     "word": "outage",
-     "pos": "n.",
-     "zh": "斷電；停電"
-    },
-    {
-     "word": "collide",
-     "pos": "v.",
-     "zh": "碰撞；牴觸"
-    },
-    {
-     "word": "meteorologist",
-     "pos": "n.",
-     "zh": "氣象學家"
-    },
-    {
-     "word": "destruction",
-     "pos": "n.",
-     "zh": "破壞；毀壞"
-    },
-    {
-     "word": "passenger",
-     "pos": "n.",
-     "zh": "乘客"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "keep sth handy",
-     "zh": "將某物備在手邊（隨手可得處）"
-    },
-    {
-     "phrase": "work through the night",
-     "zh": "徹夜工作"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "由「be 動詞 were + 過去分詞 cancelled」構成，表示全美超過一千架次的航班「被取消」。",
-     "example": "More than 1,200 flights across the nation were cancelled on Thursday, while over 6,800 experienced delays according to FlightAware.",
-     "focus": "were cancelled"
-    },
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "逗號後使用現在分詞片語 prompting...，省略了連接詞與主詞，表示前面豪雨淹水所伴隨帶來的結果。",
-     "example": "In New York City, heavy rain flooded coastal streets in Queens, prompting officials to warn basement residents to move to higher ground.",
-     "focus": "prompting officials to warn"
-    },
-    {
-     "point": "非限定關係子句 (Non-defining Relative Clause)",
-     "explain": "逗號後使用關係代名詞 which 代替前方整句所提到的氣團競爭現象，補充說明其引發的氣候影響。",
-     "example": "Taylor explained that \"competing air masses are causing all this weather,\" which triggered snowstorms in some regions and heavy downpours in others.",
-     "focus": "which triggered"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
   {
    "link": "https://lite.cnn.com/2026/12/24/science/spacewalk-iss-cooling-loop-repair",
    "source": "CNN",
