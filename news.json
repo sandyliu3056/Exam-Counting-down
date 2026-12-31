@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-30T02:12:03Z",
+ "updated": "2026-12-31T01:54:57Z",
  "items": [
+  {
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-31T01:34:18Z"
+  },
+  {
+   "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+   "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-31T00:10:50Z"
+  },
+  {
+   "title": "China’s economy weakening: report",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870375",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-31T00:00:00Z"
+  },
+  {
+   "title": "MODA launches lookup service after MyData leak",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870376",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-31T00:00:00Z"
+  },
+  {
+   "title": "DPP, KMT call for investigation of controversial CUPP",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870377",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2026-12-31T00:00:00Z"
+  },
+  {
+   "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+   "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+   "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby,…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-30T23:44:12Z"
+  },
+  {
+   "title": "Mums who pushed for online safety changes get New Year Honours",
+   "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+   "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+   "source": "BBC",
+   "topic": "Education",
+   "date": "2026-12-30T22:32:39Z"
+  },
+  {
+   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+   "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-30T19:50:05Z"
+  },
+  {
+   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+   "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-30T18:02:06Z"
+  },
+  {
+   "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+   "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-30T17:59:14Z"
+  },
+  {
+   "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
+   "link": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
+   "summary": "Award-winning display of art containing ‘bone china’ from deceased cetaceans with focus on impact of noise pollution White clay sculptures containing bone from a whale stranded on the west coast of Scotland form the…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-30T16:00:24Z"
+  },
+  {
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-30T15:32:19Z"
+  },
+  {
+   "title": "Butterfly numbers booming in an 'unlikely spot'",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
+   "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-30T14:14:11Z"
+  },
+  {
+   "title": "AI advances could weaken internet encryption, US agencies warn",
+   "link": "https://lite.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Tech",
+   "date": "2026-12-30T12:00:00Z"
+  },
+  {
+   "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+   "link": "https://lite.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Business",
+   "date": "2026-12-30T12:00:00Z"
+  },
+  {
+   "title": "A smoke grenade in peanut butter. 5 relic cannonballs. Freddy Krueger-like claws. Here are TSA’s top finds in 2026",
+   "link": "https://lite.cnn.com/2026/12/30/travel/tsa-top-finds-2026",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Travel",
+   "date": "2026-12-30T12:00:00Z"
+  },
+  {
+   "title": "What to watch from the College Football Playoff quarterfinals",
+   "link": "https://lite.cnn.com/2026/12/30/sport/college-football-playoff-quarterfinals",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-30T12:00:00Z"
+  },
+  {
+   "title": "The hidden reasons Americans aren’t having fun anymore",
+   "link": "https://lite.cnn.com/2026/12/30/business/zoning-fun-nightlife-entertainment",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Business",
+   "date": "2026-12-30T12:00:00Z"
+  },
+  {
+   "title": "Maybe that AI wedding that scared everyone wasn’t such a bad thing?",
+   "link": "https://lite.cnn.com/2026/12/30/business/openai-agents-marriage-daughter-analysis",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Business",
+   "date": "2026-12-30T12:00:00Z"
+  },
+  {
+   "title": "In 2026, filmmaking turned to the artifice of storytelling",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+   "summary": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-30T12:00:00Z"
+  },
+  {
+   "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+   "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-30T11:46:55Z"
+  },
+  {
+   "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+   "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+   "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
+   "source": "NPR",
+   "topic": "Health",
+   "date": "2026-12-30T10:00:00Z"
+  },
   {
    "title": "Newly released government files show concerns over George Best's funeral funding",
    "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
@@ -8,30 +184,6 @@
    "source": "BBC",
    "topic": "Education",
    "date": "2026-12-30T01:20:21Z"
-  },
-  {
-   "title": "Lai defends Taiwan after Trump text",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870311",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-30T00:00:00Z"
-  },
-  {
-   "title": "Economy to grow 13.62%, Academia Sinica forecasts",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870314",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-30T00:00:00Z"
-  },
-  {
-   "title": "S Korea foreign adoption at zero for 1st time in decades",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870315",
-   "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-30T00:00:00Z"
   },
   {
    "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
@@ -50,52 +202,12 @@
    "date": "2026-12-29T21:46:35Z"
   },
   {
-   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-   "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-   "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-29T21:03:34Z"
-  },
-  {
    "title": "Spacewalk to replace faulty pump on ISS successful",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
    "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
    "source": "NPR",
    "topic": "Science",
    "date": "2026-12-29T20:40:14Z"
-  },
-  {
-   "title": "Tech Life",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
-   "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-29T20:30:00Z"
-  },
-  {
-   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
-   "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
-   "summary": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-29T16:00:04Z"
-  },
-  {
-   "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-   "summary": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences A fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-29T15:40:13Z"
-  },
-  {
-   "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
-   "link": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
-   "summary": "Ineos, Dow and BASF accounted for over 80% of toxic chemical pollution from sector’s 10 biggest companies between 2019 and 2023, analysis finds Just three petrochemical companies are responsible for over 80% of the…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-29T14:37:50Z"
   },
   {
    "title": "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive",
@@ -106,116 +218,12 @@
    "date": "2026-12-29T12:00:00Z"
   },
   {
-   "title": "Blockbuster NBA trade involves Anthony Davis and Draymond Green, according to reports",
-   "link": "https://lite.cnn.com/2026/12/29/sport/nba-trade-anthony-davis-draymond-green",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-12-29T12:00:00Z"
-  },
-  {
-   "title": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
-   "link": "https://lite.cnn.com/2026/12/29/business/speedx-uniuni-small-businesses-shipping",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Business",
-   "date": "2026-12-29T12:00:00Z"
-  },
-  {
-   "title": "The future of data centers is tiny",
-   "link": "https://lite.cnn.com/2026/12/29/business/data-center-efficiency",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Business",
-   "date": "2026-12-29T12:00:00Z"
-  },
-  {
-   "title": "Should you get dental insurance? A dentist explains why coverage may not save you from a hefty bill",
-   "link": "https://lite.cnn.com/2026/12/29/health/dental-insurance-missing-tooth-clause",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Health",
-   "date": "2026-12-29T12:00:00Z"
-  },
-  {
-   "title": "Remember when Chloë Sevigny’s style became the blueprint for vintage fashion?",
-   "link": "https://lite.cnn.com/2026/12/29/style/remember-when-chloe-sevigny-vintage-fashion",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Culture",
-   "date": "2026-12-29T12:00:00Z"
-  },
-  {
-   "title": "Study examines the effect of ICE raids on healthcare providers",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6084166/study-examines-the-effect-of-ice-raids-on-health-care-providers",
-   "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy.",
-   "source": "NPR",
-   "topic": "Health",
-   "date": "2026-12-29T09:44:39Z"
-  },
-  {
-   "title": "Wildlife shelter to honour farmer",
-   "link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
-   "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-29T08:11:52Z"
-  },
-  {
    "title": "Best of 2026: Can red light masks really slow ageing? – podcast",
    "link": "https://www.theguardian.com/science/audio/2026/dec/29/best-of-2026-can-red-light-masks-really-slow-ageing-podcast",
    "summary": "Home red-light therapy devices have exploded in popularity as masks, body wraps and mittens promise to reduce wrinkles, redness and acne. But do the claims stack up, and what other benefits are scientists…",
    "source": "The Guardian",
    "topic": "Science",
    "date": "2026-12-29T05:00:39Z"
-  },
-  {
-   "title": "Special educational needs reform rollout 'patchy', minister says",
-   "link": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
-   "source": "BBC",
-   "topic": "Education",
-   "date": "2026-12-29T03:11:34Z"
-  },
-  {
-   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-   "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-   "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-29T01:44:59Z"
-  },
-  {
-   "title": "'Fireball' meteor shower to end the year and start 2027",
-   "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-   "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-28T14:16:14Z"
-  },
-  {
-   "title": "Got sick over the holidays? Here’s what you should do",
-   "link": "https://lite.cnn.com/2026/12/28/health/respiratory-virus-holidays-what-to-do-wellness",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Health",
-   "date": "2026-12-28T12:00:00Z"
-  },
-  {
-   "title": "Starwatch: Jupiter and Mars flank bright star Regulus",
-   "link": "https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus",
-   "summary": "star in Leo constellation offers useful reference point for tracking movements of the two planets Track down two bright planets with a brilliant star in between this week. The planets are Jupiter and Mars, and the star…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-28T06:00:14Z"
-  },
-  {
-   "title": "Indian courts have more than 50 million pending cases - can AI help?",
-   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-   "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-   "source": "BBC",
-   "topic": "Tech",
-   "date": "2026-12-28T00:20:31Z"
   },
   {
    "title": "The president is now in charge of picking the head of the Copyright Office",
@@ -232,14 +240,6 @@
    "source": "NPR",
    "topic": "Education",
    "date": "2026-12-26T12:38:09Z"
-  },
-  {
-   "title": "Sound may someday be an aspect of ice skating judging",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
-   "summary": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
-   "source": "NPR",
-   "topic": "Science",
-   "date": "2026-12-26T00:18:26Z"
   }
  ],
  "lessons": [
@@ -347,410 +347,6 @@
    "model": "gemini-flash-latest"
   },
   {
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870311",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "title": "Lai defends Taiwan after Trump text",
-   "title_zh": "川普發出簡訊後 賴清德為台灣辯護",
-   "paragraphs": [
-    {
-     "en": "President William Lai firmly declared that \"Taiwan is Taiwan\" after news surfaced that US President Donald Trump had referred to the island as Chinese territory in a note to Republican lawmakers. Lai highlighted that a free, democratic society here is crucial for the steady advancement of global high technology and artificial intelligence (AI). He made these statements during a ceremony honoring US Representative Young Kim, who leads an East Asian subcommittee in Congress.",
-     "zh": "在有消息傳出美國總統川普於發給共和黨議員的簡訊中將台灣稱作中國領土後，賴清德總統堅定宣稱「台灣是台灣」。賴總統強調，一個自由民主的台灣，對全球先進科技與人工智慧（AI）的穩定發展至關重要。他是在一場表揚美國聯邦眾議員金映玉的典禮上發表這些言論，金映玉在國會擔任東亞小組委員會主席。"
-    },
-    {
-     "en": "Lai noted that peace across the Taiwan Strait remains critical to international security and economic wealth. To counter authoritarian expansion, the government has boosted military budgets and enhanced societal resilience, believing that true peace comes from national strength. Premier Cho Jung-tai similarly stated that the nation's destiny should not be judged simply by its geographical position, adding that its technological achievements and regional contributions deserve global respect.",
-     "zh": "賴總統指出，台海和平對國際安全與經濟繁榮依然至關重要。為了對抗威權擴張，政府已提高國防預算並強化社會韌性，堅信真正的和平來自國家的實力。行政院長卓榮泰也同樣表示，國家的命運不該僅憑地理位置來評斷，並補充說台灣的科技成就與區域貢獻理應獲得國際社會的尊重。"
-    },
-    {
-     "en": "According to a report by media outlet Axios, a holiday message sent on Trump's behalf warned congressional Republicans that limiting chip shipments to Beijing could trigger a major conflict. The note claimed that Taiwan belongs to China and insisted that an attack would be unavoidable. Trump later echoed these thoughts on social media, appearing to break from Washington's traditional policy of acknowledging Beijing without endorsing its territorial claims.",
-     "zh": "根據媒體《Axios》的一篇報導，一則代表川普在假期期間發出的簡訊警告國會共和黨人，限制晶片輸往北京可能會引發重大衝突。該則訊息宣稱台灣屬於中國，並堅持攻擊將無可避免。川普隨後在社群媒體上附和了這些想法，似乎偏離了華府長期以來僅認知北京立場卻未認可其領土主張的傳統政策。"
-    },
-    {
-     "en": "Taiwan's Ministry of Foreign Affairs (MOFA) responded that such misleading remarks do not help protect the democratic semiconductor supply chain. MOFA spokesperson Hsiao Kuang-wei explained that bilateral ties rely on substantive cooperation rather than words, pointing out that Taiwanese investments support American reindustrialization and create high-paying jobs. The ministry reaffirmed that Beijing has never ruled Taiwan, adding that both sides maintain active communication channels.",
-     "zh": "台灣外交部（MOFA）回應表示，此類誤導言論對維護民主半導體供應鏈毫無幫助。外交部發言人蕭光偉解釋，雙邊關係仰賴實質合作而非空談，並指出台灣的投資支持了美國的再工業化並創造高薪工作。外交部重申北京從未統治過台灣，並補充表示雙方仍保持暢通的溝通管道。"
-    }
-   ],
-   "words": 272,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "crucial",
-     "pos": "adj.",
-     "zh": "至關重要的"
-    },
-    {
-     "word": "expansion",
-     "pos": "n.",
-     "zh": "擴張"
-    },
-    {
-     "word": "resilience",
-     "pos": "n.",
-     "zh": "韌性；復原力"
-    },
-    {
-     "word": "conflict",
-     "pos": "n.",
-     "zh": "衝突"
-    },
-    {
-     "word": "unavoidable",
-     "pos": "adj.",
-     "zh": "無法避免的"
-    },
-    {
-     "word": "substantive",
-     "pos": "adj.",
-     "zh": "實質的"
-    },
-    {
-     "word": "bilateral",
-     "pos": "adj.",
-     "zh": "雙邊的"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "on sb's behalf",
-     "zh": "代表某人"
-    },
-    {
-     "phrase": "break from",
-     "zh": "偏離；背離（傳統或常規）"
-    },
-    {
-     "phrase": "rely on",
-     "zh": "仰賴；依靠"
-    },
-    {
-     "phrase": "point out",
-     "zh": "指出"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)",
-     "explain": "由關係代名詞 who 引導非限定子句，補充說明先行詞金映玉議員（Young Kim）的身分職責。",
-     "example": "He made these statements during a ceremony honoring US Representative Young Kim, who leads an East Asian subcommittee in Congress.",
-     "focus": "who leads an East Asian subcommittee in Congress"
-    },
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "在逗號後使用現在分詞 adding，省略連接詞與相同主詞，表示伴隨發生的補充說明。",
-     "example": "Premier Cho Jung-tai similarly stated that the nation's destiny should not be judged simply by its geographical position, adding that its technological achievements and regional contributions deserve global respect.",
-     "focus": ", adding that its technological achievements and regional contributions deserve global respect"
-    },
-    {
-     "point": "動名詞當主詞 (Gerund as Subject)",
-     "explain": "動名詞片語 limiting chip shipments to Beijing 在 that 子句中充當主詞，代表單一事件。",
-     "example": "According to a report by media outlet Axios, a holiday message sent on Trump's behalf warned congressional Republicans that limiting chip shipments to Beijing could trigger a major conflict.",
-     "focus": "limiting chip shipments to Beijing"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870314",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "title": "Economy to grow 13.62%, Academia Sinica forecasts",
-   "title_zh": "中研院預測經濟將成長13.62%",
-   "paragraphs": [
-    {
-     "en": "Academia Sinica's Institute of Economics has raised its forecast for Taiwan's economic growth this year to 13.62 percent. This is 3.46 percentage points higher than its estimate in July, thanks to strong exports and private investment. The research institute also predicts that the economy will expand by 7.16 percent next year, mainly driven by ongoing worldwide demand for artificial intelligence (AI) infrastructure.",
-     "zh": "中央研究院經濟研究所已將台灣今年的經濟成長預測上調至13.62%。由於強勁的出口和民間投資，這項數字比其7月的估計值高出3.46個百分點。該研究機構還預測，主要在全球對人工智慧（AI）基礎設施的持續需求帶動下，明年經濟將擴張7.16%。"
-    },
-    {
-     "en": "Research fellow Lin Chang-ching said \"demand from global cloud service providers remains robust,\" adding that semiconductor capacity expansion is accelerating. For example, Taiwan Semiconductor Manufacturing Co. (TSMC) is expected to reach a capacity utilization rate of 97 percent next year. Lin also noted that government programs in technology, national defense, and supply chains will continue to support private investment.",
-     "zh": "研究員林常青表示「全球雲端服務供應商的需求依然強勁」，並補充半導體產能擴充正在加速。例如，台灣積體電路製造公司（台積電）明年的產能利用率預計將達到97%。林常青還指出，政府在科技、國防和供應鏈方面的計畫將持續支持民間投資。"
-    },
-    {
-     "en": "This technological growth is expected to boost domestic spending as well. The institute forecasts that private consumption will rise by 3.06 percent next year, aided by higher corporate earnings, minimum-wage increases, and public-sector pay raises. Furthermore, the expansion of AI businesses should translate into higher salaries and bonuses for workers in the private sector.",
-     "zh": "預計這項科技熱潮也將帶動國內支出。該機構預測，在企業獲利增加、基本工資調升以及公部門加薪的助益下，明年民間消費將成長3.06%。此外，人工智慧業務的擴展應會為私部門員工帶來更高的薪資和獎金。"
-    },
-    {
-     "en": "However, experts warn that the economic outlook for the second half of next year is less certain. Tighter United States chip export controls and questions about AI investment profits could disrupt expansion plans. Even so, these restrictions might create new opportunities if global tech firms order custom chips from Taiwanese manufacturers or move investments to Taiwan. Premier Cho Jung-tai also noted that Taiwan's expected growth next year is more than double the estimated global average of about 3 percent.",
-     "zh": "然而，專家警告明年下半年的經濟前景較不確定。美國更嚴格的晶片出口管制以及對人工智慧投資獲利的質疑，可能會打亂擴建計畫。即便如此，如果全球科技公司向台灣製造商訂購客製化晶片或將投資轉移至台灣，這些限制仍可能創造新的機會。行政院長卓榮泰也指出，台灣明年預計的成長率是估計約3%的全球平均成長率的兩倍以上。"
-    }
-   ],
-   "words": 254,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "forecast",
-     "pos": "n.",
-     "zh": "預測"
-    },
-    {
-     "word": "infrastructure",
-     "pos": "n.",
-     "zh": "基礎建設；基礎設施"
-    },
-    {
-     "word": "robust",
-     "pos": "adj.",
-     "zh": "強勁的；穩健的"
-    },
-    {
-     "word": "accelerate",
-     "pos": "v.",
-     "zh": "加速"
-    },
-    {
-     "word": "earnings",
-     "pos": "n.",
-     "zh": "利潤；收益"
-    },
-    {
-     "word": "outlook",
-     "pos": "n.",
-     "zh": "前景；展望"
-    },
-    {
-     "word": "disrupt",
-     "pos": "v.",
-     "zh": "打亂；擾亂"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "thanks to",
-     "zh": "多虧；由於"
-    },
-    {
-     "phrase": "as well",
-     "zh": "也；同樣地"
-    },
-    {
-     "phrase": "translate into",
-     "zh": "轉化為；導致"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "現在分詞片語 (Present Participle Phrase)",
-     "explain": "adding 引導現在分詞片語作補充說明，描述發言者說出該話語時同時補充的事項。",
-     "example": "Research fellow Lin Chang-ching said \"demand from global cloud service providers remains robust,\" adding that semiconductor capacity expansion is accelerating.",
-     "focus": "adding that semiconductor capacity expansion is accelerating"
-    },
-    {
-     "point": "被動語態 (Passive Voice)",
-     "explain": "由「be動詞 (is) + 過去分詞 (expected)」構成被動語態，表示主詞「這項科技成長」被外界所預期。",
-     "example": "This technological growth is expected to boost domestic spending as well.",
-     "focus": "is expected"
-    },
-    {
-     "point": "條件子句 (Conditional Clause)",
-     "explain": "連接詞 if 引導副詞子句表達未來的可能條件，修飾主要子句的發生情境。",
-     "example": "Even so, these restrictions might create new opportunities if global tech firms order custom chips from Taiwanese manufacturers or move investments to Taiwan.",
-     "focus": "if global tech firms order custom chips from Taiwanese manufacturers or move investments to Taiwan"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-   "source": "The Guardian",
-   "topic": "Science",
-   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-   "title_zh": "太空人於第三次太空漫步修復太空站冷卻系統，恢復國際太空站功能",
-   "paragraphs": [
-    {
-     "en": "Two astronauts have completed a major repair mission outside the International Space Station (ISS). American astronaut Anil Menon from the National Aeronautics and Space Administration (NASA) and Canadian astronaut Joshua Kutryk from the Canadian Space Agency (CSA) carried out their third and final spacewalk to fix the station's cooling system. The spacewalk lasted six hours and 27 minutes.",
-     "zh": "兩名太空人已在國際太空站（ISS）外完成了一項重大的修復任務。來自美國國家航空暨太空總署（NASA）的美國太空人阿尼爾·梅農（Anil Menon）與來自加拿大太空總署（CSA）的加拿大太空人約書亞·庫特里克（Joshua Kutryk），進行了他們的第三次也是最後一次太空漫步，以修復該太空站的冷卻系統。這次太空漫步持續了六小時又二十七分鐘。"
-    },
-    {
-     "en": "The emergency repairs were organized after one of the station's two external cooling loops unexpectedly stopped working on December 21. Ground teams tried to solve the issue using standard procedures, but their troubleshooting attempts did not succeed. Because the cooling system is essential to regulate temperatures and keep equipment operating safely, mission controllers decided to replace the broken pump with a spare unit that was already stored on the station.",
-     "zh": "在該太空站的兩個外部冷卻迴路之一於十二月二十一日意外停止運作後，相關單位便安排了這幾次緊急修復行動。地面團隊嘗試使用標準程序來解決問題，但他們的除錯努力並未成功。因為冷卻系統對於調節溫度及維持設備安全運作至關重要，任務管制人員遂決定用太空站上原先已存放的備用組件來更換故障的泵浦。"
-    },
-    {
-     "en": "To complete the replacement, Menon and Kutryk performed three spacewalks in total. During the second spacewalk on December 27, they removed the damaged pump module. In their final outing on Tuesday, the pair connected four fluid lines to secure the spare pump. They also moved the failed hardware to an external platform located on the station's port truss and cleaned up the work site.",
-     "zh": "為了完成更換，梅農和庫特里克總共進行了三次太空漫步。在十二月二十七日的第二次太空漫步中，他們拆卸了受損的泵浦模組。在週二的最後一次出艙任務中，這對搭檔連接了四條液體管線以固定備用泵浦。他們還將故障的硬體移至位於太空站左舷桁架上的外部存放平台，並完成了工作現場的清理。"
-    },
-    {
-     "en": "Following the successful operation, ground controllers activated the newly installed pump, and the cooling loop returned to normal function. Over the next few days, teams will restore electrical power to nonessential systems and scientific payloads that had been shut down temporarily. This mission was the eighth spacewalk for Menon and the fifth for Kutryk, marking the 289th spacewalk supporting the assembly, maintenance, and upgrading of the space station.",
-     "zh": "在任務順利完成之後，地面控制人員啟動了新安裝的泵浦，該冷卻迴路已恢復正常運作。在接下來的幾天裡，團隊將為先前被刻意暫時關閉的非必要系統與科學酬載恢復電力。這次任務是梅農的第八次太空漫步，也是庫特里克的第五次，並象徵著支援太空站組裝、維護與升級的第二百八十九次太空漫步。"
-    }
-   ],
-   "words": 260,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "restore",
-     "pos": "v.",
-     "zh": "恢復；修復"
-    },
-    {
-     "word": "external",
-     "pos": "adj.",
-     "zh": "外部的"
-    },
-    {
-     "word": "regulate",
-     "pos": "v.",
-     "zh": "調節；調控"
-    },
-    {
-     "word": "procedure",
-     "pos": "n.",
-     "zh": "程序；步驟"
-    },
-    {
-     "word": "essential",
-     "pos": "adj.",
-     "zh": "不可或缺的；極為重要的"
-    },
-    {
-     "word": "platform",
-     "pos": "n.",
-     "zh": "平台"
-    },
-    {
-     "word": "activate",
-     "pos": "v.",
-     "zh": "啟動；使運作"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "carry out",
-     "zh": "進行；執行"
-    },
-    {
-     "phrase": "shut down",
-     "zh": "關閉；停止運作"
-    },
-    {
-     "phrase": "in total",
-     "zh": "總共"
-    },
-    {
-     "phrase": "clean up",
-     "zh": "清理；收拾"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "不定詞作副詞表目的 (Infinitive of Purpose)",
-     "explain": "不定詞片語「to fix...」在此作副詞修飾主要動詞片語「carried out」，用以說明進行太空漫步的「目的」。",
-     "example": "American astronaut Anil Menon from the National Aeronautics and Space Administration (NASA) and Canadian astronaut Joshua Kutryk from the Canadian Space Agency (CSA) carried out their third and final spacewalk to fix the station's cooling system.",
-     "focus": "to fix the station's cooling system"
-    },
-    {
-     "point": "關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)",
-     "explain": "關係代名詞「that」在此作為形容詞子句中的主詞，修飾先行詞「a spare unit」，說明該備用組件先前已被存放於太空站上。",
-     "example": "Because the cooling system is essential to regulate temperatures and keep equipment operating safely, mission controllers decided to replace the broken pump with a spare unit that was already stored on the station.",
-     "focus": "that was already stored on the station"
-    },
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "逗號後使用現在分詞「marking」引導分詞構句，用以表示伴隨結果或補充說明，相當於對等子句「and it marked...」。",
-     "example": "This mission was the eighth spacewalk for Menon and the fifth for Kutryk, marking the 289th spacewalk supporting the assembly, maintenance, and upgrading of the space station.",
-     "focus": "marking the 289th spacewalk supporting the assembly, maintenance, and upgrading of the space station"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
-   "title_zh": "加州最壯麗的公路正崩落至太平洋中。它能存活下去嗎？",
-   "paragraphs": [
-    {
-     "en": "California's Highway 1 is famous for its breathtaking views of the Pacific Ocean and towering coastal cliffs. Millions of travelers visit the Big Sur section between Los Angeles and San Francisco each year. However, this scenic route has faced relentless destruction since construction began over a century ago. Severe storms, wildfires, and violent ocean waves continuously trigger destructive landslides, forcing the highway to shut down repeatedly.",
-     "zh": "加州一號公路以太平洋與高聳海岸懸崖的壯麗景色聞名。每年有數百萬旅客造訪位於洛杉磯與舊金山之間的大索爾（Big Sur）路段。然而，自一個多世紀前開始動工以來，這條景觀公路便面臨著持續不斷的破壞。強烈風暴、野火和洶湧的海浪持續引發破壞性的土石流，迫使該公路屢次關閉。"
-    },
-    {
-     "en": "The road opened in 1937 after 18 difficult years of construction, built along unstable slopes where tectonic forces meet. Dr. Cheryl Hapke, a coastal geologist, explained that \"it wasn’t a good place to put a highway.\" Deep underground, earth slowly shifts, and heavy winter rainfall puts immense pressure on the hillsides. In 2017, the catastrophic Mud Creek landslide buried a quarter-mile section under 65 feet of debris.",
-     "zh": "這條公路在經歷了長達十八年的艱辛建設後於 1937 年通車，是沿著板塊構造力交會的不穩定邊坡而建。海岸地質學家謝麗爾・哈普克（Cheryl Hapke）博士解釋說，「那裡不是建造公路的好地方。」在地表深處，泥沙緩慢移動，而冬季的強降雨則給山坡帶來巨大壓力。2017 年，災難性的泥溪土石流（Mud Creek landslide）將長達四分之一英里的路段掩埋在深達六十五英尺的土石之下。"
-    },
-    {
-     "en": "Maintaining this fragile connection is both vital and costly. Tourism accounts for about 90 percent of the local economy, but frequent road closures severely harm businesses. One major landslide shut down part of the route from January 2023 to June 2024, costing roughly 88 million dollars in repairs. Over the past six years alone, California has spent about 312 million dollars on emergency work along the highway.",
-     "zh": "維護這條脆弱的通道既至關重要且耗資不菲。觀光業約占當地經濟的百分之九十，但頻繁的道路封閉嚴重傷害了當地商家。一次大型土石流導致該路線的部分路段從 2023 年 1 月關閉至 2024 年 6 月，花費了大約八千八百萬美元的修復費用。光是在過去六年間，加州就在這條公路的緊急修復工程上花費了約三億一千兩百萬美元。"
-    },
-    {
-     "en": "Climate change is worsening the crisis by bringing stronger storms and intense heat. To protect the highway, engineers now use agile spider excavators and collect data through daily drone flights. Researchers are also teaming up with NASA's Jet Propulsion Laboratory to detect ground movements before catastrophic slides occur. Even with advanced technology, experts still wonder whether the iconic road can truly survive.",
-     "zh": "氣候變遷帶來更強烈的風暴與酷熱，使這場危機雪上加霜。為了保護這條公路，工程師現在使用靈活的蜘蛛型挖掘機，並透過每日的無人機飛行收集資料。研究人員也與美國國家航空暨太空總署（NASA）的噴射推進實驗室合作，在災難性土石崩塌發生前偵測地面運動。即便擁有先進科技，專家們仍然懷疑這條標誌性的公路是否真能存活下去。"
-    }
-   ],
-   "words": 262,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "scenic",
-     "pos": "adj.",
-     "zh": "風景優美的"
-    },
-    {
-     "word": "relentless",
-     "pos": "adj.",
-     "zh": "持續不斷的；無情的"
-    },
-    {
-     "word": "geologist",
-     "pos": "n.",
-     "zh": "地質學家"
-    },
-    {
-     "word": "catastrophic",
-     "pos": "adj.",
-     "zh": "災難性的"
-    },
-    {
-     "word": "fragile",
-     "pos": "adj.",
-     "zh": "脆弱的"
-    },
-    {
-     "word": "closure",
-     "pos": "n.",
-     "zh": "關閉；封閉"
-    },
-    {
-     "word": "iconic",
-     "pos": "adj.",
-     "zh": "具代表性的；標誌性的"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "shut down",
-     "zh": "關閉；停工"
-    },
-    {
-     "phrase": "account for",
-     "zh": "占（比例）"
-    },
-    {
-     "phrase": "team up with",
-     "zh": "與…合作"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "由現在分詞片語「forcing...」構成分詞構句，修飾前方的整件事，用以表示隨之而來的結果。",
-     "example": "Severe storms, wildfires, and violent ocean waves continuously trigger destructive landslides, forcing the highway to shut down repeatedly.",
-     "focus": "forcing the highway to shut down repeatedly"
-    },
-    {
-     "point": "不定詞表目的 (Infinitive of Purpose)",
-     "explain": "句首使用「To + 原形動詞」的不定詞片語，用來說明主詞採取後續行動所要達成的目的。",
-     "example": "To protect the highway, engineers now use agile spider excavators and collect data through daily drone flights.",
-     "focus": "To protect the highway"
-    },
-    {
-     "point": "名詞子句作受詞 (Noun Clause as Object)",
-     "explain": "由連接詞「whether」所引導的名詞子句，在主要子句中作為及物動詞「wonder」的受詞，表達「是否」之意。",
-     "example": "Even with advanced technology, experts still wonder whether the iconic road can truly survive.",
-     "focus": "whether the iconic road can truly survive"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
    "link": "https://lite.cnn.com/2026/12/29/weather/west-coast-storms-el-nino",
    "source": "CNN",
    "topic": "Weather",
@@ -841,105 +437,6 @@
      "explain": "逗號後的關係代名詞 which 引導非限定形容詞子句，指代前面整件事（較溫暖的空氣能容納更多水氣）。",
      "example": "In addition, global climate change allows warmer air to hold more moisture, which makes these storms even more intense.",
      "focus": ", which makes these storms even more intense"
-    }
-   ],
-   "model": "gemini-flash-latest"
-  },
-  {
-   "link": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Education",
-   "title": "Special educational needs reform rollout 'patchy', minister says",
-   "title_zh": "特殊教育需求改革推行「參差不齊」，部長坦言",
-   "paragraphs": [
-    {
-     "en": "The rollout of a key programme to improve support for pupils with special educational needs and disabilities (SEND) in England is uneven across different areas. Schools minister Georgia Gould admitted that the current situation is a \"huge postcode lottery.\" The British government introduced the Experts at Hand initiative in September to send specialists into regular classrooms. These experts assist children who struggle with communication challenges or show signs of undiagnosed developmental conditions.",
-     "zh": "英格蘭一項旨在改善特殊教育需求與障礙（SEND）學童支援的關鍵計畫，在不同地區的推行情況參差不齊。學校事務部長喬治亞．古爾德（Georgia Gould）坦言，目前的狀況是「全憑郵遞區號碰運氣的巨大抽獎」。英國政府於九月推出了「專家在身邊」（Experts at Hand）倡議，將專案人員派駐進普通課堂中。這些專家會協助在溝通上面臨挑戰，或展現出未經診斷之發展狀況跡象的孩子。"
-    },
-    {
-     "en": "Under this project, speech therapists, psychologists, and occupational specialists visit mainstream schools to work directly with learners and support teachers. They help identify learning difficulties, emotional troubles, and fine motor challenges, such as learning how to hold a pencil. A major benefit is that children can receive early assistance immediately without having to wait for formal medical evaluations. The government has promised 1.8 billion pounds over three years to expand these services nationwide.",
-     "zh": "在這項專案下，語言治療師、心理學家和職能治療專家會前往普通學校，直接與學生互動並支援教師。他們協助辨識學習困難、情緒困擾以及精細動作挑戰，例如學習如何握筆。一項重大好處是，孩子們無須等待正式的醫療評估，便能立即獲得早期協助。政府已承諾在未來三年內投入十八億英鎊，以在全國各地擴大這些服務。"
-    },
-    {
-     "en": "However, local authorities warn that a severe shortage of trained professionals threatens the success of the plan. Organizations representing local councils stated that speech therapists and psychologists are in critically short supply, especially in rural and isolated communities. Earlier surveys indicated that nearly two-thirds of council and National Health Service (NHS) services suffered from inadequate staffing levels before the initiative was even introduced. Furthermore, health service budget cuts make hiring additional staff difficult.",
-     "zh": "然而，地方當局警告，受過培訓的專業人員嚴重短缺，恐將危及該計畫的成效。代表地方議會的組織表示，語言治療師和心理學家極度匱乏，特別是在鄉村與偏遠社區。先前的調查顯示，早在該倡議推出之前，近三分之二的市議會和英國國家醫療服務體系（NHS）服務就苦於人員編制不足的問題。此外，醫療保健服務的預算削減也使得聘僱額外員工變得相當困難。"
-    },
-    {
-     "en": "To address these shortages, the government has promised 26 million pounds to train at least 200 educational psychologists annually across this year and next year. Another 15 million pounds will fund advanced therapy positions over three years. Despite the ongoing challenges, frontline specialists in London say the initiative is already helping pupils receive timely assistance, avoiding months of waiting and making classrooms more inclusive.",
-     "zh": "為了因應這些短缺問題，政府承諾提供兩千六百萬英鎊，在今年與明年期間每年培訓至少兩百名教育心理學家。另有由三年期提供的一千五百萬英鎊，將資助進階治療師職位。儘管挑戰依然存在，倫敦的第一線專家表示，該倡議已經在幫助學生獲得即時協助，免去了數個月的等待，並使教室變得更具包容性。"
-    }
-   ],
-   "words": 282,
-   "v": 2,
-   "vocab": [
-    {
-     "word": "specialist",
-     "pos": "n.",
-     "zh": "專科人員，專家"
-    },
-    {
-     "word": "evaluation",
-     "pos": "n.",
-     "zh": "評估，鑑定"
-    },
-    {
-     "word": "authority",
-     "pos": "n.",
-     "zh": "當局，官方機構"
-    },
-    {
-     "word": "severe",
-     "pos": "adj.",
-     "zh": "嚴重的"
-    },
-    {
-     "word": "inadequate",
-     "pos": "adj.",
-     "zh": "不足的，不充分的"
-    },
-    {
-     "word": "inclusive",
-     "pos": "adj.",
-     "zh": "具包容性的，融合的"
-    },
-    {
-     "word": "address",
-     "pos": "v.",
-     "zh": "處理，應對"
-    }
-   ],
-   "phrases": [
-    {
-     "phrase": "struggle with",
-     "zh": "努力應對；為…所苦"
-    },
-    {
-     "phrase": "in short supply",
-     "zh": "供應短缺；匱乏"
-    },
-    {
-     "phrase": "suffer from",
-     "zh": "受…之苦；遭受"
-    }
-   ],
-   "grammar": [
-    {
-     "point": "不定詞表示目的 (Infinitive of Purpose)",
-     "explain": "不定詞片語在句中作副詞修飾主要子句，用來清楚說明英國政府引進該倡議的具體目的。",
-     "example": "The British government introduced the Experts at Hand initiative in September to send specialists into regular classrooms.",
-     "focus": "to send specialists into regular classrooms"
-    },
-    {
-     "point": "關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)",
-     "explain": "關係代名詞 who 引導形容詞子句修飾先行詞 children，並在該子句中擔任主詞角色。",
-     "example": "These experts assist children who struggle with communication challenges or show signs of undiagnosed developmental conditions.",
-     "focus": "who struggle with communication challenges or show signs of undiagnosed developmental conditions"
-    },
-    {
-     "point": "介系詞後面接動名詞 (Gerund after a Preposition)",
-     "explain": "介系詞 without 後方須接動名詞 having，用來表示「不必經過等待」的狀態。",
-     "example": "A major benefit is that children can receive early assistance immediately without having to wait for formal medical evaluations.",
-     "focus": "without having to wait"
     }
    ],
    "model": "gemini-flash-latest"
