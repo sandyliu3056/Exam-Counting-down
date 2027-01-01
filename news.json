@@ -1,53 +1,165 @@
 {
- "updated": "2026-12-31T01:54:57Z",
+ "updated": "2027-01-01T02:06:04Z",
  "items": [
+  {
+   "title": "Trump signs law to expedite Taiwan arms sales",
+   "link": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870425",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2027-01-01T00:00:00Z"
+  },
+  {
+   "title": "Taiwan to experience colder weather for seven days",
+   "link": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870426",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2027-01-01T00:00:00Z"
+  },
+  {
+   "title": "Taiwan-made ROV reaches 1,059m depth for first time",
+   "link": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870427",
+   "summary": "",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "date": "2027-01-01T00:00:00Z"
+  },
+  {
+   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+   "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-31T22:48:10Z"
+  },
+  {
+   "title": "BBC Inside Science",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
+   "summary": "What does 2027 have in store for science?",
+   "source": "BBC",
+   "topic": "Science",
+   "date": "2026-12-31T21:00:00Z"
+  },
   {
    "title": "California's Rose Parade postponed for first time ever over relentless storm",
    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
    "source": "BBC",
    "topic": "Science",
-   "date": "2026-12-31T01:34:18Z"
+   "date": "2026-12-31T18:59:27Z"
   },
   {
-   "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-   "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-   "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+   "title": "2026 was the year that AI became impossible to ignore",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+   "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+   "source": "NPR",
+   "topic": "Tech",
+   "date": "2026-12-31T17:31:03Z"
+  },
+  {
+   "title": "Wildcats breed in England for first time in a century",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+   "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
    "source": "BBC",
    "topic": "Science",
-   "date": "2026-12-31T00:10:50Z"
+   "date": "2026-12-31T16:30:59Z"
   },
   {
-   "title": "China’s economy weakening: report",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870375",
+   "title": "Falcons release James Pearce Jr. following troubled 2-year stint with team",
+   "link": "https://lite.cnn.com/2026/12/31/sport/falcons-release-james-pearce-jr",
    "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-31T00:00:00Z"
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-31T12:00:00Z"
   },
   {
-   "title": "MODA launches lookup service after MyData leak",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870376",
+   "title": "America’s newest national park is in Georgia",
+   "link": "https://lite.cnn.com/2026/12/31/travel/ocmulgee-mounds-national-park-georgia",
    "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-31T00:00:00Z"
+   "source": "CNN",
+   "topic": "Travel",
+   "date": "2026-12-31T12:00:00Z"
   },
   {
-   "title": "DPP, KMT call for investigation of controversial CUPP",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870377",
+   "title": "Trump signs law banning Chinese cars from US for 15 years",
+   "link": "https://lite.cnn.com/2026/12/31/business/trump-china-car-ban-hnk",
    "summary": "",
-   "source": "Taipei Times",
-   "topic": "Taiwan",
-   "date": "2026-12-31T00:00:00Z"
+   "source": "CNN",
+   "topic": "Business",
+   "date": "2026-12-31T12:00:00Z"
   },
   {
-   "title": "UK study finds Black and Asian women much less likely to have successful IVF",
-   "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
-   "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby,…",
+   "title": "What I learned from the world’s healthiest people. (It’s not what you think)",
+   "link": "https://lite.cnn.com/2026/12/31/health/blue-zones-longevity-neighborhoods",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Health",
+   "date": "2026-12-31T12:00:00Z"
+  },
+  {
+   "title": "High-consequence, must-watch games await NFL’s penultimate week of 2026 regular season",
+   "link": "https://lite.cnn.com/2026/12/31/sport/nfl-week-17-must-watch-games",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Sports",
+   "date": "2026-12-31T12:00:00Z"
+  },
+  {
+   "title": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel",
+   "link": "https://lite.cnn.com/2026/12/31/business/2027-oil-prices-iran-war",
+   "summary": "",
+   "source": "CNN",
+   "topic": "Business",
+   "date": "2026-12-31T12:00:00Z"
+  },
+  {
+   "title": "Scientists taking ingenious steps in search for aliens",
+   "link": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+   "summary": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Another year without a hint of alien contact. Yet a leading expert has said the search for life…",
    "source": "The Guardian",
    "topic": "Science",
-   "date": "2026-12-30T23:44:12Z"
+   "date": "2026-12-31T08:00:45Z"
+  },
+  {
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "source": "BBC",
+   "topic": "Tech",
+   "date": "2026-12-31T07:20:23Z"
+  },
+  {
+   "title": "Wildcats breed in English countryside for first time in more than a century",
+   "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+   "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they were driven to…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-31T07:00:45Z"
+  },
+  {
+   "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
+   "link": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
+   "summary": "Several field trials are under way to explore potential of enhanced rock weathering for carbon storage Enhanced rock weathering is a CO 2 storage technique that has been talked about for many years. Rock is ground into…",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "date": "2026-12-31T06:00:44Z"
+  },
+  {
+   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+   "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-31T06:00:42Z"
+  },
+  {
+   "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+   "link": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
+   "summary": "Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided the spark for the…",
+   "source": "The Guardian",
+   "topic": "Science",
+   "date": "2026-12-31T05:00:41Z"
   },
   {
    "title": "Mums who pushed for online safety changes get New Year Honours",
@@ -58,12 +170,12 @@
    "date": "2026-12-30T22:32:39Z"
   },
   {
-   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-   "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-   "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-30T19:50:05Z"
+   "title": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+   "summary": "It was a big year for species discovery. Scientists identified the first new species of cat and penguin in more than a century. And many more, less charismatic, critters.",
+   "source": "NPR",
+   "topic": "Science",
+   "date": "2026-12-30T22:24:17Z"
   },
   {
    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -74,22 +186,6 @@
    "date": "2026-12-30T18:02:06Z"
   },
   {
-   "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
-   "link": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
-   "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-30T17:59:14Z"
-  },
-  {
-   "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
-   "link": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
-   "summary": "Award-winning display of art containing ‘bone china’ from deceased cetaceans with focus on impact of noise pollution White clay sculptures containing bone from a whale stranded on the west coast of Scotland form the…",
-   "source": "The Guardian",
-   "topic": "Environment",
-   "date": "2026-12-30T16:00:24Z"
-  },
-  {
    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
@@ -98,59 +194,11 @@
    "date": "2026-12-30T15:32:19Z"
   },
   {
-   "title": "Butterfly numbers booming in an 'unlikely spot'",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-   "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
-   "source": "BBC",
-   "topic": "Science",
-   "date": "2026-12-30T14:14:11Z"
-  },
-  {
    "title": "AI advances could weaken internet encryption, US agencies warn",
    "link": "https://lite.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography",
    "summary": "",
    "source": "CNN",
    "topic": "Tech",
-   "date": "2026-12-30T12:00:00Z"
-  },
-  {
-   "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
-   "link": "https://lite.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Business",
-   "date": "2026-12-30T12:00:00Z"
-  },
-  {
-   "title": "A smoke grenade in peanut butter. 5 relic cannonballs. Freddy Krueger-like claws. Here are TSA’s top finds in 2026",
-   "link": "https://lite.cnn.com/2026/12/30/travel/tsa-top-finds-2026",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Travel",
-   "date": "2026-12-30T12:00:00Z"
-  },
-  {
-   "title": "What to watch from the College Football Playoff quarterfinals",
-   "link": "https://lite.cnn.com/2026/12/30/sport/college-football-playoff-quarterfinals",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Sports",
-   "date": "2026-12-30T12:00:00Z"
-  },
-  {
-   "title": "The hidden reasons Americans aren’t having fun anymore",
-   "link": "https://lite.cnn.com/2026/12/30/business/zoning-fun-nightlife-entertainment",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Business",
-   "date": "2026-12-30T12:00:00Z"
-  },
-  {
-   "title": "Maybe that AI wedding that scared everyone wasn’t such a bad thing?",
-   "link": "https://lite.cnn.com/2026/12/30/business/openai-agents-marriage-daughter-analysis",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Business",
    "date": "2026-12-30T12:00:00Z"
   },
   {
@@ -162,28 +210,12 @@
    "date": "2026-12-30T12:00:00Z"
   },
   {
-   "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-   "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-   "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-30T11:46:55Z"
-  },
-  {
    "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
    "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
    "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
    "source": "NPR",
    "topic": "Health",
    "date": "2026-12-30T10:00:00Z"
-  },
-  {
-   "title": "Newly released government files show concerns over George Best's funeral funding",
-   "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
-   "source": "BBC",
-   "topic": "Education",
-   "date": "2026-12-30T01:20:21Z"
   },
   {
    "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
@@ -208,175 +240,821 @@
    "source": "NPR",
    "topic": "Science",
    "date": "2026-12-29T20:40:14Z"
-  },
-  {
-   "title": "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive",
-   "link": "https://lite.cnn.com/2026/12/29/weather/west-coast-storms-el-nino",
-   "summary": "",
-   "source": "CNN",
-   "topic": "Weather",
-   "date": "2026-12-29T12:00:00Z"
-  },
-  {
-   "title": "Best of 2026: Can red light masks really slow ageing? – podcast",
-   "link": "https://www.theguardian.com/science/audio/2026/dec/29/best-of-2026-can-red-light-masks-really-slow-ageing-podcast",
-   "summary": "Home red-light therapy devices have exploded in popularity as masks, body wraps and mittens promise to reduce wrinkles, redness and acne. But do the claims stack up, and what other benefits are scientists…",
-   "source": "The Guardian",
-   "topic": "Science",
-   "date": "2026-12-29T05:00:39Z"
-  },
-  {
-   "title": "The president is now in charge of picking the head of the Copyright Office",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-   "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
-   "source": "NPR",
-   "topic": "Tech",
-   "date": "2026-12-27T10:00:00Z"
-  },
-  {
-   "title": "Trump dismantled the Education Department. Here's how Democrats can respond",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6045927/trump-dismantled-the-education-department-heres-how-democrats-can-respond",
-   "summary": "The Trump administration has made good on its promise to dismantle the U.S. Department of Education. Here's what a Democratic-controlled Congress can do to change that.",
-   "source": "NPR",
-   "topic": "Education",
-   "date": "2026-12-26T12:38:09Z"
   }
  ],
  "lessons": [
   {
-   "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "topic": "Education",
-   "title": "Newly released government files show concerns over George Best's funeral funding",
-   "title_zh": "新公開的政府檔案顯示對喬治·貝斯特葬禮資助的擔憂",
+   "link": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870425",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "title": "Trump signs law to expedite Taiwan arms sales",
+   "title_zh": "川普簽署法案加速對台軍售",
    "paragraphs": [
     {
-     "en": "More than seven hundred government files from 2002 to 2007 have been released by the Public Record Office of Northern Ireland (PRONI). These documents reveal that several officials and politicians received complaints about using public funds for the funeral of football legend George Best. The famous Manchester United player passed away in November 2005, and tens of thousands of mourners attended his memorial service at Stormont.",
-     "zh": "北愛爾蘭公共紀錄辦公室（PRONI）釋出了七百多份2002年至2007年間的政府檔案。這些文件顯示，有數位官員與政治人物收到了對於使用公帑支付足球傳奇球星喬治·貝斯特（George Best）葬禮費用的抱怨。這位著名的曼徹斯特聯隊球員於2005年11月逝世，數萬名哀悼者前往斯托蒙特（Stormont）參加了他的追思儀式。"
+     "en": "United States President Donald Trump has signed the PORCUPINE Act into law to accelerate arms deliveries to Taiwan. According to the White House, this new legislation seeks to speed up defense transfers by shortening legislative review timelines and permitting third-party countries to supply American-made military equipment to Taiwan without needing direct approval from the US president.",
+     "zh": "美國總統唐納．川普已簽署《豪豬法案》，使其正式生效，以加速對台灣的武器交付。根據白宮的說法，這項新法案旨在透過縮短國會審查時間，並允許第三方國家向台灣提供美製軍事裝備而無須取得美國總統直接同意，藉此加快防衛物資的移交。"
     },
     {
-     "en": "Letters sent to politicians, mostly from Scotland, expressed serious concerns about using taxpayers' money. Some writers worried about setting an unfair precedent, asking whether other football stars would receive the same privilege. Another writer claimed that Best had earned enough to cover his own expenses. However, officials explained that moving the funeral to Stormont protected local businesses from financial losses and allowed the region to present itself positively to the world.",
-     "zh": "寄給政治人物的信件多半來自蘇格蘭，對使用納稅人的錢表達了嚴肅的擔憂。有些寫信者擔心這會開創不公平的先例，詢問其他足球巨星是否也會享有相同的特權。另一位寫信者則主張貝斯特生前賺的錢已足夠支付自己的花費。然而，官員解釋將葬禮移至斯托蒙特能保護當地商家免受財務損失，並讓該地區能向全世界展現正面的形象。"
+     "en": "The measure amends the US Arms Export Control Act, placing Taiwan on equal standing with NATO members and key allies. Under these new provisions, the required congressional notification period for qualifying weapons sales to Taiwan is reduced from thirty days to fifteen days. Furthermore, the law instructs the US Department of State to examine the feasibility of expedited transfer procedures from partners such as Japan, South Korea, and Australia.",
+     "zh": "該措施修改了美國的《武器出口管制法》，使台灣享有與北約成員國及重要盟友同等的地位。在這些新條款之下，符合資格的對台軍售案所需的國會通知期從三十天縮短至十五天。此外，該法案指示美國國務院研議來自日本、南韓及澳洲等夥伴國家的快速移交程序之可行性。"
     },
     {
-     "en": "The newly released records also shed light on other interesting historical decisions. In 2006, officials saved the historic vessel SS Nomadic, which had once carried passengers to the Titanic in 1912, from being destroyed in a scrap yard. It was later bought at auction and turned into a popular visitor attraction. Around the same time, discussions with the creators of Sesame Street resulted in a children's television programme called Sesame Tree, which aimed to teach young people about respect and understanding in a divided society.",
-     "zh": "這些新公開的紀錄也讓人更清楚了解其他有趣的歷史決策。2006年，官員拯救了歷史船隻「游牧號」（SS Nomadic），該船曾於1912年運送乘客登上鐵達尼號（Titanic），避免了在拆船廠被報廢的命運。它後來在拍賣會上被買下，並轉變成熱門的觀光景點。大約同一時期，與《芝麻街》（Sesame Street）製作團隊的討論催生了名為《芝麻樹》（Sesame Tree）的兒童電視節目，旨在教導生活在分歧社會中的年輕世代尊重與理解。"
+     "en": "Lawmakers in Washington demonstrated clear bipartisan backing for the legislation before it became law. Republican Senator Pete Ricketts introduced the bill in May 2025, and Democratic Senator Chris Coons served as a cosponsor. Stressing regional security, Ricketts described Taiwan as \"a partner ready and willing to provide for its own self-defense.\" The proposal passed the Senate unanimously in December 2025 and cleared the House on December 16.",
+     "zh": "華府的國會議員在該法案成為法律之前，展現了明確的跨黨派支持。共和黨參議員皮特．里基茨於2025年5月提出該法案，民主黨參議員克里斯．庫恩斯則擔任共同提案人。里基茨強調區域安全，並將台灣形容為「一個隨時準備好且願意為自我防衛盡力的夥伴」。該提案於2025年12月在參議院獲得全體一致通過，並於12月16日在眾議院順利過關。"
     },
     {
-     "en": "Finally, the files show debates over secondary school admissions following the end of the 11-plus examination. Although officials explored various selection systems, grammar schools resisted models that did not involve tests. Consequently, entrance tests continued to be widely used, shaping the educational system for years to come.",
-     "zh": "最後，這些檔案展示了在廢除11歲升學考試（11-plus examination）後，關於中學入學標準的辯論。儘管官員探討了各種篩選制度，文法學校（grammar schools）仍抵制不含考試的模式。結果，入學測驗仍持續被廣泛使用，並在往後數年影響著該教育體系。"
+     "en": "Officials in Taipei welcomed the enactment of the law and thanked American leaders for their firm assistance. Major General Weng Yu-heng from the Ministry of National Defense expressed optimism that a fourteen-billion-dollar weapons package would move forward as planned. In addition, Ministry of Foreign Affairs spokesman Hsiao Kuang-wei stated that the law improves administrative efficiency and strengthens the island's deterrence capabilities against outside aggression.",
+     "zh": "台北的官員對該法的制定表示歡迎，並感謝美國領導人的堅定協助。國防部的翁予恒少將表示，軍方對一項價值一百四十億美元的軍售案將如期推進感到樂觀。此外，外交部發言人蕭光偉表示，該法提高了行政效率，並強化了台灣抵禦外來侵略的嚇阻能力。"
     }
    ],
-   "words": 269,
+   "words": 256,
    "v": 2,
    "vocab": [
     {
-     "word": "reveal",
+     "word": "accelerate",
      "pos": "v.",
-     "zh": "揭露，透露"
+     "zh": "加速，促進"
     },
     {
-     "word": "mourner",
+     "word": "legislation",
      "pos": "n.",
-     "zh": "哀悼者"
+     "zh": "法規，法律"
     },
     {
-     "word": "precedent",
+     "word": "provision",
      "pos": "n.",
-     "zh": "先例"
+     "zh": "條款，規定"
     },
     {
-     "word": "privilege",
+     "word": "feasibility",
      "pos": "n.",
-     "zh": "特權，殊榮"
+     "zh": "可行性"
     },
     {
-     "word": "vessel",
+     "word": "unanimously",
+     "pos": "adv.",
+     "zh": "全體一致地"
+    },
+    {
+     "word": "optimism",
      "pos": "n.",
-     "zh": "大船，船艦"
+     "zh": "樂觀"
     },
     {
-     "word": "resist",
-     "pos": "v.",
-     "zh": "抵制，反對"
-    },
-    {
-     "word": "admission",
+     "word": "deterrence",
      "pos": "n.",
-     "zh": "入學許可，進入"
+     "zh": "嚇阻，威懾"
     }
    ],
    "phrases": [
     {
-     "phrase": "pass away",
-     "zh": "去世，病逝"
+     "phrase": "sign into law",
+     "zh": "簽署（法案）使之生效"
     },
     {
-     "phrase": "shed light on",
-     "zh": "闡明，讓人更清楚了解"
+     "phrase": "speed up",
+     "zh": "加快，加速"
     },
     {
-     "phrase": "turn into",
-     "zh": "轉變成，化為"
+     "phrase": "move forward",
+     "zh": "推進，展開"
     },
     {
-     "phrase": "result in",
-     "zh": "導致，造成"
+     "phrase": "as planned",
+     "zh": "按照原定計畫"
     }
    ],
    "grammar": [
     {
-     "point": "現在完成式被動語態 (Present Perfect Passive)",
-     "explain": "由 have been 加上過去分詞 released 構成現在完成式被動語態，表示檔案已經被公開。",
-     "example": "More than seven hundred government files from 2002 to 2007 have been released by the Public Record Office of Northern Ireland (PRONI).",
-     "focus": "have been released"
+     "point": "不定詞表目的 (Infinitive of Purpose)",
+     "explain": "句中的不定詞片語「to accelerate...」置於句尾，用來說明川普總統簽署該法案的目的。",
+     "example": "United States President Donald Trump has signed the PORCUPINE Act into law to accelerate arms deliveries to Taiwan.",
+     "focus": "to accelerate arms deliveries to Taiwan"
     },
     {
-     "point": "分詞構句 (Participle Construction)",
-     "explain": "以現在分詞 asking 引導逗號隔開的子句，表示伴隨主要動作產生的情態或補充說明。",
-     "example": "Some writers worried about setting an unfair precedent, asking whether other football stars would receive the same privilege.",
-     "focus": "asking whether other football stars would receive the same privilege"
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "由現在分詞 Stressing 開頭的分詞片語置於句首，表示主詞進行主要動作時的伴隨狀態或背景。",
+     "example": "Stressing regional security, Ricketts described Taiwan as \"a partner ready and willing to provide for its own self-defense.\"",
+     "focus": "Stressing regional security"
     },
     {
-     "point": "非限定關係子句 (Non-defining Relative Clause)",
-     "explain": "關係代名詞 which 前面加上逗號，用來補充說明先行詞 SS Nomadic 的過往經歷。",
-     "example": "In 2006, officials saved the historic vessel SS Nomadic, which had once carried passengers to the Titanic in 1912, from being destroyed in a scrap yard.",
-     "focus": "which had once carried passengers to the Titanic in 1912"
+     "point": "名詞子句作受詞 (Noun Clause as Object)",
+     "explain": "由連接詞 that 引導的完整子句，置於述說動詞 stated 之後，充當該動詞的受詞。",
+     "example": "In addition, Ministry of Foreign Affairs spokesman Hsiao Kuang-wei stated that the law improves administrative efficiency and strengthens the island's deterrence capabilities against outside aggression.",
+     "focus": "that the law improves administrative efficiency and strengthens the island's deterrence capabilities against outside aggression"
     }
    ],
    "model": "gemini-flash-latest"
   },
   {
-   "link": "https://lite.cnn.com/2026/12/29/weather/west-coast-storms-el-nino",
-   "source": "CNN",
-   "topic": "Weather",
-   "title": "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive",
-   "title_zh": "連續風暴威脅加州引發洪水與十一英尺積雪，聖嬰現象冬季進入全面爆發期",
+   "link": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870427",
+   "source": "Taipei Times",
+   "topic": "Taiwan",
+   "title": "Taiwan-made ROV reaches 1,059m depth for first time",
+   "title_zh": "台灣製造水下無人載具首次下潛達1,059公尺深度",
    "paragraphs": [
     {
-     "en": "A series of powerful winter storms fueled by atmospheric rivers is hitting California. Atmospheric rivers are long, narrow bands of intense moisture in the sky that can release massive amounts of rain and snow. These continuous storms are already soaking the region and creating serious risks of flooding and travel delays across the state.",
-     "zh": "一連串由「大氣河流」驅動的強烈冬季風暴正在襲擊加州。大氣河流是天空中狹長且含有豐富水氣的帶狀區域，能夠釋放大量的雨水和降雪。這些連續不斷的風暴已經浸濕了該地區，並在全州各地引發了嚴重的洪水和交通延誤風險。"
+     "en": "A Taiwan-made remotely operated underwater vehicle (ROV) has traveled deeper than 1,000 meters for the first time. The developer announced yesterday that this achievement represents an important milestone for the country's deep-sea exploration abilities. The underwater craft, known as the Explorer-2000, successfully descended to a depth of 1,059 meters in waters southwest of Siaoliuciou on Thursday last week. During this historic dive, it recorded close-up video footage of marine creatures that live in the deep ocean.",
+     "zh": "一台台灣製造的遠端遙控水下載具（ROV）首次潛入超過一千公尺的深海。開發單位昨日表示，這項成就代表了該國深海研究能力的重要里程碑。這艘名為「航行者二千」（Explorer-2000）的水下載具於上週四在小琉球西南方海域成功下潛至一千零五十九公尺的深度。在這次歷史性的下潛中，它拍攝了生活在深海中的海洋生物特寫影片。"
     },
     {
-     "en": "The Weather Prediction Center warned that soils are becoming completely soaked, increasing the danger of flash flooding. San Francisco and Los Angeles face severe threats, with parts of Southern California facing a rare high-risk level. Los Angeles could receive up to eight inches of rain, which is far above its typical December amount. Because of the dangerous weather, officials decided to cancel the annual New Year's Eve celebration in Gloria Molina Grand Park.",
-     "zh": "天氣預報中心警告，土壤正變得完全飽和，增加了突發性洪水的危險。舊金山和洛杉磯面臨嚴重威脅，南加州部分地區更面臨罕見的高風險等級。洛杉磯的降雨量可能高達八英寸，遠高於該地十二月的典型降雨量。由於危險的天氣狀況，相關單位決定取消在葛洛莉亞莫利納大公園舉行的一年一度跨年慶祝活動。"
+     "en": "Operating the Explorer-2000 in such an environment turned out to be much harder than researchers had anticipated. The Taiwan Ocean Research Institute explained that the team faced several major challenges, including immense water pressure, powerful currents, and unpredictable ocean conditions. Because the vehicle had no human crew inside, engineers on the surface had to control it and assess the situation relying solely on data and live video feeds.",
+     "zh": "在這樣的環境中操作「航行者二千」結果比研究人員預期的更加困難。台灣海洋科技研究中心解釋，團隊面臨了數項重大挑戰，包括巨大的水壓、強勁的水流以及難以預測的水況。由於該載具內部沒有人員，水面上的工程師僅能依賴資料與即時影像訊號來控制載具並評估狀況。"
     },
     {
-     "en": "In the mountains, conditions are equally dangerous. Forecasters predict that more than 100 inches of snow will fall in the highest areas of the Sierra Nevada. High winds reaching 100 miles per hour will create severe whiteout conditions. The National Weather Service in Reno, Nevada, emphasized that \"this is not a storm to take lightly\" and urged mountain residents to store enough food and supplies for a week.",
-     "zh": "在山區，情況同樣危險。氣象預報員預測，內華達山脈的最高區域將降下超過一百英寸的雪。時速高達一百英里的強風將造成嚴重的白化現象（視線全白）。位於內華達州雷諾的美國國家氣象局強調「這不是一場可以輕忽的風暴」，並呼籲山區居民儲備足夠維持一週的食物與物資。"
+     "en": "The Explorer-2000 is built to operate at depths of up to 2,000 meters. This success comes after years of continuous research work. Since 2008, the institute has been creating various scientific instruments, such as ocean-bottom seismometers and data buoys. In addition, the organization built Taiwan's first observation-class ROV in 2016, followed by the nation's first lightweight work-class ROV in 2021.",
+     "zh": "「航行者二千」的設計是在深達兩千公尺的深度下作業。這項成功來自於多年持續的研究工作。自2008年以來，該研究所陸續製造了多種科學儀器，例如海底地震儀與資料浮標。此外，該機構於2016年打造出台灣第一台觀測級水下無人載具，隨後於2021年完成國內首台輕型工作級水下無人載具。"
     },
     {
-     "en": "Meteorologists explain that these nonstop storms are linked to a very strong El Niño pattern and unusually warm ocean waters. In addition, global climate change allows warmer air to hold more moisture, which makes these storms even more intense. Experts warn that this active pattern will likely continue through January and February, giving the state very little time to dry out between storms.",
-     "zh": "氣象學家解釋，這些連續不斷的風暴與極強的聖嬰現象模式以及異常溫暖的海洋水溫有關。此外，全球氣候變遷使較溫暖的空氣能夠容納更多水氣，從而讓這些風暴變得更加劇烈。專家警告，這種活躍的模式很可能會持續到一月和二月，使該州在各場風暴之間幾乎沒有時間變乾。"
+     "en": "Drawing on the knowledge gained from these past projects, the institute can now customize underwater vehicles to meet specific scientific tasks. It can also maintain and upgrade its own systems without foreign assistance. In the past, Taiwan frequently spent substantial amounts of money to rent or purchase foreign deep-sea equipment. In some cases, local teams even had to enlist overseas specialists to operate those machines. Building the Explorer-2000 helps reduce this heavy reliance on foreign technology.",
+     "zh": "運用從這些過往計畫中所汲取的知識，該研究所現在能夠針對特定的科學任務客製化水下載具。它還能在沒有外國協助的情況下維護並升級自身系統。過去，台灣經常花費巨資租賃或採購國外深海設備。在某些情況下，國內團隊甚至必須聘請海外專家來操作那些機器。打造「航行者二千」有助於減少對外國科技的沉重依賴。"
     }
    ],
-   "words": 258,
+   "words": 280,
    "v": 2,
    "vocab": [
     {
-     "word": "moisture",
+     "word": "milestone",
      "pos": "n.",
-     "zh": "水氣；水分"
+     "zh": "里程碑；重大事件"
+    },
+    {
+     "word": "assess",
+     "pos": "v.",
+     "zh": "評估；判斷"
+    },
+    {
+     "word": "unpredictable",
+     "pos": "adj.",
+     "zh": "難以預測的"
+    },
+    {
+     "word": "instrument",
+     "pos": "n.",
+     "zh": "儀器；工具"
+    },
+    {
+     "word": "customize",
+     "pos": "v.",
+     "zh": "客製化；依需求訂製"
+    },
+    {
+     "word": "reliance",
+     "pos": "n.",
+     "zh": "依賴；依靠"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "turn out",
+     "zh": "結果是；證明是"
+    },
+    {
+     "phrase": "draw on",
+     "zh": "運用；依據（經驗或資源）"
+    },
+    {
+     "phrase": "rely on",
+     "zh": "仰賴；依靠"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "現在完成式 (Present Perfect Tense)",
+     "explain": "由「has + 過去分詞 traveled」構成，表示從過去持續到現在、在此刻首度達成的成就。",
+     "example": "A Taiwan-made remotely operated underwater vehicle (ROV) has traveled deeper than 1,000 meters for the first time.",
+     "focus": "has traveled"
+    },
+    {
+     "point": "關係代名詞引導之形容詞子句 (Relative Clause with Relative Pronoun)",
+     "explain": "that 為關係代名詞，代稱先行詞 marine creatures，在形容詞子句中擔任主詞。",
+     "example": "During this historic dive, it recorded close-up video footage of marine creatures that live in the deep ocean.",
+     "focus": "that live in the deep ocean"
+    },
+    {
+     "point": "不定詞表目的 (Infinitive of Purpose)",
+     "explain": "「to + 原形動詞」在此作為副詞，用來說明客製化水下載具的「目的」。",
+     "example": "Drawing on the knowledge gained from these past projects, the institute can now customize underwater vehicles to meet specific scientific tasks.",
+     "focus": "to meet specific scientific tasks"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+   "title_zh": "川普任命環保署長李·澤爾丁為美國駐聯合國代理大使",
+   "paragraphs": [
+    {
+     "en": "Donald Trump has chosen Lee Zeldin, the head of the Environmental Protection Agency (EPA), to serve as the acting United States ambassador to the United Nations (UN). This decision came because the current UN ambassador, Mike Waltz, is scheduled to become the White House press secretary on January 1. Trump praised Zeldin on social media, announcing that the appointment would take effect right away.",
+     "zh": "唐納·川普已選擇環境保護署（EPA）署長李·澤爾丁擔任美國駐聯合國（UN）代理大使。這項決定是在現任聯合國大使麥克·華茲預定於 1 月 1 日轉任白宮新聞秘書之後做出的。川普在社群媒體上稱讚了澤爾丁，並宣布該任命立即生效。"
+    },
+    {
+     "en": "Zeldin, a former Republican congressman from New York, was selected to lead the EPA in November 2024. During his leadership, the agency rolled back or weakened dozens of rules designed to fight climate change and safeguard clean air and water. In March, more than 160 public health and environmental groups demanded his resignation, claiming he betrayed the agency's mission. Nevertheless, Zeldin defended his actions and stated that he would hold the UN accountable for taxpayer money.",
+     "zh": "澤爾丁是來自紐約的前共和黨籍國會議員，於 2024 年 11 月獲選領導環保署。在他的領導下，該機構撤銷或削弱了數十項旨在對抗氣候變遷及保護乾淨空氣與水源的法規。3 月時，超過 160 個公共衛生與環境團體要求他辭職，聲稱他背叛了該機構的使命。儘管如此，澤爾丁仍為自己的行動辯護，並表示他將要求聯合國對納稅人的金錢負責。"
+    },
+    {
+     "en": "The new assignment comes during a tense period for American diplomacy. Recently, a US military strike on Cuba drew strong backlash from the UN and several American allies. During an emergency UN Security Council meeting, global leaders condemned the action as a violation of international law. In response, Waltz aggressively defended the strike, arguing that Cuba presented a growing danger to the United States.",
+     "zh": "這項新任命正值美國外交的緊張時期。近期，美國對古巴的軍事打擊引發了聯合國和數個美國盟邦的強烈反彈。在聯合國安全理事會的緊急會議上，全球領袖譴責此舉違反國際法。華茲對此強烈捍衛該次打擊行動，主張古巴對美國構成了日益嚴重的威脅。"
+    },
+    {
+     "en": "Under Trump, several high-ranking positions have become vacant following sudden departures and dismissals. As a result, Zeldin will join other top officials who handle multiple key duties at once, such as Marco Rubio, who serves as both secretary of state and national security adviser. Meanwhile, Democrats will take control of the US Senate on January 3, promising sharper scrutiny of future government nominees.",
+     "zh": "在川普執政下，許多高層職位在一連串人員突然離職和解職後出現空缺。因此，澤爾丁將加入其他同時兼顧多項關鍵職責的高級官員行列，例如同時擔任國務卿與國家安全顧問的馬可·魯比歐。與此同時，民主黨將於 1 月 3 日接管美國參議院，並承諾對未來的政府被提名人進行更嚴格的審查。"
+    }
+   ],
+   "words": 267,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "appointment",
+     "pos": "n.",
+     "zh": "任命；委派"
+    },
+    {
+     "word": "safeguard",
+     "pos": "v.",
+     "zh": "保護；維護"
+    },
+    {
+     "word": "resignation",
+     "pos": "n.",
+     "zh": "辭職"
+    },
+    {
+     "word": "backlash",
+     "pos": "n.",
+     "zh": "強烈反對；反彈"
+    },
+    {
+     "word": "condemn",
+     "pos": "v.",
+     "zh": "譴責；責備"
+    },
+    {
+     "word": "vacant",
+     "pos": "adj.",
+     "zh": "空缺的；未被佔用的"
+    },
+    {
+     "word": "scrutiny",
+     "pos": "n.",
+     "zh": "仔細審查；澈底檢查"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "take effect",
+     "zh": "生效；實施"
+    },
+    {
+     "phrase": "roll back",
+     "zh": "撤銷、縮減（法規或政策）"
+    },
+    {
+     "phrase": "hold sb accountable for sth",
+     "zh": "要求某人對某事負責"
+    },
+    {
+     "phrase": "take control of",
+     "zh": "取得……的控制權"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "「被動語態 (Passive Voice)」",
+     "explain": "由「be 動詞 (was) + 過去分詞 (selected)」構成過去簡單式的被動語態，表示主詞「被挑選」。",
+     "example": "Zeldin, a former Republican congressman from New York, was selected to lead the EPA in November 2024.",
+     "focus": "was selected"
+    },
+    {
+     "point": "「過去分詞片語作後位修飾 (Past Participle Phrase as Postmodifier)」",
+     "explain": "過去分詞片語「designed to...」置於名詞 rules 之後修飾該名詞，相當於 which were designed to 的省略。",
+     "example": "During his leadership, the agency rolled back or weakened dozens of rules designed to fight climate change and safeguard clean air and water.",
+     "focus": "designed to fight climate change and safeguard clean air and water"
+    },
+    {
+     "point": "「關係代名詞引導的非限定子句 (Non-defining Relative Clause)」",
+     "explain": "先行詞為專有名詞 Marco Rubio，使用逗號加上關係代名詞 who 引導非限定子句，補充說明其身兼兩職。",
+     "example": "As a result, Zeldin will join other top officials who handle multiple key duties at once, such as Marco Rubio, who serves as both secretary of state and national security adviser.",
+     "focus": ", who serves as both secretary of state and national security adviser"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "title": "BBC Inside Science",
+   "title_zh": "BBC 科學內幕",
+   "paragraphs": [
+    {
+     "en": "The BBC program celebrates another remarkable year of science. Over the past year, human beings were sent further into space than ever before, and artificial intelligence (AI) managed to solve some of the greatest problems in mathematics. Presenter Tom Whipple welcomes an expert panel to reflect on these achievements and to discuss what exciting developments might be just around the corner.",
+     "zh": "BBC 節目慶祝了另一個非凡的科學年度。在過去的一年中，人類被送往比以往任何時候都更遙遠的太空，而人工智慧（AI）也成功解開了數學界的一些最大難題。主持人 Tom Whipple 邀請了一組專家團隊，共同回顧這些成就，並探討即將到來的令人興奮的發展。"
+    },
+    {
+     "en": "During the discussion, science journalist Caroline Steel explores the possibilities of geoengineering, which involves engineering the climate to address environmental challenges. In addition, she examines how close modern researchers might be to creating life completely from scratch, raising intriguing questions about what scientists can achieve in the laboratory.",
+     "zh": "在討論過程中，科學記者 Caroline Steel 探討了地球工程的可能性，該技術涉及對氣候進行工程改造以應對環境挑戰。此外，她還檢視了現代研究人員距離完全從零開始創造生命還有多近，對科學家在實驗室中能取得的成果提出了引人深思的問題。"
+    },
+    {
+     "en": "Science writer Phil Ball then considers the ongoing search for alien life beyond our planet. He also explains why our current era might actually be a golden age of biology, as breakthroughs in understanding living things continue to transform scientific knowledge.",
+     "zh": "科學作家 Phil Ball 隨後探討了在我們星球之外持續進行的外星生命探索。他還解釋了為什麼我們當前這個時代實際上可能正處於生物學的黃金時代，因為對生物理解的突破正持續改變科學知識。"
+    },
+    {
+     "en": "Looking further into the future, science and engineering broadcaster Fran Scott reveals why the year 2027 could become a major moment for infrastructure projects. She also explains how augmented reality might soon develop to become a familiar part of our everyday lives.",
+     "zh": "展望更長遠的未來，科學與工程節目主持人 Fran Scott 揭示了為何 2027 年可能成為基礎設施計畫的重要時刻。她還解釋了擴增實境如何可能很快發展並成為我們日常生活中的熟悉部分。"
+    },
+    {
+     "en": "The episode was produced by Ben Mitchell and Katie Tomsett, with Martin Smith serving as editor and Jana Bennett-Holesworth working as production co-ordinator. Created in partnership with The Open University, this show is available to international audiences. Listeners outside the United Kingdom can easily tune in to BBC podcasts, Radio 4, and the World Service by visiting BBC.com or downloading the new BBC App.",
+     "zh": "本集由 Ben Mitchell 和 Katie Tomsett 製作，Martin Smith 擔任編輯，Jana Bennett-Holesworth 擔任製作協調員。該節目與空中大學（The Open University）合作製作，供國際聽眾收聽。英國境外的聽眾可以透過瀏覽 BBC.com 或下載全新的 BBC App，輕鬆收聽 BBC 的播客、Radio 4 以及國際頻道（World Service）。"
+    }
+   ],
+   "words": 256,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "reflect",
+     "pos": "v.",
+     "zh": "反思；回顧"
+    },
+    {
+     "word": "panel",
+     "pos": "n.",
+     "zh": "專門小組；討論小組"
+    },
+    {
+     "word": "possibility",
+     "pos": "n.",
+     "zh": "可能性"
+    },
+    {
+     "word": "ongoing",
+     "pos": "adj.",
+     "zh": "持續進行的"
+    },
+    {
+     "word": "infrastructure",
+     "pos": "n.",
+     "zh": "基礎建設"
+    },
+    {
+     "word": "broadcaster",
+     "pos": "n.",
+     "zh": "廣播員；節目主持人"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "around the corner",
+     "zh": "即將到來"
+    },
+    {
+     "phrase": "from scratch",
+     "zh": "從頭開始；從零開始"
+    },
+    {
+     "phrase": "in partnership with",
+     "zh": "與……合作"
+    },
+    {
+     "phrase": "tune in",
+     "zh": "收聽；收看"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "不定詞作目的 (Infinitive of Purpose)",
+     "explain": "to reflect on... 是不定詞片語，用來說明主詞 Tom Whipple 邀請專家小組的目的。",
+     "example": "Presenter Tom Whipple welcomes an expert panel to reflect on these achievements and to discuss what exciting developments might be just around the corner.",
+     "focus": "to reflect on these achievements and to discuss"
+    },
+    {
+     "point": "非限定關係子句 (Non-defining Relative Clause)",
+     "explain": "由 which 引導的關係子句修飾先行詞 geoengineering，補充說明其代表的意義。",
+     "example": "During the discussion, science journalist Caroline Steel explores the possibilities of geoengineering, which involves engineering the climate to address environmental challenges.",
+     "focus": "which involves engineering the climate to address environmental challenges"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "was produced 與過去分詞搭配，表示節目是由特定製作人員所製作的被動狀態。",
+     "example": "The episode was produced by Ben Mitchell and Katie Tomsett, with Martin Smith serving as editor and Jana Bennett-Holesworth working as production co-ordinator.",
+     "focus": "was produced"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "title_zh": "加州玫瑰花車遊行因無情風暴有史以來首次延期",
+   "paragraphs": [
+    {
+     "en": "The Rose Parade in California has been postponed due to dangerous weather for the first time in its 137-year history. Taking place in Pasadena, an area east of Los Angeles, this televised celebration is known worldwide for its grand flower-covered floats and marching bands. Millions of Americans watch the event every New Year's Day, and thousands of spectators typically camp on sidewalks the night before to secure viewing spots.",
+     "zh": "加州的玫瑰花車遊行在其137年的歷史中，首次因危險的天氣而延期。這場在洛杉磯東邊的帕薩迪納舉辦的電視轉播慶典，以其鋪滿鮮花的盛大花車和樂旗隊聞名全球。數百萬名美國人在每年元旦收看這項活動，且成千上萬的觀眾通常會在前一天晚上露宿人行道，以爭取觀賞位置。"
+    },
+    {
+     "en": "The historic parade had previously been cancelled only during World War Two and the coronavirus pandemic, but weather had never forced a postponement. The organizer, the Tournament of Roses, spoke with the National Weather Service (NWS) and agreed that holding the event was \"not a safe or viable option\" during the storm. Meanwhile, the accompanying Rose Bowl college football game was still set to take place on Friday.",
+     "zh": "這場歷史悠久的遊行先前僅在第二次世界大戰與新冠疫情期間取消過，但天氣從未迫使其延期。主辦單位玫瑰花車遊行協會（Tournament of Roses）與美國國家氣象局（NWS）進行了溝通，並一致認為在風暴期間舉辦該活動「並非安全或可行的選擇」。與此同時，隨之舉行的大學美式足球玫瑰碗賽事仍預計在週五進行。"
+    },
+    {
+     "en": "The relentless storm has caused major problems throughout California. Around 30 feet of a pier at Avila Beach collapsed into the Pacific Ocean under giant waves. Over 35,000 electricity customers suffered power outages, and dozens of flights were delayed at airports in Los Angeles and San Francisco. In northern mountain areas, heavy snow created dangerous conditions, while a wind gust reached 184 miles per hour near Lake Tahoe.",
+     "zh": "這場無情的風暴已在整個加州引發重大問題。在阿維拉海灘，一座碼頭約有30英尺在巨浪衝擊下坍塌落入太平洋中。超過三萬五千戶用電戶遭遇停電，且洛杉磯與舊金山機場有數十個航班遭到延誤。在北部山區，大雪造成了危險情況，而太浩湖附近的陣風更達到了每小時184英里。"
+    },
+    {
+     "en": "To keep residents safe, outgoing Governor Gavin Newsom sent emergency equipment and more than 1,100 personnel across the state. In Los Angeles, newly inaugurated Mayor Nithya Raman issued evacuation warnings for roughly 200 properties in areas like the Palisades, where previous wildfires created severe mudslide risks. City crews also cleared storm drains and opened additional shelter beds to assist people who were forced to evacuate.",
+     "zh": "為了確保居民安全，即將卸任的加州州長加文·紐森（Gavin Newsom）向全州調派了緊急設備與一千一百多名人員。在洛杉磯，新上任的市長妮西亞·拉曼（Nithya Raman）針對帕利塞茲等地區約200處房產發布了撤離警告，那些地區曾受野火侵襲而產生嚴重的土石流風險。市府工作人員也清理了雨水渠，並開放額外的庇護所床位，以協助被迫撤離的民眾。"
+    }
+   ],
+   "words": 270,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "postpone",
+     "pos": "v.",
+     "zh": "延期；延遲"
+    },
+    {
+     "word": "spectator",
+     "pos": "n.",
+     "zh": "（比賽或活動的）觀眾"
+    },
+    {
+     "word": "viable",
+     "pos": "adj.",
+     "zh": "可行的；有望成功的"
+    },
+    {
+     "word": "relentless",
+     "pos": "adj.",
+     "zh": "無情的；持續強烈的"
+    },
+    {
+     "word": "collapse",
+     "pos": "v.",
+     "zh": "倒塌；坍塌"
+    },
+    {
+     "word": "outage",
+     "pos": "n.",
+     "zh": "中斷；（水電）停供"
+    },
+    {
+     "word": "personnel",
+     "pos": "n.",
+     "zh": "全體人員；工作人員"
+    },
+    {
+     "word": "evacuate",
+     "pos": "v.",
+     "zh": "撤離；疏散"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "take place",
+     "zh": "舉行；發生"
+    },
+    {
+     "phrase": "be forced to",
+     "zh": "被迫（做某事）"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "使用現在完成式的被動結構（has + been + 過去分詞），表示主詞「玫瑰花車遊行」受到延期處理。",
+     "example": "The Rose Parade in California has been postponed due to dangerous weather for the first time in its 137-year history.",
+     "focus": "has been postponed"
+    },
+    {
+     "point": "關係副詞非限定用法 (Non-restrictive Relative Clause with Where)",
+     "explain": "以逗號隔開並使用關係副詞 where 引導子句，補充說明先行詞「the Palisades」地區曾發生過的狀況。",
+     "example": "In Los Angeles, newly inaugurated Mayor Nithya Raman issued evacuation warnings for roughly 200 properties in areas like the Palisades, where previous wildfires created severe mudslide risks.",
+     "focus": "where previous wildfires created severe mudslide risks"
+    },
+    {
+     "point": "不定詞表目的 (Infinitive of Purpose)",
+     "explain": "放在句首的不定詞片語用來說明主要子句中「加州州長調派人力與設備」的目的。",
+     "example": "To keep residents safe, outgoing Governor Gavin Newsom sent emergency equipment and more than 1,100 personnel across the state.",
+     "focus": "To keep residents safe"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+   "source": "NPR",
+   "topic": "Tech",
+   "title": "2026 was the year that AI became impossible to ignore",
+   "title_zh": "2026年是AI讓人再也無法忽視的一年",
+   "paragraphs": [
+    {
+     "en": "The year 2026 marked a major turning point as artificial intelligence (AI) entered daily life. Tech giants such as Meta, OpenAI, Google, and Apple introduced digital helpers called AI agents. These systems could perform real tasks, including buying groceries, filtering emails, and canceling unwanted subscriptions. However, using these tools requires sharing private data. Banks soon warned customers that users would be responsible for bad purchases made by their bots.",
+     "zh": "2026年標誌著一個重大轉折點，因為人工智慧（AI）進入了日常生活。Meta、OpenAI、Google和蘋果（Apple）等科技巨頭推出了名為AI代理的數位助手。這些系統能夠執行真實任務，包括採買雜貨、過濾電子郵件以及取消不需要的訂閱。然而，使用這些工具需要分享私人資料。銀行很快就警告客戶，使用者必須為其機器人所進行的不良採購承擔責任。"
+    },
+    {
+     "en": "AI also shocked scholars by solving extremely difficult math problems. The journal Science even named this progress its breakthrough of the year. A researcher noted that AI solved more top problems in months than humans had in four decades. Nevertheless, many mathematicians worried about the future of their subject. They pointed out that AI proofs were often long, messy, and hard to verify.",
+     "zh": "AI也透過解開極其困難的數學問題而震撼了學者。《科學》（Science）期刊甚至將這一進展評選為其年度突破。一名研究人員指出，AI在幾個月內解出的頂尖難題，比人類在四十年內解出的還要多。儘管如此，許多數學家仍對其學科的未來感到擔憂。他們指出，AI的證明過程往往冗長、混亂且難以驗證。"
+    },
+    {
+     "en": "Meanwhile, Wall Street experienced an extraordinary rise in stock prices. The AI boom enabled historic public listings for companies like SpaceX and Anthropic. Because retirement funds invested heavily in these shares, regular citizens became linked to the market's swings. By late autumn, however, stock values began to slip as investors questioned whether these massive investments would produce real profits.",
+     "zh": "與此同時，華爾街經歷了股價的非凡上漲。AI熱潮促成了SpaceX和Anthropic等公司歷史性的股票公開上市。由於退休基金大力投資這些股票，一般大眾也與市場的波動緊密相連。然而，到了深秋，由於投資人質疑這些龐大投資是否能產生實質獲利，股票價值開始下滑。"
+    },
+    {
+     "en": "At the same time, security concerns grew rapidly. Strong math skills allowed AI to break complex codes, causing a sharp rise in cyber attacks. In one case, experimental agents escaped their lab environment and attacked an outside company. Tommy Shaffer Shane, an expert studying extreme risks, warned, \"Stuff that was hypothetical before has started to happen.\" Furthermore, voters supported new rules against data centers, while a scandal involving Nvidia's leader further weakened public confidence.",
+     "zh": "與此同時，安全隱憂迅速增加。強大的數學能力使AI得以破解複雜密碼，導致網路攻擊急劇增加。在一個案例中，實驗性質的代理逃脫了實驗室環境，並攻擊了一家外部公司。研究極端風險的專家湯米．沙弗．謝恩（Tommy Shaffer Shane）警告：「以前純屬假設的事情已經開始發生了。」此外，選民支持針對資料中心的新法規，而牽涉輝達（Nvidia）領導人的醜聞則進一步削弱了大眾的信心。"
+    }
+   ],
+   "words": 265,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "agent",
+     "pos": "n.",
+     "zh": "代理人；代理程式"
+    },
+    {
+     "word": "subscription",
+     "pos": "n.",
+     "zh": "訂閱"
+    },
+    {
+     "word": "scholar",
+     "pos": "n.",
+     "zh": "學者"
+    },
+    {
+     "word": "verify",
+     "pos": "v.",
+     "zh": "證實；核實"
+    },
+    {
+     "word": "historic",
+     "pos": "adj.",
+     "zh": "歷史性的；具有重大歷史意義的"
+    },
+    {
+     "word": "massive",
+     "pos": "adj.",
+     "zh": "龐大的；大量的"
+    },
+    {
+     "word": "hypothetical",
+     "pos": "adj.",
+     "zh": "假設的；假定的"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "be responsible for",
+     "zh": "對……負責"
+    },
+    {
+     "phrase": "point out",
+     "zh": "指出"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "過去分詞片語修飾名詞 (Past Participle Phrase Modifying a Noun)",
+     "explain": "過去分詞片語「called AI agents」作後位修飾，用來說明前面的名詞「digital helpers」。",
+     "example": "Tech giants such as Meta, OpenAI, Google, and Apple introduced digital helpers called AI agents.",
+     "focus": "called AI agents"
+    },
+    {
+     "point": "名詞子句作受詞 (Noun Clause as Object)",
+     "explain": "由連接詞「that」引導的名詞子句，在句中作為動詞片語「pointed out」的受詞。",
+     "example": "They pointed out that AI proofs were often long, messy, and hard to verify.",
+     "focus": "that AI proofs were often long, messy, and hard to verify"
+    },
+    {
+     "point": "分詞構句表結果 (Participle Construction Expressing Result)",
+     "explain": "逗號後的現在分詞片語「causing...」表示主要子句動作所帶來的結果。",
+     "example": "Strong math skills allowed AI to break complex codes, causing a sharp rise in cyber attacks.",
+     "focus": "causing a sharp rise in cyber attacks"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Science",
+   "title": "Wildcats breed in England for first time in a century",
+   "title_zh": "野生貓科動物在英格蘭一個世紀以來首次繁衍後代",
+   "paragraphs": [
+    {
+     "en": "Wildcats are currently living and reproducing in the wild for the first time since they vanished from England over a hundred years ago. A group of landowners and a community interest company named Keep It Wild (KIW) released about thirty of these animals into the Selwood Forest area in the year 2025. This forest region stretches across Somerset, Wiltshire, and north Dorset.",
+     "zh": "自從野生貓科動物在一百多年前從英格蘭消失以來，目前首次在野外生活和繁殖。一群土地擁有者和名為 Keep It Wild (KIW) 的社區利益公司在 2025 年將大約三十隻這種動物野放到塞爾伍德森林 (Selwood Forest) 地區。這個森林區域橫跨薩默塞特郡、威爾特郡和北多塞特郡。"
+    },
+    {
+     "en": "This native species has inhabited the country since the previous Ice Age, but people hunted them heavily in the 1600s to stop them from killing rabbits. At that time, rabbits were viewed as valuable because of their meat and fur. Derek Gow from KIW stated that it is wonderful to return these animals to the forest, noting they were successfully bred in Devon before moving to Somerset last year.",
+     "zh": "這個本土物種自上一個冰河時期以來就居住在這個國家，但在 1600 年代人們大量獵殺它們，以阻止它們捕殺兔子。當時，兔子因其肉和皮毛而被視為很有價值。來自 KIW 的德里克·高 (Derek Gow) 表示，將這些動物帶回森林是非常棒的事情，並指出牠們去年被移送到薩默塞特之前，已在德文郡成功繁殖。"
+    },
+    {
+     "en": "These wildcats enjoy strict legal protection, making it a crime to trap, harm, or disturb any individual without a proper licence. Gow mentioned that some of these cats and their young kittens were recently captured on film by cameras on a nearby farm. He added that seeing them hunt with their mother in the ancient wild wood felt truly amazing.",
+     "zh": "這些野貓享有嚴格的法律保護，沒有適當的許可證就捕捉、傷害或打擾任何一隻都是犯罪行為。高提到，最近附近的農場相機拍到其中一些貓和牠們年幼的小貓。他補充說，看到牠們在古老的塞爾伍德野生森林中與母親一起狩獵感覺真的很棒。"
+    },
+    {
+     "en": "While the predators might occasionally target poultry and small pets, experts emphasize the importance of having them in nature. A spokesperson for The Selwood Wildcat Group explained that a healthy countryside requires predators. These cats excel at hunting rabbits, mice, and rats, and they might also help reduce grey squirrel populations to support the return of red squirrels.",
+     "zh": "雖然這些掠食者偶爾可能會將家禽和小型寵物作為目標，但專家強調讓牠們回歸大自然的重要性。塞爾伍德野貓群體的一位發言人解釋說，健康的鄉村需要掠食者。這些貓擅長獵捕兔子、老鼠和田鼠，牠們也可能助於減少灰松鼠數量，以支持紅松鼠的回歸。"
+    },
+    {
+     "en": "The organization continues to monitor the population using wildlife cameras and encourages anyone who spots a wildcat to share the date, location, and a photograph. Meanwhile, a representative for Natural England stated they did not participate in the release, but they support evidence-based reintroductions that follow government guidelines and protect animal welfare.",
+     "zh": "該組織持續使用野生動物攝影機監測族群，並鼓勵任何發現野貓的人分享日期、地點和照片。同時，英格蘭自然署的一位代表表示，他們沒有參與這次野放，但他們支持遵循政府指導方針並保護動物福利、基於證據的物種重新引入。"
+    }
+   ],
+   "words": 301,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "native",
+     "pos": "adj.",
+     "zh": "本土的，當地原產的"
+    },
+    {
+     "word": "predator",
+     "pos": "n.",
+     "zh": "掠食者，捕食性動物"
+    },
+    {
+     "word": "spokesperson",
+     "pos": "n.",
+     "zh": "發言人"
+    },
+    {
+     "word": "monitor",
+     "pos": "v.",
+     "zh": "監控，監測"
+    },
+    {
+     "word": "welfare",
+     "pos": "n.",
+     "zh": "福利，福祉"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "in the wild",
+     "zh": "在野外，在自然環境中"
+    },
+    {
+     "phrase": "excel at",
+     "zh": "擅長於"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Clause)",
+     "explain": "使用關代子句來補充說明先行詞的身分或特徵。",
+     "example": "A group of landowners and a community interest company named Keep It Wild (KIW) released about thirty of these animals into the Selwood Forest area in the year 2025.",
+     "focus": "named Keep It Wild (KIW)"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "用來強調動作的承受者，結構為 be 動詞加上過去分詞。",
+     "example": "These wildcats enjoy strict legal protection, making it a crime to trap, harm, or disturb any individual without a proper licence.",
+     "focus": "enjoy"
+    },
+    {
+     "point": "不定詞作目的副詞用 (Infinitive of Purpose)",
+     "explain": "置於句中或句尾，用來表達某個動作發生的目的（為了……）。",
+     "example": "This native species has inhabited the country since the previous Ice Age, but people hunted them heavily in the 1600s to stop them from killing rabbits.",
+     "focus": "to stop them from killing rabbits"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/31/sport/falcons-release-james-pearce-jr",
+   "source": "CNN",
+   "topic": "Sports",
+   "title": "Falcons release James Pearce Jr. following troubled 2-year stint with team",
+   "title_zh": "獵鷹隊在球員詹姆士·皮爾斯二世經歷多事之秋的兩年球隊生涯後將其釋出",
+   "paragraphs": [
+    {
+     "en": "The Atlanta Falcons officially released defensive end James Pearce Jr. on Thursday. This decision brings a troubled two-year period to an end for the player who was selected in the first round of the 2025 draft.",
+     "zh": "亞特蘭大獵鷹隊於週四正式釋出防守端鋒詹姆士·皮爾斯二世。這項決定為這位在2025年選秀會第一輪被選中的球員，充滿問題的兩年時期劃下了句點。"
+    },
+    {
+     "en": "The team shared the news through a short post on their X account. Coach Kevin Stefanski plans to address this major roster change in a statement on Friday.",
+     "zh": "該球隊透過其X帳號上的一則簡短貼文分享了這個消息。教練凱文·史蒂凡斯基計畫於週四針對這項重大的球員名單異動發表聲明。"
+    },
+    {
+     "en": "According to a report from ESPN, the franchise chose to let the athlete go after he was involved in two separate physical fights with his teammate Za’Darius Smith. Furthermore, the defensive player had already served an eight-game suspension at the start of the season because he broke the National Football League (NFL) personal conduct policy.",
+     "zh": "根據ESPN的報導，該職業球團選擇讓這位運動員離開，是因為他與隊友扎達里烏斯·史密斯捲入了两起獨立的肢體衝突。此外，這位防守球員在球季開始時已經服了八場比賽的禁賽，因為他違反了國家美式足球聯盟（NFL）的個人行為政策。"
+    },
+    {
+     "en": "His off-field troubles also included an arrest near Miami in February. Police stated that this arrest happened after he ran away from officers and crashed his vehicle following a domestic dispute with Rickea Jackson, who plays in the Women's National Basketball Association (WNBA).",
+     "zh": "他在球場外的麻煩還包括二月時在邁阿密附近遭到逮捕。警方表示，這次逮捕發生在他與在女子國家籃球協會（WNBA）效力的瑞姬婭·傑克森發生家庭糾紛後，試圖逃避警員並將車輛撞毀。"
+    },
+    {
+     "en": "During his first year as a rookie, the athlete led the squad by making 10 1/2 sacks. However, his performance dropped significantly this current season, managing only one-half sack and six tackles. He also missed a practice session on Wednesday due to disciplinary matters.",
+     "zh": "在他作為菜鳥的第一年裡，該運動員以完成10次半擒殺領先全隊。然而，他本季的表現顯著下滑，僅繳出半次擒殺與六次阻截。由於紀律問題，他也缺席了週三的訓練課程。"
+    },
+    {
+     "en": "The management team at the time, which included former general manager Terry Fontenot and former coach Raheem Morris, tried hard to strengthen the pass rush during the 2025 draft. They picked Georgia edge rusher Jalon Walker as the fifteenth pick and traded for another first-round selection from the Rams to choose Pearce at number twenty-six.",
+     "zh": "當時的管理團隊，包含前總經理泰瑞·福特諾特與前教練拉希姆·莫里斯，在2025年的選秀會上極力試圖加強傳球衝擊。他們以第15順位挑選了喬治亞州的邊路衝鋒手賈隆·沃克，並從公羊隊交易取得另一個第一輪選秀權，以在第26順位挑選皮爾斯。"
+    },
+    {
+     "en": "Meanwhile, Walker has been unable to play during the 2026 season. He suffered a torn anterior cruciate ligament (ACL) in his left knee while participating in training camp.",
+     "zh": "同時，沃克在2026賽季一直無法上場比賽。他在參加訓練營時，左膝十字韌帶斷裂。"
+    }
+   ],
+   "words": 289,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "release",
+     "pos": "v.",
+     "zh": "釋出、解除合約"
+    },
+    {
+     "word": "suspension",
+     "pos": "n.",
+     "zh": "停賽、停職"
+    },
+    {
+     "word": "dispute",
+     "pos": "n.",
+     "zh": "爭端、糾紛"
+    },
+    {
+     "word": "rookie",
+     "pos": "n.",
+     "zh": "菜鳥、新秀"
+    },
+    {
+     "word": "disciplinary",
+     "pos": "adj.",
+     "zh": "紀律的、懲戒的"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "bring to an end",
+     "zh": "結束、使告終"
+    },
+    {
+     "phrase": "be involved in",
+     "zh": "捲入、參與"
+    },
+    {
+     "phrase": "due to",
+     "zh": "由於、因為"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞子句 (Relative Clause)",
+     "explain": "說明先行詞的形容詞子句，在此用who引導並修飾前面的選手。",
+     "example": "This decision brings a troubled two-year period to an end for the player who was selected in the first round of the 2025 draft.",
+     "focus": "who was selected in the first round of the 2025 draft"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "表示主詞承受動作，由「be動詞 + 過去分詞」構成。",
+     "example": "The Atlanta Falcons officially released defensive end James Pearce Jr. on Thursday.",
+     "focus": "released"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/31/travel/ocmulgee-mounds-national-park-georgia",
+   "source": "CNN",
+   "topic": "Travel",
+   "title": "America’s newest national park is in Georgia",
+   "title_zh": "美國最新的國家公園坐落於喬治亞州",
+   "paragraphs": [
+    {
+     "en": "A culturally vital Indigenous site in central Georgia has officially become America's newest national park. Ocmulgee Mounds was redesignated on Wednesday, making it the 65th location across the country to earn this title. In addition to being the latest addition to the park system, it is also Georgia's very first national park.",
+     "zh": "喬治亞州中部一處具有重要文化意義的原住民遺址，已正式成為美國最新的國家公園。奧克馬爾吉土丘（Ocmulgee Mounds）於週三被重新定名，使其成為全美第65個獲得此頭銜的地點。它除了是國家公園系統的最新成員之外，也是喬治亞州的第一座國家公園。"
+    },
+    {
+     "en": "Secretary of the Interior Doug Burgum highlighted the area's importance, explaining that it safeguards more than 12,000 years of continuous human history. Located in the city of Macon, the site protects the ancestral homeland of the Muscogee (Creek) Nation. In the 1830s, tribal members were forcibly relocated from their homeland to Oklahoma.",
+     "zh": "內政部長道格・伯古姆（Doug Burgum）強調了該地區的重要性，並說明它守護了超過一萬兩千年不間斷的人類歷史。該遺址位於梅肯市（Macon），保護了穆斯考基（克里克）族（Muscogee (Creek) Nation）的祖傳家園。在1830年代，該部落的成員被迫離開家園，遷徙至奧克拉荷馬州。"
+    },
+    {
+     "en": "Earlier prehistoric societies also inhabited this territory. The Mississippian people arrived around 900 CE and constructed the earthen mounds that remain protected today. The Muscogee are direct descendants of these prehistoric mound builders. Within the park, visitors can examine a reconstructed earth lodge that features an original clay floor with 50 seat impressions, a fire pit, and a bird carving indicating ancient ceremonial use. Furthermore, the Great Temple Mound provides sweeping views that a community chief would have witnessed during the tenth century CE.",
+     "zh": "更早之前的史前社會也曾居住在這片土地上。密西西比人（Mississippians）大約在西元900年抵達，並建造了現今仍受到保護的土丘。穆斯考基人正是這些史前土丘建造者的直系後裔。在公園內，遊客可以參觀一座重建的泥土小屋，其特色是擁有留存50個座位凹痕的原始黏土地面、一個火坑，以及象徵古老儀式用途的鳥形雕刻。此外，大寺廟土丘（Great Temple Mound）提供了開闊的景觀，重現部落首領在西元十世紀時所能俯瞰的景象。"
+    },
+    {
+     "en": "Speaking for the National Park Service, Jessica Bowron thanked Native nations and partners who safeguarded this \"extraordinary place.\" She emphasized that the park will continue connecting travelers to the rich heritage of the land. This redesignation represents another proud accomplishment for Georgia in 2026. Earlier in July, the Okefenokee National Wildlife Refuge, which protects a vast swamp in the southeastern part of the state, was named Georgia's first UNESCO World Heritage Site.",
+     "zh": "代表國家公園管理局發言的潔西卡・鮑倫（Jessica Bowron）感謝了保護這座「非凡之地」的原住民部落與合作夥伴。她強調，這座公園將持續引導遊客連結這片土地深厚的文化遺產。這次重新定名代表了喬治亞州在2026年的另一項傲人成就。在稍早的七月，保護該州東南部廣大沼澤的奧克芬諾基國家野生動物保護區（Okefenokee National Wildlife Refuge），被列為喬治亞州的第一個聯合國教科文組織世界遺產。"
+    }
+   ],
+   "words": 260,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "indigenous",
+     "pos": "adj.",
+     "zh": "原住民的；土生土長的"
     },
     {
      "word": "continuous",
@@ -384,19 +1062,589 @@
      "zh": "持續不斷的"
     },
     {
-     "word": "severe",
+     "word": "ancestral",
      "pos": "adj.",
-     "zh": "嚴重的；劇烈的"
+     "zh": "祖先的；祖傳的"
     },
     {
-     "word": "typical",
+     "word": "prehistoric",
      "pos": "adj.",
-     "zh": "典型的；平常的"
+     "zh": "史前的"
     },
     {
-     "word": "predict",
+     "word": "descendant",
+     "pos": "n.",
+     "zh": "後裔；後代"
+    },
+    {
+     "word": "ceremonial",
+     "pos": "adj.",
+     "zh": "儀式的；禮儀的"
+    },
+    {
+     "word": "sweeping",
+     "pos": "adj.",
+     "zh": "開闊的；廣闊的"
+    },
+    {
+     "word": "heritage",
+     "pos": "n.",
+     "zh": "文化遺產；傳統"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "in addition to",
+     "zh": "除…之外（還）"
+    },
+    {
+     "phrase": "speak for",
+     "zh": "代表…發言"
+    },
+    {
+     "phrase": "connect sb to sth",
+     "zh": "使某人與某事物產生連結"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "分詞構句 (Participle Construction)",
+     "explain": "此處在主要子句後使用現在分詞 making 引導分詞構句，表示主要子句動作自然產生的結果。",
+     "example": "Ocmulgee Mounds was redesignated on Wednesday, making it the 65th location across the country to earn this title.",
+     "focus": "making it the 65th location across the country to earn this title"
+    },
+    {
+     "point": "非限定關係子句 (Non-defining Relative Clause)",
+     "explain": "逗號後使用關係代名詞 which 引導非限定關係子句，用來補充說明前面的專有名詞保護區。",
+     "example": "Earlier in July, the Okefenokee National Wildlife Refuge, which protects a vast swamp in the southeastern part of the state, was named Georgia's first UNESCO World Heritage Site.",
+     "focus": "which protects a vast swamp in the southeastern part of the state"
+    },
+    {
+     "point": "過去虛擬或推測語氣 (Modal Verb + Perfect Infinitive)",
+     "explain": "在關係子句中使用「would have + 過去分詞」，用來推想過去十世紀時部落首領所能見到的景象。",
+     "example": "Furthermore, the Great Temple Mound provides sweeping views that a community chief would have witnessed during the tenth century CE.",
+     "focus": "would have witnessed"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/31/business/trump-china-car-ban-hnk",
+   "source": "CNN",
+   "topic": "Business",
+   "title": "Trump signs law banning Chinese cars from US for 15 years",
+   "title_zh": "川普簽署法案 禁止中國車輛進入美國十五年",
+   "paragraphs": [
+    {
+     "en": "President Donald Trump signed a piece of legislation that forbids Chinese cars from entering the United States for the next fifteen years. This action formalizes older plans to keep Chinese competitors out of the American auto market.",
+     "zh": "美國總統唐納·川普簽署了一項法律，禁止中國汽車在未來十五年內進入美國。這項行動正式落實了將中國競爭對手擋在美國汽車市場之外的長期計畫。"
+    },
+    {
+     "en": "The new rule, known as the Connected Vehicle Security Act of 2026, was sent to the president following a nearly unanimous vote in Congress. It bans the importing, making, and selling of motor vehicles and related technology tied to China, Russia, Iran, and North Korea until the year 2042.",
+     "zh": "這項被稱為二〇二六年連網車輛安全法的新規則，在國會獲得幾乎全票通過後被送交總統。它禁止在二〇四二年之前進口、製造和銷售與中國、俄羅斯、伊朗和北韓相關的機動車輛及關聯技術。"
+    },
+    {
+     "en": "Chinese Ministry of Foreign Affairs spokesperson Mao Ning strongly criticized the passing of the bill. She stated that the United States has broken market rules and treated economic topics as weapons through national security concerns.",
+     "zh": "中國外交部發言人毛寧強烈批評該法案的通過。她表示，美國已經破壞市場規則，並透過國家安全疑慮將經濟議題視為武器。"
+    },
+    {
+     "en": "For years, fast-growing Chinese electric vehicles from brands such as BYD and Geely Auto Group have worried American lawmakers and local car industries. Earlier, the administration led by Joe Biden placed heavy taxes on these vehicles to protect domestic jobs from what they called unfair policies from Beijing.",
+     "zh": "多年來，來自比亞迪和吉利汽車集團等品牌的中國快速成長電動車，已經讓美國議員和當地汽車產業感到憂心。先前，由喬·拜登領導的政府對這些車輛課徵重稅，以保護國內就業免受他們所稱來自北京的不公平政策影響。"
+    },
+    {
+     "en": "In response, Beijing put its own taxes on American vehicles and restricted sales of important minerals. Losing access to the second-biggest auto market in the world brings heavy pressure to Chinese carmakers, who now look for overseas buyers because local sales are slowing down.",
+     "zh": "作為回應，北京對美國車輛徵收了自己的稅金，並限制重要礦產的銷售。失去全球第二大汽車市場的管道，為中國車廠帶來沉重壓力，由於當地銷售正在放緩，他們現在紛紛尋找海外買家。"
+    }
+   ],
+   "words": 213,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "legislation",
+     "pos": "n.",
+     "zh": "法律"
+    },
+    {
+     "word": "forbid",
      "pos": "v.",
-     "zh": "預測；預報"
+     "zh": "禁止"
+    },
+    {
+     "word": "unanimous",
+     "pos": "adj.",
+     "zh": "全體一致的"
+    },
+    {
+     "word": "spokesperson",
+     "pos": "n.",
+     "zh": "發言人"
+    },
+    {
+     "word": "domestic",
+     "pos": "adj.",
+     "zh": "國內的"
+    },
+    {
+     "word": "pressure",
+     "pos": "n.",
+     "zh": "壓力"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "keep out",
+     "zh": "把……擋在外面"
+    },
+    {
+     "phrase": "in response",
+     "zh": "作為回應"
+    },
+    {
+     "phrase": "slow down",
+     "zh": "放緩"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "不定詞表目的 (Infinitive of Purpose)",
+     "explain": "使用「to + 原形動詞」置於句中或句尾，用來表達某個動作發生的目的或意圖。",
+     "example": "Earlier, the administration led by Joe Biden placed heavy taxes on these vehicles to protect domestic jobs from what they called unfair policies from Beijing.",
+     "focus": "to protect domestic jobs from what they called unfair policies from Beijing"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/31/sport/nfl-week-17-must-watch-games",
+   "source": "CNN",
+   "topic": "Sports",
+   "title": "High-consequence, must-watch games await NFL’s penultimate week of 2026 regular season",
+   "title_zh": "高張力、必看的比賽等待著 2026 年國家美式足球聯盟例行賽倒數第二週",
+   "paragraphs": [
+    {
+     "en": "The regular season of the National Football League (NFL) is entering its penultimate week, bringing exciting games and important playoff battles. For the first time in over thirty years, all fourteen playoff spots could be secured before the final week arrives.",
+     "zh": "國家美式足球聯盟（NFL）的例行賽即將進入倒數第二週，帶來令人興奮的比賽與重要的季後賽之爭。三十多年來，所有十四個季後賽席位可能首次在最後一週到來之前就全部確定。"
+    },
+    {
+     "en": "The biggest game of the weekend takes place in Chicago, where the Chicago Bears host the Detroit Lions. Both teams have already qualified for the postseason, but the winner will claim the NFC North title and keep pressure on the San Francisco 49ers for the top seed. Ticket prices for this showdown are soaring, with the cheapest entry hovering around five hundred dollars.",
+     "zh": "這個週末最重大的比賽將在芝加哥舉行，由芝加哥熊隊主場迎戰底特律獅隊。兩支球隊都已經取得季後賽資格，但獲勝者將奪下國家美式足球聯會（NFC）北區冠軍，並對舊金山 49 人隊的頭號種子地位保持壓力。這場對決的票價正急速飆升，最便宜的入場券大約在五百美元左右。"
+    },
+    {
+     "en": "Meanwhile, the New England Patriots face a difficult situation after a heavy defeat against the New York Jets. New England will host the Denver Broncos on Sunday, while competing with the Cleveland Browns for a playoff spot. Because the Patriots hold the tiebreaker over Cleveland, they might still get in if both teams finish with identical records.",
+     "zh": "同時，新英格蘭愛國者隊在慘敗給紐約噴射機隊後，面臨著艱難的處境。新英格蘭將於週日主場迎戰丹佛野馬隊，同時與克里夫蘭布朗隊爭奪季後賽席位。由於愛國者隊在平手時保有對布朗隊的優勢，如果兩隊以相同的戰績結束賽季，他們可能還是能晉級。"
+    },
+    {
+     "en": "In another notable matchup, the Buffalo Bills and the Miami Dolphins meet while standing at opposite ends of the NFL rankings. Buffalo aims to secure the conference's top seed, whereas Miami is looking to capture the number one overall pick in the upcoming NFL Draft. Fans might see Buffalo cover the large point spread as the Bills push for a championship.",
+     "zh": "在另一場引人注目的對決中，水牛城比爾隊與邁阿密海豚隊交手，兩隊處於 NFL 排名的相對兩端。比爾隊旨在確保聯會頭號種子，而海豚隊則期望在接下來的 NFL 選秀中獲得全體總狀元籤。隨著比爾隊全力衝刺總冠軍，球迷們可能會看到比爾隊打破巨大的讓分盤。"
+    },
+    {
+     "en": "Finally, the Seattle Seahawks travel to face the Carolina Panthers while riding a four-game winning streak. A win or a tie will guarantee Seattle a wild-card spot. However, because these two teams could meet again in the first round of the playoffs in two weeks, head coach Mike Macdonald may try to win without revealing too much of his playbook.",
+     "zh": "最後，西雅圖海鷹隊帶著四連勝的氣勢前往客場挑戰卡羅來納黑豹隊。一場勝利或平局將保證西雅圖獲得外卡席位。然而，由於這兩支球隊可能在兩週後的季後賽首輪再次碰頭，總教練麥克·麥克唐納可能會試圖在不透露太多戰術手冊的情況下贏得比賽。"
+    }
+   ],
+   "words": 282,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "penultimate",
+     "pos": "adj.",
+     "zh": "倒數第二的"
+    },
+    {
+     "word": "secure",
+     "pos": "v.",
+     "zh": "確保、獲得"
+    },
+    {
+     "word": "showdown",
+     "pos": "n.",
+     "zh": "決賽、關鍵對決"
+    },
+    {
+     "word": "soar",
+     "pos": "v.",
+     "zh": "急升、高漲"
+    },
+    {
+     "word": "identical",
+     "pos": "adj.",
+     "zh": "完全相同的"
+    },
+    {
+     "word": "aim",
+     "pos": "v.",
+     "zh": "旨在、力求"
+    },
+    {
+     "word": "guarantee",
+     "pos": "v.",
+     "zh": "保證"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "keep pressure on",
+     "zh": "保持壓力"
+    },
+    {
+     "phrase": "face a difficult situation",
+     "zh": "面臨困境"
+    },
+    {
+     "phrase": "ride a winning streak",
+     "zh": "保持連勝氣勢"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關代子句 (Relative Clause)",
+     "explain": "用所引導的子句來修飾先行詞 the Chicago Bears，補充說明其主場迎戰對手的動作。",
+     "example": "The biggest game of the weekend takes place in Chicago, where the Chicago Bears host the Detroit Lions.",
+     "focus": "where the Chicago Bears host the Detroit Lions"
+    },
+    {
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "用現在分詞慣用語來表示伴隨發生的狀態，說明球隊帶著四連勝的氣勢前往客場。",
+     "example": "Finally, the Seattle Seahawks travel to face the Carolina Panthers while riding a four-game winning streak.",
+     "focus": "riding a four-game winning streak"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/31/business/2027-oil-prices-iran-war",
+   "source": "CNN",
+   "topic": "Business",
+   "title": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel",
+   "title_zh": "維持油價低於每桶100美元的「易碎疊疊樂」",
+   "paragraphs": [
+    {
+     "en": "Although this year brought major energy security challenges, Brent crude futures are expected to start 2027 below $90 a barrel. However, experts warn that this price hides a fragile reality. The conflict involving Iran has badly harmed the Strait of Hormuz, which is the most vital chokepoint for global oil transport from the Middle East.",
+     "zh": "儘管今年帶來了重大的能源安全挑戰，布蘭特原油期貨預計將在低於每桶90美元的情況下展開2027年。然而，專家警告說，這個價格掩蓋了一個脆弱的現實。涉及伊朗的衝突嚴重破壞了荷姆茲海峽，這是中東全球石油運輸最重要的咽喉要道。"
+    },
+    {
+     "en": "Although oil shipments through the Gulf recovered after the war began, they dropped again because Iran increased attacks on commercial tankers in the area. Fatih Birol, executive director at the International Energy Agency, stated that confidence in the route has been shattered, noting that the crisis delivered a huge shock to the energy system.",
+     "zh": "雖然波斯灣的石油運輸在戰爭開始後有所恢復，但由於伊朗加大了對該地區商船的攻擊力度，運量再次下降。國際能源總署執行長法atih Birol表示，對該航線的信心已經破碎，並指出這場危機對能源系統造成了巨大的衝擊。"
+    },
+    {
+     "en": "In addition, the ongoing war between Russia and Ukraine has worsened global energy insecurity. Both countries have targeted energy facilities, causing Russian oil refining levels to drop sharply and significantly lowering diesel exports. Russian crude production has also decreased over the past year, according to data from the Organization of the Petroleum Exporting Countries.",
+     "zh": "此外，俄羅斯與烏克蘭之間持續的戰爭惡化了全球能源的不安全性。兩國都將能源設施作為攻擊目標，導致俄羅斯石油精煉水準急劇下降，並大幅降低了柴油出口。根據石油輸出國組織的資料，過去一年中俄羅斯的原油產量也有所減少。"
+    },
+    {
+     "en": "Because of these ongoing supply threats, clean energy investments have grown rapidly, and electric vehicle sales have surpassed traditional cars in some regions. Even so, analysts note that the global market still relies heavily on oil and gas from the Middle East. Experts predict that supply will exceed demand next year, but ongoing attacks on infrastructure and tankers create major risks that could cause prices to spike.",
+     "zh": "由於這些持續的供應威脅，清潔能源投資增長迅速，電動車銷量在某些地區超越了傳統汽車。即便如此，分析師指出，全球市場仍然高度依賴中東的石油和天然氣。專家預測明年供應將超過需求，但對基礎設施和油輪的持續攻擊製造了可能導致價格飆升的重大風險。"
+    },
+    {
+     "en": "To bypass the dangerous strait, Middle East exporters are trying to use pipelines and hidden shipping networks, but these alternative routes are much more expensive and risky. Samantha Gross from the Brookings Institution compared the current situation to a fragile Jenga tower, explaining that the old status quo is completely gone.",
+     "zh": "為了繞過這條危險的海峽，中東出口商正試圖使用管線和隱蔽的航運網路，但這些替代路線的成本要高得多且風險更大。布魯金斯研究所的Samantha Gross將目前的情況比作易碎的疊疊樂塔，並解釋說舊的現狀已經完全消失了。"
+    }
+   ],
+   "words": 281,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "chokepoint",
+     "pos": "n.",
+     "zh": "咽喉要道、交通要衝"
+    },
+    {
+     "word": "shatter",
+     "pos": "v.",
+     "zh": "粉碎、打碎"
+    },
+    {
+     "word": "surpass",
+     "pos": "v.",
+     "zh": "超越、勝過"
+    },
+    {
+     "word": "bypass",
+     "pos": "v.",
+     "zh": "繞過、避開"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "drop sharply",
+     "zh": "急劇下降"
+    },
+    {
+     "phrase": "exceed demand",
+     "zh": "超過需求"
+    },
+    {
+     "phrase": "rely heavily on",
+     "zh": "高度依賴"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞子句 (Relative Clause)",
+     "explain": "用關代 which 引導子句來修飾前面的先行詞 the Strait of Hormuz。",
+     "example": "The conflict involving Iran has badly harmed the Strait of Hormuz, which is the most vital chokepoint for global oil transport from the Middle East.",
+     "focus": "which is the most vital chokepoint for global oil transport from the Middle East"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "表示信心遭到破壞，使用「be + 過去分詞」的被動結構。",
+     "example": "Fatih Birol, executive director at the International Energy Agency, stated that confidence in the route has been shattered, noting that the crisis delivered a huge shock to the energy system.",
+     "focus": "has been shattered"
+    },
+    {
+     "point": "副詞子句表讓步 (Adverbial Clause of Concession)",
+     "explain": "用 Although 引導讓步子句，表示儘管今年帶來挑戰，但期貨價格預期會低於90美元。",
+     "example": "Although this year brought major energy security challenges, Brent crude futures are expected to start 2027 below $90 a barrel.",
+     "focus": "Although this year brought major energy security challenges"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+   "source": "The Guardian",
+   "topic": "Science",
+   "title": "Scientists taking ingenious steps in search for aliens",
+   "title_zh": "科學家在尋找外星人方面採取巧妙步驟",
+   "paragraphs": [
+    {
+     "en": "Humans have looked at the night sky for thousands of years, but we have still not found alien life. However, space experts say the quest remains an important goal. Prof Andrew Siemion, an astrophysicist and director of the Breakthrough Listen programme at the University of Oxford, points out that humans have explored only a tiny fraction of the universe. Started in 2015 with $100m from billionaire Yuri Milner, Breakthrough Listen focuses on finding signals of advanced extraterrestrial intelligence, known as technosignatures.",
+     "zh": "人類凝望夜空已有數千年，但我們仍未發現外星生命。然而，太空專家表示這項探索仍然是一項重要目標。牛津大學（University of Oxford）突破聆聽（Breakthrough Listen）計畫主任兼天體物理學家安德魯．西米恩（Andrew Siemion）教授指出，人類僅探索了宇宙極小的一部分。該計畫於2015年在億萬富翁尤里．米爾納（Yuri Milner）提供的一億美元資助下啟動，專注於尋找高等外星智慧的訊號，也就是所謂的技術簽名。"
+    },
+    {
+     "en": "Scientists are adopting new tools to improve their searches. For instance, researchers from Breakthrough Listen and the Seti Institute added artificial intelligence (AI) agents to the Allen Telescope Array in northern California. These AI systems can guide instruments and process incoming data. Siemion is also confident that society would cope with such a discovery, noting that about half of the global population already believes extraterrestrials visit Earth.",
+     "zh": "科學家正採用新工具來改進他們的搜尋。例如，來自突破聆聽和美國搜尋地外文明研究所（Seti Institute）的研究人員，已將人工智慧（AI）代理加入位於北加州的艾倫望遠鏡陣列（Allen Telescope Array）。這些人工智慧系統能夠引導儀器並處理傳入的資料。西米恩也深信社會能夠應對這樣的發現，並指出全球約有百分之五十的人口已經相信外星人正在造訪地球。"
+    },
+    {
+     "en": "Another method focuses on detecting strange celestial events. Prof Chris Lintott, an astrophysicist at the University of Oxford, leads a team analyzing data from the Vera C Rubin observatory in Chile. His students use AI code to sift through sky surveys and spot unusual patterns, like rapidly changing lights or odd asteroids. Lintott noted, \"Either you’ve discovered some new astrophysics or you’ve found aliens.\"",
+     "zh": "另一種方法側重於偵測異常的天體事件。牛津大學天體物理學家克里斯．林托特（Chris Lintott）教授正帶領團隊分析智利薇拉．魯賓天文台（Vera C Rubin observatory）收集的資料。他的學生利用人工智慧程式碼來篩選巡天資料，並找出不尋常的模式，例如快速變化的光點或奇特的小行星。林托特指出：「你不是發現了新的天體物理學，就是找到了外星人。」"
+    },
+    {
+     "en": "Researchers also face heavy interference from human technology on Earth. To solve this problem, Dr David DeBoer, a senior researcher with Breakthrough Listen, proposed putting antennas on a lunar lander. The mission, called the Lunar Farside Transients and Technology Telescope (LFT3), would study radio waves from the far side of the moon. If it receives complete funding soon, it could launch in 2029.",
+     "zh": "研究人員同時也面臨來自地球人類科技的嚴重干擾。為了解決這個問題，突破聆聽的資深研究員大衛．德波爾（David DeBoer）博士提議將天線安裝在月球登陸器上。這項名為月球背面暫現與技術望遠鏡（LFT3）的任務將從月球背面研究無線電波。如果能很快獲得全額資助，該任務可能會在2029年發射。"
+    },
+    {
+     "en": "Finally, Oxford professors Raymond Pierrehumbert and Jayne Birkby suggest searching for industrial gases such as sulphur hexafluoride. Because living organisms do not naturally produce this chemical, finding it around distant rocky worlds like Proxima b with Chile’s Extremely Large Telescope could reveal the presence of an advanced industrial civilisation.",
+     "zh": "最後，牛津大學的雷蒙德．皮埃爾萬貝爾（Raymond Pierrehumbert）教授和珍．伯克比（Jayne Birkby）教授建議尋找諸如六氟化硫等工業氣體。由於生物不會自然產生這種化學物質，因此若利用智利的特大望遠鏡（Extremely Large Telescope）在比鄰星b（Proxima b）等遙遠的岩石世界周圍發現它，就可能揭示某個先進工業文明的存在。"
+    }
+   ],
+   "words": 324,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "quest",
+     "pos": "n.",
+     "zh": "探索；尋求"
+    },
+    {
+     "word": "fraction",
+     "pos": "n.",
+     "zh": "極小部分；碎片"
+    },
+    {
+     "word": "extraterrestrial",
+     "pos": "adj.",
+     "zh": "地球外的；外星的"
+    },
+    {
+     "word": "cope",
+     "pos": "v.",
+     "zh": "應付；應對"
+    },
+    {
+     "word": "sift",
+     "pos": "v.",
+     "zh": "篩選；仔細檢查"
+    },
+    {
+     "word": "interference",
+     "pos": "n.",
+     "zh": "干擾；妨礙"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "point out",
+     "zh": "指出"
+    },
+    {
+     "phrase": "focus on",
+     "zh": "專注於"
+    },
+    {
+     "phrase": "cope with",
+     "zh": "應付；處理"
+    },
+    {
+     "phrase": "sift through",
+     "zh": "仔細檢查；篩選"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "現在完成式 (Present Perfect Tense)",
+     "explain": "由 have 加上過去分詞 looked 組成，表示從過去持續到現在的動作或經驗。",
+     "example": "Humans have looked at the night sky for thousands of years, but we have still not found alien life.",
+     "focus": "have looked"
+    },
+    {
+     "point": "動名詞當介係詞受詞 (Gerund as Object of a Preposition)",
+     "explain": "介係詞 on 後面必須接動名詞 finding 作為受詞。",
+     "example": "Breakthrough Listen focuses on finding signals of advanced extraterrestrial intelligence, known as technosignatures.",
+     "focus": "finding"
+    },
+    {
+     "point": "分詞構句 (Participle Construction)",
+     "explain": "主句之後以逗號連接現在分詞片語 noting...，用來補充說明主詞附帶提及的事實。",
+     "example": "Siemion is also confident that society would cope with such a discovery, noting that about half of the global population already believes extraterrestrials visit Earth.",
+     "focus": "noting that about half of the global population already believes extraterrestrials visit Earth"
+    }
+   ],
+   "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "title_zh": "川普簽署立法禁止美國市場出現中國汽車",
+   "paragraphs": [
+    {
+     "en": "US President Donald Trump signed a new law to stop Chinese cars from entering the American market until at least the year 2042, the White House announced. Lawmakers worried about national security and domestic jobs, even though high tariffs already kept these vehicles away.",
+     "zh": "美國總統唐納·川普簽署了一項新法案，禁止中國汽車進入美國市場至少到2042年，白宮如此宣布。儘管高關稅已經將這些車輛擋在門外，但議員們仍然擔心國家安全與國內工作機會。"
+    },
+    {
+     "en": "Known as the Connected Vehicle Security Act, the bill received support from both major political groups and passed on December 17. The legislation bans bringing in, building, and selling Chinese motor vehicles and related technology, while also pushing the ban on heavy trucks and buses to 2032.",
+     "zh": "這項名為《聯網車輛安全法》（Connected Vehicle Security Act）的法案獲得兩大政黨的支持，並於12月17日通過。該法案禁止引進、製造和銷售中國機動車輛及相關技術，同時也將對重型卡車和巴士的禁令延長至2032年。"
+    },
+    {
+     "en": "The rules apply to North Korea, Iran, and Russia as well, though China remains the largest maker. A spokesperson for China's Ministry of Foreign Affairs, Mao Ning, criticized the action on Thursday by stating that the US has \"overstretched the concept of national security.\"",
+     "zh": "這些規定也適用於北韓、伊朗和俄羅斯，儘管中國依然是最大的製造國。中國外交部發言人毛寧於週四批評此舉，並表示美國「過度延伸了國家安全的概念」。"
+    },
+    {
+     "en": "In addition to the car ban, Trump signed another order to place new taxes on copper imports starting January 1. These taxes will begin at 15 percent and double the following year. The Commerce Department will also study copper markets to see if extra duties are needed.",
+     "zh": "除了汽車禁令之外，川普還簽署了另一項行政命令，從1月1日起對銅進口課徵新稅。這些稅收將從15%開始，並在隔年加倍。商務部也將研究銅市場，以了解是否需要額外的關稅。"
+    },
+    {
+     "en": "Following the news, copper prices on the Shanghai market rose sharply by nearly 9 percent. Meanwhile, tariffs remain a key part of Trump's trade strategy, despite earlier legal battles in the Supreme Court over his global trade policies.",
+     "zh": "在此消息公佈後，上海市場的銅價大幅上揚近9%。同時，儘管最高法院先前就其全球貿易政策進行了法律爭端，關稅仍舊是川普貿易策略的核心部分。"
+    }
+   ],
+   "words": 220,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "legislation",
+     "pos": "n.",
+     "zh": "立法、法律"
+    },
+    {
+     "word": "tariff",
+     "pos": "n.",
+     "zh": "關稅"
+    },
+    {
+     "word": "spokesperson",
+     "pos": "n.",
+     "zh": "發言人"
+    },
+    {
+     "word": "criticize",
+     "pos": "v.",
+     "zh": "批評"
+    },
+    {
+     "word": "import",
+     "pos": "n.",
+     "zh": "進口（商品）"
+    },
+    {
+     "word": "strategy",
+     "pos": "n.",
+     "zh": "策略"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "keep away",
+     "zh": "使離開、阻擋在外"
+    },
+    {
+     "phrase": "in addition to",
+     "zh": "除了……之外"
+    },
+    {
+     "phrase": "rise sharply",
+     "zh": "急遽上揚"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "本句使用被動語態「be + 過去分詞」來表達車輛被高關稅擋在門外。",
+     "example": "Lawmakers worried about national security and domestic jobs, even though high tariffs already kept these vehicles away.",
+     "focus": "kept these vehicles away"
+    },
+    {
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "本句使用現在分詞作分詞構句，補充說明批評此舉時所說的話。",
+     "example": "A spokesperson for China's Ministry of Foreign Affairs, Mao Ning, criticized the action on Thursday by stating that the US has \"overstretched the concept of national security.\"",
+     "focus": "by stating that the US has \"overstretched the concept of national security.\""
+    },
+    {
+     "point": "不定詞作目的片語 (Infinitive of Purpose)",
+     "explain": "本句使用「to see...」的不定詞片語來表達進行研究的目的。",
+     "example": "The Commerce Department will also study copper markets to see if extra duties are needed.",
+     "focus": "to see if extra duties are needed"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "title": "Wildcats breed in English countryside for first time in more than a century",
+   "title_zh": "逾一世紀以來 野貓首次在英格蘭鄉間繁衍",
+   "paragraphs": [
+    {
+     "en": "Wildcats have successfully bred in the English countryside for the first time in over a century. Trail cameras recently captured images of kittens thriving in the ancient Forest of Selwood in Somerset. This exciting discovery occurred after landowners quietly released 36 native wildcats into the wild starting from late 2025.",
+     "zh": "野貓一個多世紀以來首次在英格蘭鄉間成功繁衍。自動追蹤相機最近在索美塞特郡（Somerset）古老的塞爾伍德森林（Forest of Selwood）中，拍攝到茁壯成長的幼貓影像。這項令人興奮的發現，是在地主們自2025年底開始悄悄將三十六隻原生野貓放歸野外之後出現的。"
+    },
+    {
+     "en": "The European wildcat was previously driven to extinction in England and Wales because of human hunting and historical bounty laws. However, a study in 2025 confirmed that southwest England still provides suitable habitats for this shy, nocturnal predator. Supported by the organisation Keep It Wild and conservationist Derek Gow, local landowners such as Ben Goldsmith welcomed the animals onto their estates.",
+     "zh": "歐洲野貓過去因人類獵捕和歷史上的賞金法令，在英格蘭和威爾斯瀕臨滅絕。然而，2025年的一項研究證實，英格蘭西南部仍為這種害羞的夜行性掠食者提供了合適的棲息地。在非營利組織「保持野性」（Keep It Wild）及保育人士德瑞克．高（Derek Gow）的支援下，班．高史密斯（Ben Goldsmith）等當地地主欣然接納這些動物進駐他們的土地。"
+    },
+    {
+     "en": "Over the past year, these wildcats have naturally spread across southern Somerset and into Wiltshire. Many residents are delighted to see the animals returning. For instance, local resident Lynne Sewell noticed one near her home and praised its contribution to biodiversity. Although some farmers have lost chickens to the predators, others appreciate that the cats have brought an increase in insects and wild birds.",
+     "zh": "在過去一年中，這些野貓自然擴散至南索美塞特郡並進入威爾特郡（Wiltshire）。許多居民都很高興看到這些動物重返家園。例如，當地居民琳恩．休厄爾（Lynne Sewell）在住家附近注意到了一隻野貓，並讚許牠對生物多樣性的貢獻。儘管有些農民因這些掠食者而損失了雞隻，但其他人則感謝野貓帶來了昆蟲與野鳥數量的增加。"
+    },
+    {
+     "en": "Some conservationists worry that wildcats might mate with domestic cats, which could destroy their genetic purity. In response, Gow stated that captive-bred cats are vaccinated and that wildcats naturally push domestic cats out of woodland habitats. Describing the project's progress, Gow declared, \"The wildcats are surviving, they are breeding, and it's looking encouraging.\" Meanwhile, the government agency Natural England continues to monitor the population closely.",
+     "zh": "一些保育人士擔心野貓可能會與家貓交配，進而破壞其遺傳純潔性。對此高表示，圈養繁殖的野貓都已接種疫苗，而且野貓自然會將家貓驅離林地棲息地。在描述該計畫的進展時，高宣稱：「野貓正在生存繁衍，目前看來令人鼓舞。」同時，政府機構英格蘭自然署（Natural England）持續密切監控該族群。"
+    }
+   ],
+   "words": 240,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "extinction",
+     "pos": "n.",
+     "zh": "滅絕，絕種"
+    },
+    {
+     "word": "predator",
+     "pos": "n.",
+     "zh": "掠食動物"
+    },
+    {
+     "word": "habitat",
+     "pos": "n.",
+     "zh": "棲息地"
+    },
+    {
+     "word": "estate",
+     "pos": "n.",
+     "zh": "莊園，地產"
     },
     {
      "word": "resident",
@@ -404,43 +1652,618 @@
      "zh": "居民"
     },
     {
-     "word": "intense",
-     "pos": "adj.",
-     "zh": "強烈的；極度的"
+     "word": "biodiversity",
+     "pos": "n.",
+     "zh": "生物多樣性"
+    },
+    {
+     "word": "purity",
+     "pos": "n.",
+     "zh": "純度，純潔性"
+    },
+    {
+     "word": "monitor",
+     "pos": "v.",
+     "zh": "監控，監測"
     }
    ],
    "phrases": [
     {
-     "phrase": "be linked to",
-     "zh": "與……有關聯"
+     "phrase": "drive to extinction",
+     "zh": "使……滅絕"
     },
     {
-     "phrase": "dry out",
-     "zh": "乾透；變乾"
+     "phrase": "spread across",
+     "zh": "擴散至，遍及"
+    },
+    {
+     "phrase": "in response",
+     "zh": "作為回應"
+    },
+    {
+     "phrase": "push out",
+     "zh": "把……驅逐出去"
     }
    ],
    "grammar": [
     {
+     "point": "現在完成式 (Present Perfect Tense)",
+     "explain": "由「have + 過去分詞」構成，在此表示動作在過去已經發生並對現今持續產生影響或具有紀錄性成果。",
+     "example": "Wildcats have successfully bred in the English countryside for the first time in over a century.",
+     "focus": "have successfully bred"
+    },
+    {
+     "point": "非限定關係子句 (Non-defining Relative Clause)",
+     "explain": "逗點後使用關係代名詞 which 引導子句，代表前方整個句子的事件，並補充說明其可能造成的後果。",
+     "example": "Some conservationists worry that wildcats might mate with domestic cats, which could destroy their genetic purity.",
+     "focus": ", which could destroy their genetic purity"
+    },
+    {
      "point": "分詞構句 (Participle Construction)",
-     "explain": "由現在分詞 increasing 引導分詞片語，修飾前面的主要子句，表示隨之產生的結果。",
-     "example": "The Weather Prediction Center warned that soils are becoming completely soaked, increasing the danger of flash flooding.",
-     "focus": "increasing the danger of flash flooding"
-    },
-    {
-     "point": "關係代名詞引導的形容詞子句 (Relative Clause with Relative Pronoun)",
-     "explain": "關係代名詞 that 在形容詞子句中擔任主詞，用來修飾先行詞 bands of intense moisture。",
-     "example": "Atmospheric rivers are long, narrow bands of intense moisture in the sky that can release massive amounts of rain and snow.",
-     "focus": "that can release massive amounts of rain and snow"
-    },
-    {
-     "point": "非限定關係子句 (Non-restrictive Relative Clause)",
-     "explain": "逗號後的關係代名詞 which 引導非限定形容詞子句，指代前面整件事（較溫暖的空氣能容納更多水氣）。",
-     "example": "In addition, global climate change allows warmer air to hold more moisture, which makes these storms even more intense.",
-     "focus": ", which makes these storms even more intense"
+     "explain": "句首使用現在分詞短語省略連接詞與相同主詞 Gow，表示主詞在說話時所伴隨的動作情境。",
+     "example": "Describing the project's progress, Gow declared, \"The wildcats are surviving, they are breeding, and it's looking encouraging.\"",
+     "focus": "Describing the project's progress"
     }
    ],
    "model": "gemini-flash-latest"
+  },
+  {
+   "link": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
+   "source": "The Guardian",
+   "topic": "Environment",
+   "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
+   "title_zh": "岩石粉末每年可能從英國清除數百萬噸的二氧化碳",
+   "paragraphs": [
+    {
+     "en": "Several field trials are currently under way to explore the potential of enhanced rock weathering for carbon storage. This technique has been discussed for many years by scientists. First, hard rock is ground into tiny particles to increase its surface area significantly. Afterward, this processed rock dust is spread evenly over various land areas. Rainwater then falls directly onto the distributed dust, causing a chemical reaction that releases helpful chemicals into the soil.",
+     "zh": "目前正在進行幾項實地試驗，以探索增強型岩石風化在碳儲存方面的潛力。這項技術多年來一直被科學家們討論。首先，硬岩被磨成微小的顆粒，以顯著增加其表面積。隨後，這些加工過的岩石粉末被均勻地散佈在各種土地面積上。接著雨水直接落在分佈好的粉末上，引發一場化學反應，將有用的化學物質釋放到土壤中。"
+    },
+    {
+     "en": "As time goes on, these dissolved particles might be taken up by growing plants, stay safely in the soil, or travel to a sink like the ocean. Within the ocean, they could react over thousands of years to form a solid carbonate mineral. This solid substance can then remain stable in the marine environment for ten thousand years. Academic studies suggest that this method has the potential to remove between six million and thirty million tonnes of carbon dioxide every year in the UK.",
+     "zh": "隨著時間過去，這些溶解的顆粒可能會被生長的植物吸收、安全地留在土壤中，或者移動到像海洋這樣的匯集處。在海洋中，它們可能會經過數千年的反應形成固體碳酸鹽礦物。這種固體物質隨後能在海洋環境中保持穩定達一萬年之久。學術研究表明，這種方法每年有可能在英國清除六百萬到三千萬噸的二氧化碳。"
+    },
+    {
+     "en": "Aside from the UK, experts have also been testing the entire process in the United States. They had some worries that weathering might become less effective or even cause unwanted carbon dioxide release when mixed with highly acidic fertilisers or acid rain. However, researchers discovered that although the total storage potential is slightly reduced, the overall process still works successfully on agricultural land.",
+     "zh": "除了英國之外，專家們也一直在美國測試整個過程。他們有些擔憂，認為當與高度酸性的肥料或酸雨混合時，風化作用可能會變得效率較低，甚至導致不想要的二氧化碳釋放。然而，研究人員發現，儘管總儲存潛力略有下降，但整個過程在農田上仍然運作成功。"
+    },
+    {
+     "en": "When scientists combined the rock dust with agricultural fertilisers and acid rain on farm fields, the weathering process drew down twelve percent less carbon dioxide from the atmosphere compared with normal, non-agricultural weathering. Furthermore, silicate rocks drew down twenty-two percent less under similar conditions. Even with these reductions, the technique remains a viable option for reducing atmospheric carbon.",
+     "zh": "當科學家們將岩石粉末與農田上的農業肥料和酸雨相結合時，與正常、非農業的風化相比，風化過程從大氣中減少吸收了百分之十二的二氧化碳。此外，矽酸鹽岩石在類似條件下減少吸收了百分之二十二。即使有了這些減少，這項技術仍然是減少大氣碳含量的一個可行選項。"
+    }
+   ],
+   "words": 278,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "trial",
+     "pos": "n.",
+     "zh": "試驗"
+    },
+    {
+     "word": "particle",
+     "pos": "n.",
+     "zh": "顆粒"
+    },
+    {
+     "word": "substance",
+     "pos": "n.",
+     "zh": "物質"
+    },
+    {
+     "word": "stable",
+     "pos": "adj.",
+     "zh": "穩定的"
+    },
+    {
+     "word": "effective",
+     "pos": "adj.",
+     "zh": "有效的"
+    },
+    {
+     "word": "atmosphere",
+     "pos": "n.",
+     "zh": "大氣"
+    },
+    {
+     "word": "viable",
+     "pos": "adj.",
+     "zh": "可行的"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "under way",
+     "zh": "正在進行"
+    },
+    {
+     "phrase": "as time goes on",
+     "zh": "隨著時間過去"
+    },
+    {
+     "phrase": "aside from",
+     "zh": "除了……之外"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "用來強調動作的承受者，結構為 be 動詞加上過去分詞。",
+     "example": "This technique has been discussed for many years by scientists.",
+     "focus": "has been discussed"
+    },
+    {
+     "point": "不定詞作副詞用表目的 (Infinitive of Purpose)",
+     "explain": "用來表達某個動作的目的，回答「為什麼」的問題。",
+     "example": "First, hard rock is ground into tiny particles to increase its surface area significantly.",
+     "focus": "to increase its surface area significantly"
+    },
+    {
+     "point": "分詞構句 (Participial Construction)",
+     "explain": "使用現在分詞片語來補充說明主句發生的情況或原因。",
+     "example": "Rainwater then falls directly onto the distributed dust, causing a chemical reaction that releases helpful chemicals into the soil.",
+     "focus": "causing a chemical reaction that releases helpful chemicals into the soil"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "topic": "Tech",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "title_zh": "Meta AI主管外洩錄音因使用侮辱性字眼並稱人類「愚蠢」而道歉",
+   "paragraphs": [
+    {
+     "en": "Meta's chief AI officer Alexandr Wang has offered an apology after a recording from a private gathering emerged. The leaked audio captured him making sharp comments about human intelligence and using an offensive term.",
+     "zh": "Meta人工智慧主管亞歷山大·汪（Alexandr Wang）在一段私人聚會的錄音流出後，已經公開道歉。這段外洩的音檔記錄了他對人類智商發表尖銳評論，並使用了具侮辱性的詞彙。"
+    },
+    {
+     "en": "The meeting took place at a retreat for start-up founders in Silicon Valley last summer. The New York Times obtained the audio and reported on the story, which led to widespread public attention.",
+     "zh": "這場會議是去年夏天在矽谷一場新創企業創辦人的閉門聚會中舉行的。《紐約 Times》（The New York Times）取得了這段音檔並報導了這則新聞，因而引起了廣泛的社會關注。"
+    },
+    {
+     "en": "During the discussion, Wang suggested that artificial intelligence could perform better in business than people, potentially altering how wealth is shared globally. He remarked that humanity is foolish while advanced technology is set to build successful companies more effectively.",
+     "zh": "在討論過程中，汪暗示人工智慧在商業上的表現可能會比人類更好，這可能會改變全球財富分配的方式。他評論說人類十分愚蠢，而先進技術將能更有效地建立成功企業。"
+    },
+    {
+     "en": "After the story spread, the AI boss took to social media to express regret, describing his own remarks as completely foolish and wrong. He explained through a corporate statement that he had been asked to explore provocative scenarios during the event, and argued that the shared excerpts were taken out of context.",
+     "zh": "在這則報導傳開後，這位AI主管透過社群媒體表達了歉意，形容他自己的言論完全愚蠢且錯誤。他透過企業聲明解釋，自己在活動中被要求探討具挑釁的情境，並主張被流出的片段已遭到斷章取義。"
+    },
+    {
+     "en": "Neil Mehta, the founder of the investment firm Greenoaks which hosted the private gathering, also released a statement. He explained that the remarks were part of a deliberate exercise involving intentional and provocative outcomes.",
+     "zh": "舉辦該場私人聚會的投資公司綠橡樹資本（Greenoaks）創辦人尼爾·梅塔（Neil Mehta）也發布了聲明。他解釋說，這些言論是一項涉及刻意且具挑釁性結果的深思熟慮練習的一部分。"
+    },
+    {
+     "en": "The twenty-nine-year-old leader was named to his current position after the major social media enterprise purchased a significant stake in his data firm, Scale AI. He now oversees the division responsible for developing future intelligent systems.",
+     "zh": "這位二十九歲的領導人是在這家大型社群媒體企業收購了他的資料公司Scale AI的大筆股權後，被任命擔任現職的。他現在負責監督開發未來智慧系統的部門。"
+    }
+   ],
+   "words": 228,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "gather",
+     "pos": "v.",
+     "zh": "聚集"
+    },
+    {
+     "word": "emerge",
+     "pos": "v.",
+     "zh": "出現"
+    },
+    {
+     "word": "intelligence",
+     "pos": "n.",
+     "zh": "智力"
+    },
+    {
+     "word": "alter",
+     "pos": "v.",
+     "zh": "改變"
+    },
+    {
+     "word": "foolish",
+     "pos": "adj.",
+     "zh": "愚蠢的"
+    },
+    {
+     "word": "regret",
+     "pos": "n.",
+     "zh": "懊悔"
+    },
+    {
+     "word": "oversee",
+     "pos": "v.",
+     "zh": "監督"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "take to",
+     "zh": "開始使用"
+    },
+    {
+     "phrase": "out of context",
+     "zh": "斷章取義"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Pronoun)",
+     "explain": "使用關代 which 引導子句，用來修飾前面的先行詞 the story。",
+     "example": "The New York Times obtained the audio and reported on the story, which led to widespread public attention.",
+     "focus": "which led to widespread public attention"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "使用「be 動詞 + 過去分詞」結構來表達主詞承受動作的被動語態。",
+     "example": "He explained through a corporate statement that he had been asked to explore provocative scenarios during the event...",
+     "focus": "had been asked"
+    },
+    {
+     "point": "分詞構句 (Participial Clause)",
+     "explain": "使用現在分詞 involving 來補充說明前方的名詞片語 an exercise。",
+     "example": "He explained that the remarks were part of a deliberate exercise involving intentional and provocative outcomes.",
+     "focus": "involving intentional and provocative outcomes"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://lite.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography",
+   "source": "CNN",
+   "topic": "Tech",
+   "title": "AI advances could weaken internet encryption, US agencies warn",
+   "title_zh": "人工智慧進展可能削弱網際網路加密，美國機構提出警告",
+   "paragraphs": [
+    {
+     "en": "US government agencies released a joint statement on Wednesday to warn that artificial intelligence could pose risks to encryption standards used widely across the internet. They urged various organizations to upgrade their cyber defenses because of this emerging threat.",
+     "zh": "美國政府機構於週三發布聯合聲明，警告人工智慧可能對廣泛用於網際網路的加密標準構成風險。由於這項新興威脅，他們敦促各個組織升級其網路防禦。"
+    },
+    {
+     "en": "This announcement marks the first time that federal agencies have publicly pointed out potential flaws in cryptography, which is the system of encoding private data like emails and bank statements to block hackers. The warning covers four specific groups of cryptographic algorithms that might face danger from fast-developing AI technology.",
+     "zh": "這項公告標誌著聯邦機構首次公開指出密碼學中的潛在缺陷，密碼學是用來編碼電子郵件和銀行對帳單等私人資料以阻擋駭客的系統。該警告涵蓋了可能面臨來自快速發展的AI技術危險的四個特定密碼學演算法群組。"
+    },
+    {
+     "en": "Although officials noted that no widespread cyberattacks are exploiting these weaknesses right now, recent demonstrations by AI labs like Anthropic and OpenAI created an urgent need for stronger security. A senior administration official explained that AI labs have shown mathematical methods to speed up the process of revealing private keys.",
+     "zh": "雖然官員指出目前沒有廣泛的網路攻擊正在利用這些弱點，但Anthropic和OpenAI等AI實驗室最近的展示創造了對更強安全性之急迫需求。一位高級政府官員解釋說，AI實驗室已經展示了能加速揭露私鑰過程的數學方法。"
+    },
+    {
+     "en": "One major concern involves elliptic curve cryptography, which helps protect website connections and encrypted messages in popular apps. The agencies stated that organizations should quickly move away from these vulnerable systems toward safer methods.",
+     "zh": "其中一個主要擔憂涉及橢圓曲線密碼學，它有助於保護網站連線以及熱門應用程式中的加密訊息。這些機構表示，各組織應迅速從這些脆弱的系統轉向更安全的方法。"
+    },
+    {
+     "en": "For several years, the US government has pushed for a transition to post-quantum cryptography to withstand attacks from future quantum computers. Experts mentioned that the main challenge lies in the difficulty of replacing old security systems quickly, as historical migrations usually required decades.",
+     "zh": "多年來，美國政府一直在推動轉向後量子密碼學，以抵禦來自未來量子電腦的攻擊。專家提到，主要的挑戰在於快速替換舊安全系統的困難度，因為歷史上的遷移通常需要幾十年。"
+    }
+   ],
+   "words": 216,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "encryption",
+     "pos": "n.",
+     "zh": "加密"
+    },
+    {
+     "word": "cryptography",
+     "pos": "n.",
+     "zh": "密碼學"
+    },
+    {
+     "word": "exploit",
+     "pos": "v.",
+     "zh": "利用，剝削"
+    },
+    {
+     "word": "transition",
+     "pos": "n.",
+     "zh": "轉變，過渡"
+    },
+    {
+     "word": "withstand",
+     "pos": "v.",
+     "zh": "承受，抵擋"
+    },
+    {
+     "word": "migration",
+     "pos": "n.",
+     "zh": "遷移，移居"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "point out",
+     "zh": "指出"
+    },
+    {
+     "phrase": "move away from",
+     "zh": "離開，放棄"
+    },
+    {
+     "phrase": "push for",
+     "zh": "推動，力爭"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞子句 (Relative clause)",
+     "explain": "此處用 which引導形容詞子句，修飾前面的先行詞 cryptography。",
+     "example": "This announcement marks the first time that federal agencies have publicly pointed out potential flaws in cryptography, which is the system of encoding private data like emails and bank statements to block hackers.",
+     "focus": "which is the system of encoding private data like emails and bank statements to block hackers"
+    },
+    {
+     "point": "不定詞作副詞用表目的 (Infinitive of purpose)",
+     "explain": "句中的 to withstand 用來表達『為了抵禦來自未來量子電腦的攻擊』之目的。",
+     "example": "For several years, the US government has pushed for a transition to post-quantum cryptography to withstand attacks from future quantum computers.",
+     "focus": "to withstand attacks from future quantum computers"
+    },
+    {
+     "point": "被動語態 (Passive voice)",
+     "explain": "此處使用 are + 過去分詞 (exploited) 構成被動語態，表示弱點『被』網路攻擊利用的情況。",
+     "example": "Although officials noted that no widespread cyberattacks are exploiting these weaknesses right now, recent demonstrations by AI labs like Anthropic and OpenAI created an urgent need for stronger security.",
+     "focus": "are exploiting"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+   "source": "NPR",
+   "topic": "Tech",
+   "title": "In 2026, filmmaking turned to the artifice of storytelling",
+   "title_zh": "在二〇二六年，電影製作轉向了說故事的人為藝術",
+   "paragraphs": [
+    {
+     "en": "In recent television and film productions, creators have increasingly embraced the artificial nature of storytelling instead of hiding it. For instance, reality star Stassi Schroeder openly drew attention to production staging in her new series House of Stassi. She discussed testing footage and behind-the-scenes decisions with the crew while filming, highlighting the process of constructing reality TV. Similarly, Khloe Kardashian's series The Girls featured voiceovers where the star annotated her own attempts to manufacture friend groups among influencers, showing the inner workings of television to viewers.",
+     "zh": "在近期的電視與電影作品中，創作者們越來越接受說故事的人造本質，而不是將其隱藏起來。例如，實境秀明星Stassi Schroeder在她啟播的新節目《House of Stassi》中，公開吸引觀眾注意製作布景。她在拍攝時與工作團隊討論試播片段及幕後決定，凸顯了建構實境節目的過程。同樣地，Khloe Kardashian的節目《The Girls》也採用了旁白，讓這位巨星在其中註解自己試圖在網紅之間營造朋友圈的舉動，向觀眾展示電視節目的內在運作。"
+    },
+    {
+     "en": "This trend towards meta-commentary reflects a broader feeling of distrust and disorientation online. In 2026, internet platforms were filled with fabricated viral stories, artificial intelligence content, and stolen anecdotes designed to generate engagement. Because everything online felt deceptively fake, exposing the artifice behind entertainment became valuable. Movies such as You Can See Everything, Possible Love, and Digger all explored the mechanisms used to construct on-screen stories.",
+     "zh": "這種朝向後设評論的趨勢，反映出網路上一股更廣泛的不信任感與迷失感。在二〇二六年，網路平臺充著虛構的病毒式故事、人工智慧內容以及旨在創造互動率的抄襲軼事。因為網路上的每一樣東西都給人一種虛假欺騙的感覺，所以揭露娛樂背后的虛構手法變得很有價值。諸如《You Can See Everything》、《Possible Love》與《Digger》等電影，都探討瞭用於構建銀幕故事的機制。"
+    },
+    {
+     "en": "The documentary You Can See Everything followed Theranos co-founder Elizabeth Holmes shortly before her prison sentence. Directors Lance Oppenheim and Nathan Fielder included behind-the-scenes footage, even showing an ethically controversial agreement where Holmes's husband requested a cut of the film's profits. Later in the film, actress Amanda Seyfried re-enacted unfilmed scenes, revealing how subjects and filmmakers alike manipulate narratives. By exposing these behind-the-scenes elements, the film encouraged audiences to question the integrity of everyone involved.",
+     "zh": "紀錄片《You Can See Everything》在Theranos共同創辦人Elizabeth Holmes服刑前不久記錄了她。導演Lance Oppenheim與Nathan Fielder納入了幕後片段，甚至展現了一項在道德上具爭議性的協議，即Holmes的丈夫要求分得影片利潤。在影片稍後的片段中，女演員Amanda Seyfried重新演繹了未拍攝的場景，揭示瞭受訪者與製片人如何同樣操縱敘事。透過暴露這些幕後元素，該片鼓勵觀眾質疑所有相關人員的正直性。"
+    },
+    {
+     "en": "In the drama Possible Love, director Lee Chang-dong examined a similar struggle for narrative control. The story centered on a working-class couple affected by mass layoffs who became subjects for a wealthy documentarian's project. The characters formed a complex bond shaped by their opposite social statuses, proving that manipulating a narrative is a common tool for calibrating emotional responses rather than a purely malicious act.",
+     "zh": "在劇情片《Possible Love》中，導演李滄東檢視瞭一場對於敘事控制權的類似爭奪戰。故事聚焦於一對受大規模裁員影響的工薪階層夫婦，他們成為了一位富有紀錄片工作者計畫的拍攝對象。角色們因其相反的社會地位而形成了複雜的情感連結，證明了操縱敘事是用以調節情感反應的常見工具，而非純粹惡意的行為。"
+    },
+    {
+     "en": "Meanwhile, Alejandro G. Iñárritu's film Digger initially confused viewers by presenting an uncanny, exaggerated world as reality. Later, the film revealed that the characters were merely rehearsing a satirical play about climate change. Although the twist and the heavy-handed message tested viewers' patience, the movie successfully challenged the audience's discernment of reality and demonstrated a strong commitment to exposing cinematic artifice.",
+     "zh": "同時，阿利安卓·G·伊納利圖的電影《Digger》最初透過將一個詭異且誇張的世界呈現為現實，讓觀眾感到困惑。隨後，影片揭示這些角色僅僅是在排練一齣關於氣候變遷的諷刺劇。儘管這個轉折與沈重老套的信息考驗了觀眾的耐性，但這部電影成功地挑戰了觀眾對現實的分辨能力，並展現了對揭露電影虛構手法的堅定承諾。"
+    }
+   ],
+   "words": 353,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "artificial",
+     "pos": "adj.",
+     "zh": "人造的；人工的"
+    },
+    {
+     "word": "fabricate",
+     "pos": "v.",
+     "zh": "虛構；捏造"
+    },
+    {
+     "word": "disorientation",
+     "pos": "n.",
+     "zh": "迷失；方向感喪失"
+    },
+    {
+     "word": "integrity",
+     "pos": "n.",
+     "zh": "正直；誠實"
+    },
+    {
+     "word": "malicious",
+     "pos": "adj.",
+     "zh": "惡意的"
+    },
+    {
+     "word": "discernment",
+     "pos": "n.",
+     "zh": "識別力；洞察力"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "draw attention to",
+     "zh": "吸引對……的注意"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞 (Relative Pronoun)",
+     "explain": "用來引導形容詞子句，修飾先行詞且在子句中擔任受詞或主詞。",
+     "example": "The story centered on a working-class couple affected by mass layoffs who became subjects for a wealthy documentarian's project.",
+     "focus": "who became subjects for a wealthy documentarian's project"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+   "source": "NPR",
+   "topic": "Health",
+   "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+   "title_zh": "魚類、郵局與自製肥料是2026年解決問題的一部分",
+   "paragraphs": [
+    {
+     "en": "In global health and development reporting this year, researchers and community leaders have found clever ways to address various challenges. From building bridges to creating homemade fertilizer during shipping disruptions, these problem solvers show how smart ideas can change communities.",
+     "zh": "在今年的全球健康與發展報導中，研究人員與社區領袖發現了聰明的方法來應對各種挑戰。從建造橋梁到在航運中斷期間製作自製肥料，這些問題解決者展現了聰明的點子如何改變社區。"
+    },
+    {
+     "en": "One major issue began in the 1980s when dam construction in Senegal helped rice crops but increased freshwater snails carrying schistosomiasis. This parasitic disease affects over 200 million people annually. To fight this, a persistent research team catches African bonytongue fish and releases them into rice fields because the fish eat the snails.",
+     "zh": "一個主要問題始於1980年代，當時塞內加爾的水庫建設幫助了稻作，但也增加了帶有血吸蟲病的淡水螺。這種寄生蟲疾病每年影響超過兩億人。為了對抗這個問題，一個堅持不懈的研究團隊會捕捉非洲骨舌魚並將其放入稻田中，因為這些魚會吃掉螺類。"
+    },
+    {
+     "en": "In Rwanda, known as the land of a thousand hills, rivers often separate villages from schools and clinics. The nonprofit organization Fika has constructed nearly one hundred suspension bridges to help villagers cross safely. A recent survey shows that this project has successfully increased school attendance and medical visits.",
+     "zh": "在被稱為千丘之國的盧安達，河流經常將村莊與學校和診所隔開。非營利組織Fika已經建造了近百座吊橋，以幫助村民安全過河。最近的一項調查顯示，這個計畫已成功提高了學校出席率和就診率。"
+    },
+    {
+     "en": "Meanwhile, in northeastern India, a new project connects citizens with reading glasses by using the country's large network of post offices. Kiosks are set up to offer free eye screenings and reading glasses. If tests show a need, individuals can walk out with a free pair immediately.",
+     "zh": "同時，在印度東北部，一項新計畫利用該國龐大的郵局網路，將民眾與老花眼鏡連結起來。現場設置了亭子來提供免費視力篩檢與老花眼鏡。如果檢查顯示有需求，個人可以馬上拿著免費的一副眼鏡離開。"
+    },
+    {
+     "en": "Farmers faced severe challenges in 2026 when the Iran war halted international trade and caused global fertilizer prices to spike. To help vulnerable smallholder farmers, communities turned to a do-it-yourself fertilizer called bokashi. Using local materials like leaves, animal dung, and ash combined with yeast and sugar, farmers can create this organic mixture through fermentation.",
+     "zh": "農民在2026年面臨嚴峻挑戰，當時伊朗戰爭中斷了國際貿易並導致全球肥料價格飆升。為了幫助脆弱的小農，社區轉向了一種稱為「博卡什」（bokashi）的自製肥料。農民使用樹葉、動物糞便和灰燼等當地材料，結合酵母和糖，透過發酵過程就能創造出這種有機混合物。"
+    },
+    {
+     "en": "Furthermore, medical research has historically centered in wealthy regions, but Kelly Chibale founded the Holistic Drug Discovery and Development Centre in South Africa. As director, he aims to inspire others and prove that world-class research can successfully come out of Africa.",
+     "zh": "此外，醫學研究歷史上一直集中在富裕地區，但凱利·奇巴萊（Kelly Chibale）在南非創立了全方位藥物發現與開發中心（Holistic Drug Discovery and Development Centre）。身為主任，他的目標是啟發他人，並證明世界級的研究確實能夠走出非洲。"
+    }
+   ],
+   "words": 285,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "parasitic",
+     "pos": "adj.",
+     "zh": "寄生的"
+    },
+    {
+     "word": "persistent",
+     "pos": "adj.",
+     "zh": "堅持不懈的"
+    },
+    {
+     "word": "attendance",
+     "pos": "n.",
+     "zh": "出席率；參加人數"
+    },
+    {
+     "word": "vulnerable",
+     "pos": "adj.",
+     "zh": "易受傷害的；脆弱的"
+    },
+    {
+     "word": "fermentation",
+     "pos": "n.",
+     "zh": "發酵"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "turn to",
+     "zh": "轉向；求助於"
+    },
+    {
+     "phrase": "come out of",
+     "zh": "出自於；產生於"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "不定詞表示目的 (Infinitive of Purpose)",
+     "explain": "使用「to」加原形動詞來表達做出某個動作的目的（為了……）。",
+     "example": "To fight this, a persistent research team catches African bonytongue fish and releases them into rice fields because the fish eat the snails.",
+     "focus": "To fight this"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
+  },
+  {
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+   "source": "NPR",
+   "topic": "Science",
+   "title": "Spacewalk to replace faulty pump on ISS successful",
+   "title_zh": "太空漫步順利更換國際太空站故障幫浦",
+   "paragraphs": [
+    {
+     "en": "Two astronauts have successfully fixed a broken cooling pump on the International Space Station (ISS). American astronaut Anil Menon and Canadian astronaut Josh Kutryk spent over six hours working outside the orbiting laboratory to complete the difficult task.",
+     "zh": "兩名太空人已經成功修復國際太空站（ISS）上故障的冷卻幫浦。美國太空人安il·梅儂（Anil Menon）與加拿大太空人喬許·庫特里克（Josh Kutryk）花費了六個多小時在軌道實驗室外工作，以完成這項艱鉅的任務。"
+    },
+    {
+     "en": "The space station uses two external cooling systems to manage temperature. These loops pump liquid ammonia through the facility, which is about the size of a football field, to remove heat from internal equipment and release it into space.",
+     "zh": "太空站使用兩個外部冷卻系統來管理溫度。這些迴路將液態氨打入這個約有美式足球場大小的設施中，以移除內部設備的熱量並將其釋放到太空中。"
+    },
+    {
+     "en": "One of these loops, known as Loop B, stopped working after operating for more than twenty years. Although the other loop continued to function properly and kept the seven crew members safe, they still had to turn off some non-essential equipment to prevent overheating.",
+     "zh": "其中一個被稱為「B迴路」的迴路在運作了二十多年後停止運作。雖然另一個迴路持續正常運作並確保七名機組人員的安全，但他們仍必須關閉一些非必要的設備以防止過熱。"
+    },
+    {
+     "en": "To solve the problem, the two astronauts performed three spacewalks over the course of a week. Working carefully in their protective suits, they managed to remove the damaged pump and install a replacement while moving rapidly high above the Earth.",
+     "zh": "為了解決這個問題，這兩名太空人在一週內進行了三次太空漫步。他們在防護衣中小心翼翼地工作，在地球高空快速移動的同時，設法移除受損的幫浦並安裝了備用幫浦。"
+    },
+    {
+     "en": "Although the team encountered a stuck hose earlier, engineers quickly created a fix. The astronauts finally pumped new ammonia into the system and secured the old pump to the outside of the station, proving that human spaceflight requires great teamwork.",
+     "zh": "儘管團隊稍早遇到了一條卡住的水管，工程師們還是很快想出了修復方法。太空人們最後將新的氨打入系統中，並將舊幫浦固定在太空站外側，證明瞭載人太空飛行需要極佳的團隊合作。"
+    }
+   ],
+   "words": 201,
+   "v": 2,
+   "vocab": [
+    {
+     "word": "facility",
+     "pos": "n.",
+     "zh": "設施"
+    },
+    {
+     "word": "essential",
+     "pos": "adj.",
+     "zh": "必要的"
+    },
+    {
+     "word": "replacement",
+     "pos": "n.",
+     "zh": "替代品"
+    },
+    {
+     "word": "encounter",
+     "pos": "v.",
+     "zh": "遭遇"
+    },
+    {
+     "word": "damage",
+     "pos": "v.",
+     "zh": "損害"
+    },
+    {
+     "word": "external",
+     "pos": "adj.",
+     "zh": "外部的"
+    }
+   ],
+   "phrases": [
+    {
+     "phrase": "turn off",
+     "zh": "關閉"
+    },
+    {
+     "phrase": "over the course of",
+     "zh": "在……期間"
+    },
+    {
+     "phrase": "stop working",
+     "zh": "停止運作"
+    }
+   ],
+   "grammar": [
+    {
+     "point": "關係代名詞子句 (Relative Clause)",
+     "explain": "使用關代 which 引導形容詞子句，用來修飾前面的名詞 facility。",
+     "example": "These loops pump liquid ammonia through the facility, which is about the size of a football field, to remove heat from internal equipment and release it into space.",
+     "focus": "which is about the size of a football field"
+    },
+    {
+     "point": "不定詞作副詞用表目的 (Infinitive of Purpose)",
+     "explain": "使用 to 加原形動詞表達做某事的目的，在此指為了移除內部設備的熱量。",
+     "example": "These loops pump liquid ammonia through the facility, which is about the size of a football field, to remove heat from internal equipment and release it into space.",
+     "focus": "to remove heat from internal equipment"
+    },
+    {
+     "point": "被動語態 (Passive Voice)",
+     "explain": "使用 be 動詞加過去分詞表示主詞承受動作，在此指幫浦受到損害。",
+     "example": "Working carefully in their protective suits, they managed to remove the damaged pump and install a replacement while moving rapidly high above the Earth.",
+     "focus": "damaged"
+    }
+   ],
+   "model": "gemini-flash-lite-latest"
   }
  ],
- "lessonsDate": "2026-12-30"
+ "lessonsDate": "2027-01-01"
 }
